@@ -740,14 +740,9 @@ body.markdown-modal-open {
 .markdown-diagram-modal-canvas {
   transform-origin: center center;
   transition: transform 0.06s linear;
-  max-width: 100%;
-  max-height: 100%;
+  flex-shrink: 0;
 }
 
 .markdown-diagram-modal-canvas > svg {
   display: block;
-  max-width: 86vw;
-  max-height: 72vh;
-  width: auto;
-  height: auto;
 }

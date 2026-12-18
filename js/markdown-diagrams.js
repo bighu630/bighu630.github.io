@@ -249,17 +249,42 @@ function ensureModal() {
 
   modalState = {
     open(svgEl, title) {
-      const clone = svgEl.cloneNode(true);
-      clone.removeAttribute('style');
+      const vb = svgEl.viewBox?.baseVal;
+      const rect = svgEl.getBoundingClientRect();
+      const naturalW = (vb && vb.width > 0) ? vb.width : (rect.width || 800);
+      const naturalH = (vb && vb.height > 0) ? vb.height : (rect.height || 500);
+
       titleEl.textContent = title || '图表预览';
-      canvas.innerHTML = '';
-      canvas.append(clone);
+      overlay.hidden = false;
+      document.body.classList.add('markdown-modal-open');
+
+      const maxW = Math.max(320, viewport.clientWidth - 48);
+      const maxH = Math.max(240, viewport.clientHeight - 48);
+      const fitRatio = Math.min(maxW / naturalW, maxH / naturalH, 1.5);
+      const targetW = Math.max(120, Math.round(naturalW * fitRatio));
+      const targetH = Math.max(80, Math.round(naturalH * fitRatio));
+
+      const oldId = svgEl.id;
+      const markup = oldId
+        ? svgEl.outerHTML.replaceAll(oldId, `${oldId}-modal`)
+        : svgEl.outerHTML;
+      canvas.innerHTML = markup;
+
+      const clone = canvas.querySelector('svg');
+      if (clone) {
+        clone.removeAttribute('style');
+        clone.setAttribute('width', String(targetW));
+        clone.setAttribute('height', String(targetH));
+        clone.style.width = `${targetW}px`;
+        clone.style.height = `${targetH}px`;
+        clone.style.maxWidth = 'none';
+        clone.style.maxHeight = 'none';
+      }
+
       scale = 1;
       tx = 0;
       ty = 0;
       applyTransform();
-      overlay.hidden = false;
-      document.body.classList.add('markdown-modal-open');
     }
   };
   return modalState;
