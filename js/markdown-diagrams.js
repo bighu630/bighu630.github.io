@@ -1,7 +1,28 @@
-const mermaidUrl = 'https://cdn.jsdelivr.net/npm/mermaid@11.17.2/dist/mermaid.esm.min.mjs';
+const mermaidUrl = new URL('./vendor/mermaid.min.js', import.meta.url);
 const renderedThemes = new WeakMap();
+let mermaidLibrary;
 let nextDiagramId = 0;
 let renderQueue = Promise.resolve();
+
+function loadMermaid() {
+  mermaidLibrary ??= new Promise((resolve, reject) => {
+    const script = document.createElement('script');
+    script.src = mermaidUrl.href;
+    script.onload = () => {
+      if (typeof window.mermaid?.render === 'function') {
+        resolve(window.mermaid);
+      } else {
+        reject(new Error('Mermaid 未成功初始化'));
+      }
+    };
+    script.onerror = () => reject(new Error('无法读取站点的 Mermaid 文件'));
+    document.head.append(script);
+  }).catch(error => {
+    mermaidLibrary = undefined;
+    throw error;
+  });
+  return mermaidLibrary;
+}
 
 function showSource(figure) {
   if (figure.querySelector('.markdown-diagram-output, .markdown-diagram-message')) return;
@@ -9,7 +30,7 @@ function showSource(figure) {
   const message = document.createElement('div');
   message.className = 'markdown-diagram-message';
   message.setAttribute('role', 'status');
-  message.textContent = '图表暂时无法显示，以下是原始内容。';
+  message.textContent = '图表暂时无法显示。';
   figure.prepend(message);
 }
 
@@ -18,13 +39,13 @@ async function renderDiagrams() {
   if (!figures.length) return;
 
   const dark = document.documentElement.dataset.theme === 'dark' || document.body.dataset.theme === 'dark';
-  const theme = dark ? 'dark' : 'default';
+  const theme = dark ? 'dark' : 'neutral';
   const pending = figures.filter(figure => renderedThemes.get(figure) !== theme);
   if (!pending.length) return;
 
   let mermaid;
   try {
-    ({ default: mermaid } = await import(mermaidUrl));
+    mermaid = await loadMermaid();
     mermaid.initialize({
       theme,
       startOnLoad: false,
@@ -41,6 +62,7 @@ async function renderDiagrams() {
   for (const figure of pending) {
     if (!figure.isConnected) continue;
     const source = figure.querySelector('.markdown-diagram-source');
+    const fallback = source.closest('.markdown-diagram-fallback') ?? source;
 
     try {
       const { svg, bindFunctions } = await mermaid.render(`markdown-diagram-${++nextDiagramId}`, source.textContent);
@@ -66,7 +88,7 @@ async function renderDiagrams() {
 
       bindFunctions?.(output);
       figure.querySelector('.markdown-diagram-message')?.remove();
-      source.hidden = true;
+      fallback.hidden = true;
       renderedThemes.set(figure, theme);
     } catch (error) {
       showSource(figure);

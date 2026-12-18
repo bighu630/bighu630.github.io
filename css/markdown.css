@@ -16,26 +16,9 @@
   --markdown-header: rgba(156, 231, 212, 0.13);
 }
 
-:is(article, .article.md) :is(h2, h3, h4, h5, h6) {
-  color: var(--color-text, inherit);
-  font-weight: 700;
-  line-height: 1.4;
-  margin-block: 1.55em 0.6em;
-  scroll-margin-top: 5rem;
-}
-
-:is(article, .article.md) h2 {
-  border-bottom: 1px solid var(--markdown-border);
-  padding-block-end: 0.35em;
-}
-
-:is(article, .article.md) h3 {
-  border-inline-start: 0.2rem solid var(--markdown-accent);
-  padding-inline-start: 0.55em;
-}
-
-:is(article, .article.md) :is(h4, h5, h6) {
-  color: var(--markdown-accent);
+/* Volantis 用标题的 ::before 给固定导航栏留出锚点空间。 */
+.article.md :is(h2, h3, h4):not(.title) {
+  font-weight: 650;
 }
 
 :is(article, .article.md) :is(p, li, td) strong {
@@ -163,18 +146,36 @@
   margin-inline: auto;
 }
 
-.markdown-diagram-message {
-  padding: 0.75rem 0.9rem 0;
+.markdown-diagram-message,
+.markdown-diagram .markdown-diagram-fallback > summary {
+  padding: 0.75rem 0.9rem;
 }
 
-:is(article, .article.md) .markdown-diagram-source {
-  background: var(--markdown-surface);
-  color: var(--color-text, inherit);
+.markdown-diagram .markdown-diagram-fallback {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.markdown-diagram .markdown-diagram-fallback > summary {
+  background: var(--markdown-surface, #eef1f4);
+  color: var(--color-text, #384049);
+  margin: 0;
+}
+
+.markdown-diagram .markdown-diagram-fallback > summary:hover::after {
+  content: none;
+}
+
+.markdown-diagram .markdown-diagram-fallback[hidden],
+.markdown-diagram .markdown-diagram-source[hidden] {
+  display: none;
+}
+
+.article.md .markdown-diagram pre.markdown-diagram-source {
+  background: #20272e;
+  color: #eaf0f6;
   margin: 0;
   padding: 0.75rem 0.9rem;
   overflow-x: auto;
-}
-
-.markdown-diagram-source[hidden] {
-  display: none;
 }
