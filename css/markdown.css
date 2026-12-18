@@ -1,0 +1,180 @@
+:is(article, .article.md) {
+  --markdown-accent: #0b6b5c;
+  --markdown-link: #135da6;
+  --markdown-code: #873818;
+  --markdown-border: rgba(42, 73, 82, 0.22);
+  --markdown-surface: rgba(42, 73, 82, 0.06);
+  --markdown-header: rgba(11, 107, 92, 0.1);
+}
+
+[data-theme="dark"] :is(article, .article.md) {
+  --markdown-accent: #9ce7d4;
+  --markdown-link: #a3cdff;
+  --markdown-code: #ffc6a8;
+  --markdown-border: rgba(226, 239, 245, 0.25);
+  --markdown-surface: rgba(226, 239, 245, 0.08);
+  --markdown-header: rgba(156, 231, 212, 0.13);
+}
+
+:is(article, .article.md) :is(h2, h3, h4, h5, h6) {
+  color: var(--color-text, inherit);
+  font-weight: 700;
+  line-height: 1.4;
+  margin-block: 1.55em 0.6em;
+  scroll-margin-top: 5rem;
+}
+
+:is(article, .article.md) h2 {
+  border-bottom: 1px solid var(--markdown-border);
+  padding-block-end: 0.35em;
+}
+
+:is(article, .article.md) h3 {
+  border-inline-start: 0.2rem solid var(--markdown-accent);
+  padding-inline-start: 0.55em;
+}
+
+:is(article, .article.md) :is(h4, h5, h6) {
+  color: var(--markdown-accent);
+}
+
+:is(article, .article.md) :is(p, li, td) strong {
+  color: var(--color-text, inherit);
+  font-weight: 750;
+}
+
+:is(article, .article.md) :is(p, li, td) a:not(.headerlink) {
+  color: var(--markdown-link);
+  text-decoration: underline;
+  text-underline-offset: 0.19em;
+}
+
+:is(article, .article.md) :not(pre) > code {
+  background: var(--markdown-surface);
+  border: 1px solid var(--markdown-border);
+  color: var(--markdown-code);
+  border-radius: 0.25em;
+  padding: 0.08em 0.32em;
+  overflow-wrap: anywhere;
+}
+
+:is(article, .article.md) li + li {
+  margin-block-start: 0.3em;
+}
+
+:is(article, .article.md) li::marker {
+  color: var(--markdown-accent);
+}
+
+:is(article, .article.md) blockquote,
+.markdown-callout {
+  background: var(--markdown-surface, rgba(42, 73, 82, 0.06));
+  border: 0;
+  border-inline-start: 0.25rem solid var(--callout-accent, var(--markdown-accent, #0b6b5c));
+  border-radius: 0.3rem;
+  color: var(--color-text, inherit);
+  margin: 1.2em 0;
+  padding: 0.75em 1em;
+}
+
+:is(article, .article.md) blockquote > :first-child,
+.markdown-callout > :first-child {
+  margin-block-start: 0;
+}
+
+:is(article, .article.md) blockquote > :last-child,
+.markdown-callout > :last-child {
+  margin-block-end: 0;
+}
+
+.markdown-callout-note { --callout-accent: var(--markdown-link); }
+.markdown-callout-important { --callout-accent: #7645a6; }
+.markdown-callout-warning { --callout-accent: #8c5409; }
+.markdown-callout-caution { --callout-accent: #ab353d; }
+
+[data-theme="dark"] .markdown-callout-important { --callout-accent: #d7b6ff; }
+[data-theme="dark"] .markdown-callout-warning { --callout-accent: #ffd08a; }
+[data-theme="dark"] .markdown-callout-caution { --callout-accent: #ffb0b4; }
+
+.markdown-callout .markdown-callout-title {
+  color: var(--callout-accent, var(--markdown-accent, inherit));
+  font-weight: 700;
+  margin-block-end: 0.4em;
+}
+
+.markdown-table,
+.markdown-diagram {
+  max-inline-size: 100%;
+  min-inline-size: 0;
+  margin: 1.25em 0;
+  border: 1px solid var(--markdown-border, rgba(42, 73, 82, 0.22));
+  border-radius: 0.45rem;
+  overflow-x: auto;
+}
+
+:is(article, .article.md) .markdown-table > table {
+  display: table;
+  width: 100%;
+  margin: 0;
+  border-collapse: collapse;
+  font-size: 0.9375em;
+}
+
+.markdown-table :is(th, td) {
+  min-inline-size: 6rem;
+  padding: 0.55em 0.75em;
+  border: 0;
+  border-block-end: 1px solid var(--markdown-border);
+  vertical-align: top;
+}
+
+.markdown-table th {
+  background: var(--markdown-header);
+  color: var(--color-text, inherit);
+  font-weight: 700;
+}
+
+.markdown-table tbody tr:nth-child(even) {
+  background: var(--markdown-surface);
+}
+
+.markdown-table tbody tr:last-child td {
+  border-block-end: 0;
+}
+
+:is(article, .article.md) .markdown-diagram {
+  background: var(--color-card, #fff);
+  box-sizing: border-box;
+}
+
+.markdown-diagram-output {
+  overflow-x: auto;
+  padding: 0.75rem;
+}
+
+.markdown-diagram-output:focus-visible {
+  outline: 2px solid var(--markdown-accent);
+  outline-offset: -2px;
+}
+
+.markdown-diagram-output > svg {
+  display: block;
+  height: auto;
+  margin-inline: auto;
+}
+
+.markdown-diagram-message {
+  padding: 0.75rem 0.9rem 0;
+}
+
+:is(article, .article.md) .markdown-diagram-source {
+  background: var(--markdown-surface);
+  color: var(--color-text, inherit);
+  margin: 0;
+  padding: 0.75rem 0.9rem;
+  overflow-x: auto;
+}
+
+.markdown-diagram-source[hidden] {
+  display: none;
+}
