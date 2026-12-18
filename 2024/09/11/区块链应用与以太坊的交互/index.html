@@ -76,25 +76,25 @@ style-src 'self' https: 'unsafe-inline' *;
   display: none;
 }
 :root {
-  --color-site-body: #f4f4f4;
-  --color-site-bg: #f4f4f4;
+  --color-site-body: #f5f6f8;
+  --color-site-bg: #f5f6f8;
   --color-site-inner: #fff;
   --color-site-footer: #666;
   --color-card: #fff;
-  --color-text: #444;
-  --color-block: #181818;
-  --color-inlinecode: #d56d28;
-  --color-codeblock: #343a3c;
-  --color-h1: #444;
-  --color-h2: #444;
-  --color-h3: #444;
-  --color-h4: #444;
-  --color-h5: #444;
-  --color-h6: #444;
-  --color-p: #444;
-  --color-list: #666;
-  --color-list-hl: #333;
-  --color-meta: #888;
+  --color-text: #2c343d;
+  --color-block: #f3f5f8;
+  --color-inlinecode: #b94726;
+  --color-codeblock: #1e222a;
+  --color-h1: #1b232c;
+  --color-h2: #1b232c;
+  --color-h3: #222b35;
+  --color-h4: #2b3540;
+  --color-h5: #2b3540;
+  --color-h6: #4a5562;
+  --color-p: #333c47;
+  --color-list: #596573;
+  --color-list-hl: #1f2730;
+  --color-meta: #7d8895;
   --color-read-bkg: #e0d8c8;
   --color-read-post: #f8f1e2;
   --color-copyright-bkg: #f5f5f5;
@@ -150,7 +150,7 @@ body {
   background-color: var(--color-site-body);
   text-rendering: optimizelegibility;
   -webkit-tap-highlight-color: rgba(0,0,0,0);
-  line-height: 1.75;
+  line-height: 1.8;
   -webkit-text-size-adjust: 100%;
   -ms-text-size-adjust: 100%;
 }
@@ -214,7 +214,7 @@ hr {
   border: 0;
   border-radius: 1px;
   -webkit-border-radius: 1px;
-  border-bottom: 1px solid rgba(68,68,68,0.1);
+  border-bottom: 1px solid rgba(44,52,61,0.1);
 }
 button,
 input {
@@ -495,7 +495,7 @@ button {
   width: 32px;
   top: 0;
   left: 5px;
-  color: rgba(68,68,68,0.75);
+  color: rgba(51,60,71,0.75);
 }
 .cover-wrapper .cover-body .m_search .input {
   display: -webkit-box /* OLD - iOS 6-, Safari 3.1-6 */;
@@ -550,8 +550,8 @@ button {
   -o-flex-wrap: wrap;
   -ms-flex-wrap: wrap;
   align-items: stretch;
-  border-radius: 4px;
-  -webkit-border-radius: 4px;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
   user-select: none;
   -webkit-user-select: none;
   -moz-user-select: none;
@@ -642,8 +642,8 @@ button {
 .cover-wrapper.dock .menu,
 .cover-wrapper.featured .menu,
 .cover-wrapper.focus .menu {
-  border-radius: 6px;
-  -webkit-border-radius: 6px;
+  border-radius: 8px;
+  -webkit-border-radius: 8px;
 }
 .cover-wrapper.dock .menu .list-h a,
 .cover-wrapper.featured .menu .list-h a,
@@ -658,12 +658,12 @@ button {
   align-items: center;
   padding: 12px;
   line-height: 24px;
-  border-radius: 4px;
-  -webkit-border-radius: 4px;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
   border-bottom: none;
   text-align: center;
   align-content: flex-end;
-  color: rgba(68,68,68,0.7);
+  color: rgba(44,52,61,0.7);
   font-size: 1.5rem;
 }
 @media screen and (max-width: 500px) {
@@ -807,37 +807,37 @@ button {
   }
   :root:not([color-scheme]) {
     --color-site-body: #121212;
-    --color-read-bkg: #222;
-    --color-read-post: #444;
-    --color-site-bg: #222;
-    --color-site-inner: #eee;
-    --color-site-footer: #aaa;
-    --color-card: #444;
-    --color-text: #eee;
-    --color-block: #3a3a3a;
-    --color-codeblock: #343a3c;
-    --color-inlinecode: #d56d28;
-    --color-h1: #eee;
-    --color-h2: #eee;
-    --color-h3: #ddd;
-    --color-h4: #ddd;
-    --color-h5: #ddd;
-    --color-h6: #ddd;
-    --color-p: #bbb;
-    --color-list: #aaa;
-    --color-list-hl: #ccc;
-    --color-meta: #888;
-    --color-link: #888;
+    --color-read-bkg: #15181e;
+    --color-read-post: #1e222a;
+    --color-site-bg: #15181e;
+    --color-site-inner: #e8edf4;
+    --color-site-footer: #9aa5b4;
+    --color-card: #1e222a;
+    --color-text: #e2e8f0;
+    --color-block: #262c36;
+    --color-codeblock: #181b22;
+    --color-inlinecode: #f5a97f;
+    --color-h1: #f0f4f8;
+    --color-h2: #f0f4f8;
+    --color-h3: #e2e8f0;
+    --color-h4: #d5dde7;
+    --color-h5: #d5dde7;
+    --color-h6: #a6b3c2;
+    --color-p: #cbd4e0;
+    --color-list: #9aa6b5;
+    --color-list-hl: #e2e8f0;
+    --color-meta: #8b97a7;
+    --color-link: #8b97a7;
     --color-copyright-bkg: #21252b;
   }
   :root:not([color-scheme]) img {
-    filter: brightness(70%) !important;
+    filter: brightness(88%) !important;
   }
   :root:not([color-scheme]) .blur {
-    background: rgba(34,34,34,0.9) !important;
+    background: rgba(21,24,30,0.9) !important;
   }
   :root:not([color-scheme]) .white-box.blur {
-    background: rgba(68,68,68,0.9) !important;
+    background: rgba(30,34,42,0.9) !important;
   }
   :root:not([color-scheme]) .nav-main .u-search-input {
     background: var(--color-card) !important;
@@ -879,37 +879,37 @@ button {
 }
 [color-scheme='dark'] {
   --color-site-body: #121212;
-  --color-read-bkg: #222;
-  --color-read-post: #444;
-  --color-site-bg: #222;
-  --color-site-inner: #eee;
-  --color-site-footer: #aaa;
-  --color-card: #444;
-  --color-text: #eee;
-  --color-block: #3a3a3a;
-  --color-codeblock: #343a3c;
-  --color-inlinecode: #d56d28;
-  --color-h1: #eee;
-  --color-h2: #eee;
-  --color-h3: #ddd;
-  --color-h4: #ddd;
-  --color-h5: #ddd;
-  --color-h6: #ddd;
-  --color-p: #bbb;
-  --color-list: #aaa;
-  --color-list-hl: #ccc;
-  --color-meta: #888;
-  --color-link: #888;
+  --color-read-bkg: #15181e;
+  --color-read-post: #1e222a;
+  --color-site-bg: #15181e;
+  --color-site-inner: #e8edf4;
+  --color-site-footer: #9aa5b4;
+  --color-card: #1e222a;
+  --color-text: #e2e8f0;
+  --color-block: #262c36;
+  --color-codeblock: #181b22;
+  --color-inlinecode: #f5a97f;
+  --color-h1: #f0f4f8;
+  --color-h2: #f0f4f8;
+  --color-h3: #e2e8f0;
+  --color-h4: #d5dde7;
+  --color-h5: #d5dde7;
+  --color-h6: #a6b3c2;
+  --color-p: #cbd4e0;
+  --color-list: #9aa6b5;
+  --color-list-hl: #e2e8f0;
+  --color-meta: #8b97a7;
+  --color-link: #8b97a7;
   --color-copyright-bkg: #21252b;
 }
 [color-scheme='dark'] img {
-  filter: brightness(70%) !important;
+  filter: brightness(88%) !important;
 }
 [color-scheme='dark'] .blur {
-  background: rgba(34,34,34,0.9) !important;
+  background: rgba(21,24,30,0.9) !important;
 }
 [color-scheme='dark'] .white-box.blur {
-  background: rgba(68,68,68,0.9) !important;
+  background: rgba(30,34,42,0.9) !important;
 }
 [color-scheme='dark'] .nav-main .u-search-input {
   background: var(--color-card) !important;
@@ -1091,7 +1091,7 @@ button {
   height: 64px;
 }
 .l_header .nav-sub {
-  max-width: 1400px;
+  max-width: 1240px;
   margin: auto;
 }
 .l_header .nav-sub .title {
@@ -1373,8 +1373,8 @@ ul.nav-list-h>li {
   -ms-justify-content: center;
   height: 100%;
   line-height: 2.4;
-  border-radius: 4px;
-  -webkit-border-radius: 4px;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
 }
 ul.nav-list-h>li >a {
   -webkit-font-smoothing: antialiased;
@@ -1390,9 +1390,9 @@ ul.list-v {
   background: var(--color-card);
   box-shadow: 0 2px 4px 0px rgba(0,0,0,0.08), 0 4px 8px 0px rgba(0,0,0,0.08), 0 8px 16px 0px rgba(0,0,0,0.08);
   -webkit-box-shadow: 0 2px 4px 0px rgba(0,0,0,0.08), 0 4px 8px 0px rgba(0,0,0,0.08), 0 8px 16px 0px rgba(0,0,0,0.08);
-  margin-top: -6px;
-  border-radius: 4px;
-  -webkit-border-radius: 4px;
+  margin-top: -8px;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
   padding: 8px 0;
 }
 ul.list-v.show {
@@ -1673,7 +1673,7 @@ ul.list-v >li>a:hover {
   right: calc(100% - 0.5 * 16px);
 }
 #wrapper {
-  max-width: 1400px;
+  max-width: 1240px;
   margin: auto;
 }
 @media screen and (min-width: 2048px) {
@@ -1718,16 +1718,16 @@ ul.list-v >li>a:hover {
 .l_header {
   max-width: 65vw;
   left: calc((100% - 65vw) * 0.5);
-  border-bottom-left-radius: 8px;
-  border-bottom-right-radius: 8px;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
 }
 @media screen and (max-width: 2048px) {
   .l_header {
-    max-width: 1432px;
-    left: calc((100% - 1432px) * 0.5);
+    max-width: 1272px;
+    left: calc((100% - 1272px) * 0.5);
   }
 }
-@media screen and (max-width: 1432px) {
+@media screen and (max-width: 1272px) {
   .l_header {
     left: 0;
     border-radius: 0;
@@ -1877,7 +1877,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
     debug: false,
     cdn: {"js":{"app":"/js/app.js","parallax":"/js/plugins/parallax.js","rightMenu":"/js/plugins/rightMenu.js","rightMenus":"/js/plugins/rightMenus.js","sites":"/js/plugins/tags/sites.js","friends":"/js/plugins/tags/friends.js","contributors":"/js/plugins/tags/contributors.js","search":"/js/search/hexo.js"},"css":{"style":"/css/style.css"}},
     default: {"avatar":"https://unpkg.com/volantis-static@0.0.1654736714924/media/placeholder/avatar/round/3442075.svg","link":"https://unpkg.com/volantis-static@0.0.1654736714924/media/placeholder/link/8f277b4ee0ecd.svg","cover":"https://unpkg.com/volantis-static@0.0.1654736714924/media/placeholder/cover/76b86c0226ffd.svg","image":"https://unpkg.com/volantis-static@0.0.1654736714924/media/placeholder/image/2659360.svg"},
-    lastupdate: new Date(1797577852178),
+    lastupdate: new Date(1797580158672),
     sidebar: {
       for_page: ["blogger","category","tagcloud","donate"],
       for_post: ["toc","post","blogger"],
@@ -2741,49 +2741,49 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
 </ul>
 <p>对于一些简单的调用，通过上面两种方式是可行的，例如我们只是做一些nft的构造，通过钱包是最合适的。但是对于向arbitrum这类<br>链上的应用，如果要做一个交互式单步证明，在这个过程中我需要监控链上合约抛出的event,分析event并构造出相应结果。<br>这个时候钱包就很难插手，而如果主动构造交易并签名，那么过程太繁琐。实际上以太坊上已经提供了相关的工具链。</p>
 <p>我们要谈的交互方式就是，通过以太坊支持的工具链实现与以太坊的交互</p>
-<h3 id="工具链"><a href="#工具链" class="headerlink" title="工具链"></a>工具链</h3><p><img src="https://pic.imgdb.cn/item/66e152a4d9c307b7e9c4c8ac.png" class="lazyload" data-srcset="https://pic.imgdb.cn/item/66e152a4d9c307b7e9c4c8ac.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="工具链"></p>
+<h3 id="工具链"><a href="#工具链" class="headerlink" title="工具链"></a>工具链</h3><figure class="markdown-figure gallery" data-group="post-gallery"><a class="fancybox markdown-image-link" target="_blank" rel="noopener" href="https://pic.imgdb.cn/item/66e152a4d9c307b7e9c4c8ac.png" data-fancybox="post-gallery" pjax-fancybox="" data-caption="工具链"><img src="https://pic.imgdb.cn/item/66e152a4d9c307b7e9c4c8ac.png" class="lazyload" data-srcset="https://pic.imgdb.cn/item/66e152a4d9c307b7e9c4c8ac.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="工具链"></a><figcaption class="markdown-figcaption">工具链</figcaption></figure>
 <p>简单而言是使用以太坊工具将sol的合约代码转换成go的类文件，并对调用细节进行封装。<br>而在应用层（arbitrum,chainlink这一层）可以直接将对应参数传过去就可以.</p>
 <p><strong>以arbitrum为例:</strong></p>
 <h4 id="生成go代码"><a href="#生成go代码" class="headerlink" title="生成go代码"></a>生成go代码</h4><p>生成工具在： <a target="_blank" rel="noopener" href="https://github.com/OffchainLabs/nitro/blob/master/solgen/gen.go">https://github.com/OffchainLabs/nitro/blob/master/solgen/gen.go</a><br>由于arbitrum用到链makefile,所我们没法通过运行这个文件（go run gen.go）的方式,去生成合约文件。<br>不过实际上这是一个路径的问题，在代码的第71行：</p>
-<pre><code class="language-go">    filePaths, err := filepath.Glob(filepath.Join(parent, &quot;contracts&quot;, &quot;build&quot;, &quot;contracts&quot;, &quot;src&quot;, &quot;*&quot;, &quot;*.sol&quot;, &quot;*.json&quot;))
+<div class="markdown-codeblock" data-lang="Go"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Go</span></div><pre><code class="language-go">    filePaths, err := filepath.Glob(filepath.Join(parent, "contracts", "build", "contracts", "src", "*", "*.sol", "*.json"))
 	if err != nil {
 		log.Fatal(err)
 	}
 
-	filePathsSafeSmartAccount, err := filepath.Glob(filepath.Join(parent, &quot;safe-smart-account&quot;, &quot;build&quot;, &quot;artifacts&quot;, &quot;contracts&quot;, &quot;*&quot;, &quot;*.sol&quot;, &quot;*.json&quot;))
+	filePathsSafeSmartAccount, err := filepath.Glob(filepath.Join(parent, "safe-smart-account", "build", "artifacts", "contracts", "*", "*.sol", "*.json"))
 	if err != nil {
 		log.Fatal(err)
 	}
-	filePathsSafeSmartAccountOuter, err := filepath.Glob(filepath.Join(parent, &quot;safe-smart-account&quot;, &quot;build&quot;, &quot;artifacts&quot;, &quot;contracts&quot;, &quot;*.sol&quot;, &quot;*.json&quot;))
+	filePathsSafeSmartAccountOuter, err := filepath.Glob(filepath.Join(parent, "safe-smart-account", "build", "artifacts", "contracts", "*.sol", "*.json"))
 	if err != nil {
 		log.Fatal(err)
 	}
-</code></pre>
+</code></pre></div>
 <p>这里实际上就指定了合约代码的路径，当然如果只是初次下载合约文件应该是看不到build目录的，需要在合约所在项目构建一下，才能生成这个build文件</p>
 <p>构造方法：</p>
-<pre><code class="language-sh">yarn --cwd contracts build
+<div class="markdown-codeblock" data-lang="Shell"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Shell</span></div><pre><code class="language-sh">yarn --cwd contracts build
 yarn --cwd contracts build:forge:yul
 # 其实就是hardhat compile的产物
-</code></pre>
-<p>然后就会在solgen这个目录下生成对应的go文件<br><img src="https://pic.imgdb.cn/item/66e159acd9c307b7e9cfc23f.png" class="lazyload" data-srcset="https://pic.imgdb.cn/item/66e159acd9c307b7e9cfc23f.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="solgen"></p>
+</code></pre></div>
+<p>然后就会在solgen这个目录下生成对应的go文件<br><a class="fancybox markdown-image-link markdown-inline-image-link" target="_blank" rel="noopener" href="https://pic.imgdb.cn/item/66e159acd9c307b7e9cfc23f.png" data-fancybox="post-gallery" pjax-fancybox="" data-caption="solgen"><img src="https://pic.imgdb.cn/item/66e159acd9c307b7e9cfc23f.png" class="lazyload" data-srcset="https://pic.imgdb.cn/item/66e159acd9c307b7e9cfc23f.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="solgen"></a></p>
 <p>我们具体看一下这个生成的代码怎么用</p>
 <h4 id="使用生成的代码"><a href="#使用生成的代码" class="headerlink" title="使用生成的代码"></a>使用生成的代码</h4><p>首先可以看到在生成的代码中，每一个合约都有一个对应的类<br>eg：</p>
-<pre><code class="language-go">// ChallengeLibTransactorRaw is an auto generated low-level write-only Go binding around an Ethereum contract.
+<div class="markdown-codeblock" data-lang="Go"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Go</span></div><pre><code class="language-go">// ChallengeLibTransactorRaw is an auto generated low-level write-only Go binding around an Ethereum contract.
 type ChallengeLibTransactorRaw struct {
 	Contract *ChallengeLibTransactor // Generic write-only contract binding to access the raw methods on
 }
-</code></pre>
+</code></pre></div>
 <p>合约中的方法则对应到类的方法</p>
 <p>eg:</p>
-<pre><code class="language-go">// Solidity: function oneStepProveExecution(uint64 challengeIndex, (uint256,uint256,bytes32[],uint256) selection, bytes proof) returns()
+<div class="markdown-codeblock" data-lang="Go"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Go</span></div><pre><code class="language-go">// Solidity: function oneStepProveExecution(uint64 challengeIndex, (uint256,uint256,bytes32[],uint256) selection, bytes proof) returns()
 func (_ChallengeManager *ChallengeManagerTransactor) OneStepProveExecution(opts *bind.TransactOpts, challengeIndex uint64, selection ChallengeLibSegmentSelection, proof []byte) (*types.Transaction, error) {
-	return _ChallengeManager.contract.Transact(opts, &quot;oneStepProveExecution&quot;, challengeIndex, selection, proof)
+	return _ChallengeManager.contract.Transact(opts, "oneStepProveExecution", challengeIndex, selection, proof)
 }
-</code></pre>
+</code></pre></div>
 <p>其中关键在与这里的opts,如果我们继续进到这个Transact方法里面会发现，链上的信息都是由这里的opts获取的，用户签名接口，用户信息等</p>
 <p>那么对于一个合约调用就分为两部分，一是调用参数，也就是这里的opts和合约参数，一是对接一台的的client</p>
 <h4 id="参数"><a href="#参数" class="headerlink" title="参数"></a>参数</h4><p>进入到这里的opts,这是以太坊里面的数据结构</p>
-<pre><code class="language-go">// valid Ethereum transaction.
+<div class="markdown-codeblock" data-lang="Go"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Go</span></div><pre><code class="language-go">// valid Ethereum transaction.
 type TransactOpts struct {
 	From   common.Address // Ethereum account to send the transaction from
 	Nonce  *big.Int       // Nonce to use for the transaction execution (nil = use pending state)
@@ -2800,12 +2800,12 @@ type TransactOpts struct {
 
 	NoSend bool // Do all transact steps but do not send the transaction
 }
-</code></pre>
+</code></pre></div>
 <p>我们可以看到，这里包含用户信息的签名数据</p>
 <p>对于链下的开发者，我们需要构造这个结构，来调用方法</p>
 <h4 id="client"><a href="#client" class="headerlink" title="client"></a>client</h4><p>我们有链合约的调用参数，那么就需要有一个client来为我们发送交易，（虽然构造交易的时候也用到链client,但这都是已经被工具封装好的，开发者没必要细究它是怎么构建的）</p>
 <p>实际上client是在我们构建合约对象时构建的</p>
-<pre><code class="language-go">// NewChallengeManager creates a new instance of ChallengeManager, bound to a specific deployed contract.
+<div class="markdown-codeblock" data-lang="Go"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Go</span></div><pre><code class="language-go">// NewChallengeManager creates a new instance of ChallengeManager, bound to a specific deployed contract.
 func NewChallengeManager(address common.Address, backend bind.ContractBackend) (*ChallengeManager, error) {
 	contract, err := bindChallengeManager(address, backend, backend, backend)
 	if err != nil {
@@ -2813,10 +2813,10 @@ func NewChallengeManager(address common.Address, backend bind.ContractBackend) (
 	}
 	return &amp;ChallengeManager{ChallengeManagerCaller: ChallengeManagerCaller{contract: contract}, ChallengeManagerTransactor: ChallengeManagerTransactor{contract: contract}, ChallengeManagerFilterer: ChallengeManagerFilterer{contract: contract}}, nil
 }
-</code></pre>
+</code></pre></div>
 <p>在构建ChallengeManger这个合约对象时，我们需要给他一个backend,这里的backend就是链的client,地址也就是链上的合约地址</p>
 <p>可以看到backend也是bind这个包里面的，实际上它也是以太坊源码里面的包</p>
-<pre><code class="language-go">type ContractBackend interface {
+<div class="markdown-codeblock" data-lang="Go"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Go</span></div><pre><code class="language-go">type ContractBackend interface {
 	ContractCaller
 	ContractTransactor
 	ContractFilterer
@@ -2851,9 +2851,9 @@ type ContractTransactor interface {
 type ContractFilterer interface {
 	ethereum.LogFilterer
 }
-</code></pre>
+</code></pre></div>
 <p>这个client看起来构造很麻烦，实际上也是有迹可循的，这里面都是以太坊里的数据结构，所以理论上以太坊里面已经有对象实现了这些接口</p>
-<pre><code class="language-go">type Client struct {
+<div class="markdown-codeblock" data-lang="Go"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Go</span></div><pre><code class="language-go">type Client struct {
 	c rpc.ClientInterface
 }
 type ClientInterface interface {
@@ -2878,7 +2878,7 @@ type Client struct {
 	batchItemLimit       int
 	batchResponseMaxSize int
 
-	// writeConn is used for writing to the connection on the caller&#39;s goroutine. It should
+	// writeConn is used for writing to the connection on the caller's goroutine. It should
 	// only be accessed outside of dispatch, with the write lock held. The write lock is
 	// taken by sending on reqInit and released by sending on reqSent.
 	writeConn jsonWriter
@@ -2894,7 +2894,7 @@ type Client struct {
 	reqSent     chan error       // signals write completion, releases write lock
 	reqTimeout  chan *requestOp  // removes response IDs when call timeout expires
 }
-</code></pre>
+</code></pre></div>
 
   </div>
   
@@ -4121,7 +4121,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
   <script>
-  let imgs = ["https://s2.loli.net/2025/11/09/CpoNiYmAb4vFz62.jpg","https://s2.loli.net/2025/11/09/nyKS8rqLFWDcBiu.jpg","https://s2.loli.net/2025/11/09/PYz43MRaA9jrpK7.jpg","https://s2.loli.net/2025/11/08/wX74cxskYAZfoq2.jpg","https://s2.loli.net/2025/11/09/F27WeJyEDSovKUh.png","https://s2.loli.net/2025/11/09/5wRVWvihsxN7UXP.png","https://s2.loli.net/2025/11/09/jxUSm7vIFrkiQcN.jpg","https://s2.loli.net/2025/11/09/cWVthouLlwg7NS3.jpg","https://s2.loli.net/2025/11/09/w6VnIOq3Bu4e8yr.png"];
+  let imgs = ["https://s2.loli.net/2025/11/09/PYz43MRaA9jrpK7.jpg","https://s2.loli.net/2025/11/09/jxUSm7vIFrkiQcN.jpg","https://s2.loli.net/2025/11/08/wX74cxskYAZfoq2.jpg","https://s2.loli.net/2025/11/09/CpoNiYmAb4vFz62.jpg","https://s2.loli.net/2025/11/09/w6VnIOq3Bu4e8yr.png","https://s2.loli.net/2025/11/09/5wRVWvihsxN7UXP.png","https://s2.loli.net/2025/11/09/nyKS8rqLFWDcBiu.jpg","https://s2.loli.net/2025/11/09/cWVthouLlwg7NS3.jpg","https://s2.loli.net/2025/11/09/F27WeJyEDSovKUh.png"];
   let index = 0;
   let IntervalParallax = null;
 

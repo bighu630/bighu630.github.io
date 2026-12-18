@@ -63,7 +63,7 @@ style-src 'self' https: 'unsafe-inline' *;
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://unpkg.com/volantis-static@0.0.1654736714924/media/org.volantis/blog/favicon/android-chrome-192x192.png">
 <meta property="article:published_time" content="2024-09-02T06:05:14.000Z">
-<meta property="article:modified_time" content="2026-12-18T06:29:16.870Z">
+<meta property="article:modified_time" content="2026-12-18T07:34:37.061Z">
 <meta property="article:author" content="[object Object]">
 <meta property="article:tag" content="MPT">
 <meta property="article:tag" content="以太坊">
@@ -75,25 +75,25 @@ style-src 'self' https: 'unsafe-inline' *;
   display: none;
 }
 :root {
-  --color-site-body: #f4f4f4;
-  --color-site-bg: #f4f4f4;
+  --color-site-body: #f5f6f8;
+  --color-site-bg: #f5f6f8;
   --color-site-inner: #fff;
   --color-site-footer: #666;
   --color-card: #fff;
-  --color-text: #444;
-  --color-block: #181818;
-  --color-inlinecode: #d56d28;
-  --color-codeblock: #343a3c;
-  --color-h1: #444;
-  --color-h2: #444;
-  --color-h3: #444;
-  --color-h4: #444;
-  --color-h5: #444;
-  --color-h6: #444;
-  --color-p: #444;
-  --color-list: #666;
-  --color-list-hl: #333;
-  --color-meta: #888;
+  --color-text: #2c343d;
+  --color-block: #f3f5f8;
+  --color-inlinecode: #b94726;
+  --color-codeblock: #1e222a;
+  --color-h1: #1b232c;
+  --color-h2: #1b232c;
+  --color-h3: #222b35;
+  --color-h4: #2b3540;
+  --color-h5: #2b3540;
+  --color-h6: #4a5562;
+  --color-p: #333c47;
+  --color-list: #596573;
+  --color-list-hl: #1f2730;
+  --color-meta: #7d8895;
   --color-read-bkg: #e0d8c8;
   --color-read-post: #f8f1e2;
   --color-copyright-bkg: #f5f5f5;
@@ -149,7 +149,7 @@ body {
   background-color: var(--color-site-body);
   text-rendering: optimizelegibility;
   -webkit-tap-highlight-color: rgba(0,0,0,0);
-  line-height: 1.75;
+  line-height: 1.8;
   -webkit-text-size-adjust: 100%;
   -ms-text-size-adjust: 100%;
 }
@@ -213,7 +213,7 @@ hr {
   border: 0;
   border-radius: 1px;
   -webkit-border-radius: 1px;
-  border-bottom: 1px solid rgba(68,68,68,0.1);
+  border-bottom: 1px solid rgba(44,52,61,0.1);
 }
 button,
 input {
@@ -494,7 +494,7 @@ button {
   width: 32px;
   top: 0;
   left: 5px;
-  color: rgba(68,68,68,0.75);
+  color: rgba(51,60,71,0.75);
 }
 .cover-wrapper .cover-body .m_search .input {
   display: -webkit-box /* OLD - iOS 6-, Safari 3.1-6 */;
@@ -549,8 +549,8 @@ button {
   -o-flex-wrap: wrap;
   -ms-flex-wrap: wrap;
   align-items: stretch;
-  border-radius: 4px;
-  -webkit-border-radius: 4px;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
   user-select: none;
   -webkit-user-select: none;
   -moz-user-select: none;
@@ -641,8 +641,8 @@ button {
 .cover-wrapper.dock .menu,
 .cover-wrapper.featured .menu,
 .cover-wrapper.focus .menu {
-  border-radius: 6px;
-  -webkit-border-radius: 6px;
+  border-radius: 8px;
+  -webkit-border-radius: 8px;
 }
 .cover-wrapper.dock .menu .list-h a,
 .cover-wrapper.featured .menu .list-h a,
@@ -657,12 +657,12 @@ button {
   align-items: center;
   padding: 12px;
   line-height: 24px;
-  border-radius: 4px;
-  -webkit-border-radius: 4px;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
   border-bottom: none;
   text-align: center;
   align-content: flex-end;
-  color: rgba(68,68,68,0.7);
+  color: rgba(44,52,61,0.7);
   font-size: 1.5rem;
 }
 @media screen and (max-width: 500px) {
@@ -806,37 +806,37 @@ button {
   }
   :root:not([color-scheme]) {
     --color-site-body: #121212;
-    --color-read-bkg: #222;
-    --color-read-post: #444;
-    --color-site-bg: #222;
-    --color-site-inner: #eee;
-    --color-site-footer: #aaa;
-    --color-card: #444;
-    --color-text: #eee;
-    --color-block: #3a3a3a;
-    --color-codeblock: #343a3c;
-    --color-inlinecode: #d56d28;
-    --color-h1: #eee;
-    --color-h2: #eee;
-    --color-h3: #ddd;
-    --color-h4: #ddd;
-    --color-h5: #ddd;
-    --color-h6: #ddd;
-    --color-p: #bbb;
-    --color-list: #aaa;
-    --color-list-hl: #ccc;
-    --color-meta: #888;
-    --color-link: #888;
+    --color-read-bkg: #15181e;
+    --color-read-post: #1e222a;
+    --color-site-bg: #15181e;
+    --color-site-inner: #e8edf4;
+    --color-site-footer: #9aa5b4;
+    --color-card: #1e222a;
+    --color-text: #e2e8f0;
+    --color-block: #262c36;
+    --color-codeblock: #181b22;
+    --color-inlinecode: #f5a97f;
+    --color-h1: #f0f4f8;
+    --color-h2: #f0f4f8;
+    --color-h3: #e2e8f0;
+    --color-h4: #d5dde7;
+    --color-h5: #d5dde7;
+    --color-h6: #a6b3c2;
+    --color-p: #cbd4e0;
+    --color-list: #9aa6b5;
+    --color-list-hl: #e2e8f0;
+    --color-meta: #8b97a7;
+    --color-link: #8b97a7;
     --color-copyright-bkg: #21252b;
   }
   :root:not([color-scheme]) img {
-    filter: brightness(70%) !important;
+    filter: brightness(88%) !important;
   }
   :root:not([color-scheme]) .blur {
-    background: rgba(34,34,34,0.9) !important;
+    background: rgba(21,24,30,0.9) !important;
   }
   :root:not([color-scheme]) .white-box.blur {
-    background: rgba(68,68,68,0.9) !important;
+    background: rgba(30,34,42,0.9) !important;
   }
   :root:not([color-scheme]) .nav-main .u-search-input {
     background: var(--color-card) !important;
@@ -878,37 +878,37 @@ button {
 }
 [color-scheme='dark'] {
   --color-site-body: #121212;
-  --color-read-bkg: #222;
-  --color-read-post: #444;
-  --color-site-bg: #222;
-  --color-site-inner: #eee;
-  --color-site-footer: #aaa;
-  --color-card: #444;
-  --color-text: #eee;
-  --color-block: #3a3a3a;
-  --color-codeblock: #343a3c;
-  --color-inlinecode: #d56d28;
-  --color-h1: #eee;
-  --color-h2: #eee;
-  --color-h3: #ddd;
-  --color-h4: #ddd;
-  --color-h5: #ddd;
-  --color-h6: #ddd;
-  --color-p: #bbb;
-  --color-list: #aaa;
-  --color-list-hl: #ccc;
-  --color-meta: #888;
-  --color-link: #888;
+  --color-read-bkg: #15181e;
+  --color-read-post: #1e222a;
+  --color-site-bg: #15181e;
+  --color-site-inner: #e8edf4;
+  --color-site-footer: #9aa5b4;
+  --color-card: #1e222a;
+  --color-text: #e2e8f0;
+  --color-block: #262c36;
+  --color-codeblock: #181b22;
+  --color-inlinecode: #f5a97f;
+  --color-h1: #f0f4f8;
+  --color-h2: #f0f4f8;
+  --color-h3: #e2e8f0;
+  --color-h4: #d5dde7;
+  --color-h5: #d5dde7;
+  --color-h6: #a6b3c2;
+  --color-p: #cbd4e0;
+  --color-list: #9aa6b5;
+  --color-list-hl: #e2e8f0;
+  --color-meta: #8b97a7;
+  --color-link: #8b97a7;
   --color-copyright-bkg: #21252b;
 }
 [color-scheme='dark'] img {
-  filter: brightness(70%) !important;
+  filter: brightness(88%) !important;
 }
 [color-scheme='dark'] .blur {
-  background: rgba(34,34,34,0.9) !important;
+  background: rgba(21,24,30,0.9) !important;
 }
 [color-scheme='dark'] .white-box.blur {
-  background: rgba(68,68,68,0.9) !important;
+  background: rgba(30,34,42,0.9) !important;
 }
 [color-scheme='dark'] .nav-main .u-search-input {
   background: var(--color-card) !important;
@@ -1090,7 +1090,7 @@ button {
   height: 64px;
 }
 .l_header .nav-sub {
-  max-width: 1400px;
+  max-width: 1240px;
   margin: auto;
 }
 .l_header .nav-sub .title {
@@ -1372,8 +1372,8 @@ ul.nav-list-h>li {
   -ms-justify-content: center;
   height: 100%;
   line-height: 2.4;
-  border-radius: 4px;
-  -webkit-border-radius: 4px;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
 }
 ul.nav-list-h>li >a {
   -webkit-font-smoothing: antialiased;
@@ -1389,9 +1389,9 @@ ul.list-v {
   background: var(--color-card);
   box-shadow: 0 2px 4px 0px rgba(0,0,0,0.08), 0 4px 8px 0px rgba(0,0,0,0.08), 0 8px 16px 0px rgba(0,0,0,0.08);
   -webkit-box-shadow: 0 2px 4px 0px rgba(0,0,0,0.08), 0 4px 8px 0px rgba(0,0,0,0.08), 0 8px 16px 0px rgba(0,0,0,0.08);
-  margin-top: -6px;
-  border-radius: 4px;
-  -webkit-border-radius: 4px;
+  margin-top: -8px;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
   padding: 8px 0;
 }
 ul.list-v.show {
@@ -1672,7 +1672,7 @@ ul.list-v >li>a:hover {
   right: calc(100% - 0.5 * 16px);
 }
 #wrapper {
-  max-width: 1400px;
+  max-width: 1240px;
   margin: auto;
 }
 @media screen and (min-width: 2048px) {
@@ -1717,16 +1717,16 @@ ul.list-v >li>a:hover {
 .l_header {
   max-width: 65vw;
   left: calc((100% - 65vw) * 0.5);
-  border-bottom-left-radius: 8px;
-  border-bottom-right-radius: 8px;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
 }
 @media screen and (max-width: 2048px) {
   .l_header {
-    max-width: 1432px;
-    left: calc((100% - 1432px) * 0.5);
+    max-width: 1272px;
+    left: calc((100% - 1272px) * 0.5);
   }
 }
-@media screen and (max-width: 1432px) {
+@media screen and (max-width: 1272px) {
   .l_header {
     left: 0;
     border-radius: 0;
@@ -1876,7 +1876,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
     debug: false,
     cdn: {"js":{"app":"/js/app.js","parallax":"/js/plugins/parallax.js","rightMenu":"/js/plugins/rightMenu.js","rightMenus":"/js/plugins/rightMenus.js","sites":"/js/plugins/tags/sites.js","friends":"/js/plugins/tags/friends.js","contributors":"/js/plugins/tags/contributors.js","search":"/js/search/hexo.js"},"css":{"style":"/css/style.css"}},
     default: {"avatar":"https://unpkg.com/volantis-static@0.0.1654736714924/media/placeholder/avatar/round/3442075.svg","link":"https://unpkg.com/volantis-static@0.0.1654736714924/media/placeholder/link/8f277b4ee0ecd.svg","cover":"https://unpkg.com/volantis-static@0.0.1654736714924/media/placeholder/cover/76b86c0226ffd.svg","image":"https://unpkg.com/volantis-static@0.0.1654736714924/media/placeholder/image/2659360.svg"},
-    lastupdate: new Date(1797577852178),
+    lastupdate: new Date(1797580158672),
     sidebar: {
       for_page: ["blogger","category","tagcloud","donate"],
       for_post: ["toc","post","blogger"],
@@ -2707,7 +2707,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
   <div class="new-meta-item wordcount">
     <a class='notlink'>
       <i class="fa-solid fa-keyboard fa-fw" aria-hidden="true"></i>
-      <p>747 words</p>
+      <p>762 words</p>
     </a>
   </div>
   <div class="new-meta-item readtime">
@@ -2736,7 +2736,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
 <h2 id="为什么以太坊要用MPT数"><a href="#为什么以太坊要用MPT数" class="headerlink" title="为什么以太坊要用MPT数"></a>为什么以太坊要用MPT数</h2><p>1,mpt树优于hash表，在区块连网络中，需要确认世界状态相同 ，hash表需要校验所有的hash</p>
 <p>2.使用序列表会导致插入过程麻烦，插入一条数据，整个链路都要更新</p>
 <h2 id="MPT树是如何恢复的？（世界状态中的mpt树"><a href="#MPT树是如何恢复的？（世界状态中的mpt树" class="headerlink" title="MPT树是如何恢复的？（世界状态中的mpt树)"></a>MPT树是如何恢复的？（世界状态中的mpt树)</h2><p>mpt树的恢复与mpt树的更新是有关系的，在以太坊的生命周期中，世界状态的mpt树是根据更新的方式来改变状态的，具体而言，无论是对树做增删改，最后在数据库中都是插入一个新的key,然后根据这个新的key去更新路径上所有的key(更新的过程也是新建key然后插入进去，老key不会丢失)</p>
-<p><img src="/home/ivhu/.config/Typora/typora-user-images/image-20240906111324142.png" class="lazyload" data-srcset="/home/ivhu/.config/Typora/typora-user-images/image-20240906111324142.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="MTP结构"></p>
+<figure class="markdown-figure gallery markdown-figure-svg" data-group="post-gallery"><a class="fancybox markdown-image-link" href="/img/diagrams/mpt-state-update.svg" data-fancybox="post-gallery" pjax-fancybox="" data-caption="以太坊 MPT 状态更新与历史回滚结构"><img src="/img/diagrams/mpt-state-update.svg" class="lazyload" data-srcset="/img/diagrams/mpt-state-update.svg" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="以太坊 MPT 状态更新与历史回滚结构"></a><figcaption class="markdown-figcaption">以太坊 MPT 状态更新与历史回滚结构</figcaption></figure>
 <p>根据节点的key-v我们可以知道，树的构建是由下而上的，因为父节点在存储是依赖前一节点的hash,当然分支节点中是在各个分支中写入hash,所以分支节点中包含大量的hash。那么当整个实际状态更新时:</p>
 <p>例如node3发生了改变，并不会改变node3此刻对应的key-v ，而是会新建一个node,然后更新node2,node1,使得整个世界状态指向新产生的node3.</p>
 <p>那么这样操作之后，当我们需要回滚时，我们只需要知道在需要回滚的位置的根状态hash,那么整个世界状态就可以根据这个过去的roothash,找回历史装状态，对于上面的例子而言，老的roothash最后会引导你找到老的node3 你将拿到node3被修改之前的状态。</p>
@@ -2770,7 +2770,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
     <div class='new-meta-box'>
       
         
-          <div class="new-meta-item date" itemprop="dateModified" datetime="2026-12-18T14:29:16+08:00">
+          <div class="new-meta-item date" itemprop="dateModified" datetime="2026-12-18T15:34:37+08:00">
   <a class='notlink'>
     <i class="fa-solid fa-edit fa-fw" aria-hidden="true"></i>
     <p>更新于：2026年12月18日</p>
@@ -2856,7 +2856,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
         <a class='prev' href='/2024/09/02/%E5%AE%89%E5%8D%93Surfboard%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B/'>
           <p class='title'><i class="fa-solid fa-chevron-left" aria-hidden="true"></i>安卓Surfboard使用教程</p>
           <p class='content'>
-本文提供了在安卓设备上使用 Surfboard 的简单教程，涵盖了从安装、添加连接&#x2F;订阅到启动和测试的步骤。指南还包括如何使用分流功能让特定应用通过 VPN，以及修复连接问题的解决方...</p>
+本文提供了在安卓设备上使用 Surfboard 的简单教程，涵盖了从安装、添加连接/订阅到启动和测试的步骤。指南还包括如何使用分流功能让特定应用通过 VPN，以及修复连接问题的解决方法，如启用...</p>
         </a>
       
       
@@ -3972,7 +3972,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
   <script>
-  let imgs = ["https://s2.loli.net/2025/11/09/CpoNiYmAb4vFz62.jpg","https://s2.loli.net/2025/11/09/nyKS8rqLFWDcBiu.jpg","https://s2.loli.net/2025/11/09/PYz43MRaA9jrpK7.jpg","https://s2.loli.net/2025/11/08/wX74cxskYAZfoq2.jpg","https://s2.loli.net/2025/11/09/F27WeJyEDSovKUh.png","https://s2.loli.net/2025/11/09/5wRVWvihsxN7UXP.png","https://s2.loli.net/2025/11/09/jxUSm7vIFrkiQcN.jpg","https://s2.loli.net/2025/11/09/cWVthouLlwg7NS3.jpg","https://s2.loli.net/2025/11/09/w6VnIOq3Bu4e8yr.png"];
+  let imgs = ["https://s2.loli.net/2025/11/09/PYz43MRaA9jrpK7.jpg","https://s2.loli.net/2025/11/09/jxUSm7vIFrkiQcN.jpg","https://s2.loli.net/2025/11/08/wX74cxskYAZfoq2.jpg","https://s2.loli.net/2025/11/09/CpoNiYmAb4vFz62.jpg","https://s2.loli.net/2025/11/09/w6VnIOq3Bu4e8yr.png","https://s2.loli.net/2025/11/09/5wRVWvihsxN7UXP.png","https://s2.loli.net/2025/11/09/nyKS8rqLFWDcBiu.jpg","https://s2.loli.net/2025/11/09/cWVthouLlwg7NS3.jpg","https://s2.loli.net/2025/11/09/F27WeJyEDSovKUh.png"];
   let index = 0;
   let IntervalParallax = null;
 

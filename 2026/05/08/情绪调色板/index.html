@@ -59,11 +59,11 @@ style-src 'self' https: 'unsafe-inline' *;
 <meta property="og:title" content="情绪调色板">
 <meta property="og:url" content="https://bighu630.github.io/2026/05/08/%E6%83%85%E7%BB%AA%E8%B0%83%E8%89%B2%E6%9D%BF/index.html">
 <meta property="og:site_name" content="thisHu&#39;s log">
-<meta property="og:description" content="情绪量化心理学深度研究报告 目录 五大基本情模型 Plutchik情绪轮模型 情绪维度模型 复合情绪的构成 具体情绪配方的心理学依据 情绪量化方法 基本情绪特征描述 总结与计算框架   1. 五大基本情绪模型1.1 Ekman的六种基本情绪Paul Ekman 的基本情绪理论是情绪心理学领域最具影响力的理论之一。基本情绪被认为具有以下特征：  普遍性的面部表情 跨文化一致性 快速的自动加工过程 先">
+<meta property="og:description" content="情绪量化心理学深度研究报告  目录 五大基本情模型 Plutchik情绪轮模型 情绪维度模型 复合情绪的构成 具体情绪配方的心理学依据 情绪量化方法 基本情绪特征描述 总结与计算框架   1. 五大基本情绪模型1.1 Ekman的六种基本情绪Paul Ekman 的基本情绪理论是情绪心理学领域最具影响力的理论之一。基本情绪被认为具有以下特征：  普遍性的面部表情 跨文化一致性 快速的自动加工过程">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://unpkg.com/volantis-static@0.0.1654736714924/media/org.volantis/blog/favicon/android-chrome-192x192.png">
 <meta property="article:published_time" content="2026-05-08T01:34:21.000Z">
-<meta property="article:modified_time" content="2026-12-18T06:29:16.878Z">
+<meta property="article:modified_time" content="2026-12-18T07:34:37.063Z">
 <meta property="article:author" content="[object Object]">
 <meta property="article:tag" content="情绪">
 <meta name="twitter:card" content="summary">
@@ -74,25 +74,25 @@ style-src 'self' https: 'unsafe-inline' *;
   display: none;
 }
 :root {
-  --color-site-body: #f4f4f4;
-  --color-site-bg: #f4f4f4;
+  --color-site-body: #f5f6f8;
+  --color-site-bg: #f5f6f8;
   --color-site-inner: #fff;
   --color-site-footer: #666;
   --color-card: #fff;
-  --color-text: #444;
-  --color-block: #181818;
-  --color-inlinecode: #d56d28;
-  --color-codeblock: #343a3c;
-  --color-h1: #444;
-  --color-h2: #444;
-  --color-h3: #444;
-  --color-h4: #444;
-  --color-h5: #444;
-  --color-h6: #444;
-  --color-p: #444;
-  --color-list: #666;
-  --color-list-hl: #333;
-  --color-meta: #888;
+  --color-text: #2c343d;
+  --color-block: #f3f5f8;
+  --color-inlinecode: #b94726;
+  --color-codeblock: #1e222a;
+  --color-h1: #1b232c;
+  --color-h2: #1b232c;
+  --color-h3: #222b35;
+  --color-h4: #2b3540;
+  --color-h5: #2b3540;
+  --color-h6: #4a5562;
+  --color-p: #333c47;
+  --color-list: #596573;
+  --color-list-hl: #1f2730;
+  --color-meta: #7d8895;
   --color-read-bkg: #e0d8c8;
   --color-read-post: #f8f1e2;
   --color-copyright-bkg: #f5f5f5;
@@ -148,7 +148,7 @@ body {
   background-color: var(--color-site-body);
   text-rendering: optimizelegibility;
   -webkit-tap-highlight-color: rgba(0,0,0,0);
-  line-height: 1.75;
+  line-height: 1.8;
   -webkit-text-size-adjust: 100%;
   -ms-text-size-adjust: 100%;
 }
@@ -212,7 +212,7 @@ hr {
   border: 0;
   border-radius: 1px;
   -webkit-border-radius: 1px;
-  border-bottom: 1px solid rgba(68,68,68,0.1);
+  border-bottom: 1px solid rgba(44,52,61,0.1);
 }
 button,
 input {
@@ -493,7 +493,7 @@ button {
   width: 32px;
   top: 0;
   left: 5px;
-  color: rgba(68,68,68,0.75);
+  color: rgba(51,60,71,0.75);
 }
 .cover-wrapper .cover-body .m_search .input {
   display: -webkit-box /* OLD - iOS 6-, Safari 3.1-6 */;
@@ -548,8 +548,8 @@ button {
   -o-flex-wrap: wrap;
   -ms-flex-wrap: wrap;
   align-items: stretch;
-  border-radius: 4px;
-  -webkit-border-radius: 4px;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
   user-select: none;
   -webkit-user-select: none;
   -moz-user-select: none;
@@ -640,8 +640,8 @@ button {
 .cover-wrapper.dock .menu,
 .cover-wrapper.featured .menu,
 .cover-wrapper.focus .menu {
-  border-radius: 6px;
-  -webkit-border-radius: 6px;
+  border-radius: 8px;
+  -webkit-border-radius: 8px;
 }
 .cover-wrapper.dock .menu .list-h a,
 .cover-wrapper.featured .menu .list-h a,
@@ -656,12 +656,12 @@ button {
   align-items: center;
   padding: 12px;
   line-height: 24px;
-  border-radius: 4px;
-  -webkit-border-radius: 4px;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
   border-bottom: none;
   text-align: center;
   align-content: flex-end;
-  color: rgba(68,68,68,0.7);
+  color: rgba(44,52,61,0.7);
   font-size: 1.5rem;
 }
 @media screen and (max-width: 500px) {
@@ -805,37 +805,37 @@ button {
   }
   :root:not([color-scheme]) {
     --color-site-body: #121212;
-    --color-read-bkg: #222;
-    --color-read-post: #444;
-    --color-site-bg: #222;
-    --color-site-inner: #eee;
-    --color-site-footer: #aaa;
-    --color-card: #444;
-    --color-text: #eee;
-    --color-block: #3a3a3a;
-    --color-codeblock: #343a3c;
-    --color-inlinecode: #d56d28;
-    --color-h1: #eee;
-    --color-h2: #eee;
-    --color-h3: #ddd;
-    --color-h4: #ddd;
-    --color-h5: #ddd;
-    --color-h6: #ddd;
-    --color-p: #bbb;
-    --color-list: #aaa;
-    --color-list-hl: #ccc;
-    --color-meta: #888;
-    --color-link: #888;
+    --color-read-bkg: #15181e;
+    --color-read-post: #1e222a;
+    --color-site-bg: #15181e;
+    --color-site-inner: #e8edf4;
+    --color-site-footer: #9aa5b4;
+    --color-card: #1e222a;
+    --color-text: #e2e8f0;
+    --color-block: #262c36;
+    --color-codeblock: #181b22;
+    --color-inlinecode: #f5a97f;
+    --color-h1: #f0f4f8;
+    --color-h2: #f0f4f8;
+    --color-h3: #e2e8f0;
+    --color-h4: #d5dde7;
+    --color-h5: #d5dde7;
+    --color-h6: #a6b3c2;
+    --color-p: #cbd4e0;
+    --color-list: #9aa6b5;
+    --color-list-hl: #e2e8f0;
+    --color-meta: #8b97a7;
+    --color-link: #8b97a7;
     --color-copyright-bkg: #21252b;
   }
   :root:not([color-scheme]) img {
-    filter: brightness(70%) !important;
+    filter: brightness(88%) !important;
   }
   :root:not([color-scheme]) .blur {
-    background: rgba(34,34,34,0.9) !important;
+    background: rgba(21,24,30,0.9) !important;
   }
   :root:not([color-scheme]) .white-box.blur {
-    background: rgba(68,68,68,0.9) !important;
+    background: rgba(30,34,42,0.9) !important;
   }
   :root:not([color-scheme]) .nav-main .u-search-input {
     background: var(--color-card) !important;
@@ -877,37 +877,37 @@ button {
 }
 [color-scheme='dark'] {
   --color-site-body: #121212;
-  --color-read-bkg: #222;
-  --color-read-post: #444;
-  --color-site-bg: #222;
-  --color-site-inner: #eee;
-  --color-site-footer: #aaa;
-  --color-card: #444;
-  --color-text: #eee;
-  --color-block: #3a3a3a;
-  --color-codeblock: #343a3c;
-  --color-inlinecode: #d56d28;
-  --color-h1: #eee;
-  --color-h2: #eee;
-  --color-h3: #ddd;
-  --color-h4: #ddd;
-  --color-h5: #ddd;
-  --color-h6: #ddd;
-  --color-p: #bbb;
-  --color-list: #aaa;
-  --color-list-hl: #ccc;
-  --color-meta: #888;
-  --color-link: #888;
+  --color-read-bkg: #15181e;
+  --color-read-post: #1e222a;
+  --color-site-bg: #15181e;
+  --color-site-inner: #e8edf4;
+  --color-site-footer: #9aa5b4;
+  --color-card: #1e222a;
+  --color-text: #e2e8f0;
+  --color-block: #262c36;
+  --color-codeblock: #181b22;
+  --color-inlinecode: #f5a97f;
+  --color-h1: #f0f4f8;
+  --color-h2: #f0f4f8;
+  --color-h3: #e2e8f0;
+  --color-h4: #d5dde7;
+  --color-h5: #d5dde7;
+  --color-h6: #a6b3c2;
+  --color-p: #cbd4e0;
+  --color-list: #9aa6b5;
+  --color-list-hl: #e2e8f0;
+  --color-meta: #8b97a7;
+  --color-link: #8b97a7;
   --color-copyright-bkg: #21252b;
 }
 [color-scheme='dark'] img {
-  filter: brightness(70%) !important;
+  filter: brightness(88%) !important;
 }
 [color-scheme='dark'] .blur {
-  background: rgba(34,34,34,0.9) !important;
+  background: rgba(21,24,30,0.9) !important;
 }
 [color-scheme='dark'] .white-box.blur {
-  background: rgba(68,68,68,0.9) !important;
+  background: rgba(30,34,42,0.9) !important;
 }
 [color-scheme='dark'] .nav-main .u-search-input {
   background: var(--color-card) !important;
@@ -1089,7 +1089,7 @@ button {
   height: 64px;
 }
 .l_header .nav-sub {
-  max-width: 1400px;
+  max-width: 1240px;
   margin: auto;
 }
 .l_header .nav-sub .title {
@@ -1371,8 +1371,8 @@ ul.nav-list-h>li {
   -ms-justify-content: center;
   height: 100%;
   line-height: 2.4;
-  border-radius: 4px;
-  -webkit-border-radius: 4px;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
 }
 ul.nav-list-h>li >a {
   -webkit-font-smoothing: antialiased;
@@ -1388,9 +1388,9 @@ ul.list-v {
   background: var(--color-card);
   box-shadow: 0 2px 4px 0px rgba(0,0,0,0.08), 0 4px 8px 0px rgba(0,0,0,0.08), 0 8px 16px 0px rgba(0,0,0,0.08);
   -webkit-box-shadow: 0 2px 4px 0px rgba(0,0,0,0.08), 0 4px 8px 0px rgba(0,0,0,0.08), 0 8px 16px 0px rgba(0,0,0,0.08);
-  margin-top: -6px;
-  border-radius: 4px;
-  -webkit-border-radius: 4px;
+  margin-top: -8px;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
   padding: 8px 0;
 }
 ul.list-v.show {
@@ -1671,7 +1671,7 @@ ul.list-v >li>a:hover {
   right: calc(100% - 0.5 * 16px);
 }
 #wrapper {
-  max-width: 1400px;
+  max-width: 1240px;
   margin: auto;
 }
 @media screen and (min-width: 2048px) {
@@ -1716,16 +1716,16 @@ ul.list-v >li>a:hover {
 .l_header {
   max-width: 65vw;
   left: calc((100% - 65vw) * 0.5);
-  border-bottom-left-radius: 8px;
-  border-bottom-right-radius: 8px;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
 }
 @media screen and (max-width: 2048px) {
   .l_header {
-    max-width: 1432px;
-    left: calc((100% - 1432px) * 0.5);
+    max-width: 1272px;
+    left: calc((100% - 1272px) * 0.5);
   }
 }
-@media screen and (max-width: 1432px) {
+@media screen and (max-width: 1272px) {
   .l_header {
     left: 0;
     border-radius: 0;
@@ -1875,7 +1875,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
     debug: false,
     cdn: {"js":{"app":"/js/app.js","parallax":"/js/plugins/parallax.js","rightMenu":"/js/plugins/rightMenu.js","rightMenus":"/js/plugins/rightMenus.js","sites":"/js/plugins/tags/sites.js","friends":"/js/plugins/tags/friends.js","contributors":"/js/plugins/tags/contributors.js","search":"/js/search/hexo.js"},"css":{"style":"/css/style.css"}},
     default: {"avatar":"https://unpkg.com/volantis-static@0.0.1654736714924/media/placeholder/avatar/round/3442075.svg","link":"https://unpkg.com/volantis-static@0.0.1654736714924/media/placeholder/link/8f277b4ee0ecd.svg","cover":"https://unpkg.com/volantis-static@0.0.1654736714924/media/placeholder/cover/76b86c0226ffd.svg","image":"https://unpkg.com/volantis-static@0.0.1654736714924/media/placeholder/image/2659360.svg"},
-    lastupdate: new Date(1797577852178),
+    lastupdate: new Date(1797580158672),
     sidebar: {
       for_page: ["blogger","category","tagcloud","donate"],
       for_post: ["toc","post","blogger"],
@@ -2729,7 +2729,9 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
 
   <div id="layoutHelper-page-plugins"></div>
   <div id="post-body" itemprop="articleBody">
-    <h1 id="情绪量化心理学深度研究报告"><a href="#情绪量化心理学深度研究报告" class="headerlink" title="情绪量化心理学深度研究报告"></a>情绪量化心理学深度研究报告</h1><hr>
+    <blockquote>
+<p><strong>情绪量化心理学深度研究报告</strong></p>
+</blockquote>
 <h2 id="目录"><a href="#目录" class="headerlink" title="目录"></a>目录</h2><ol>
 <li><a href="#1-%E4%BA%94%E5%A4%A7%E5%9F%BA%E6%9C%AC%E6%83%85%E7%BB%AA%E6%A8%A1%E5%9E%8B">五大基本情模型</a></li>
 <li><a href="#2-plutchik%E6%83%85%E7%BB%AA%E8%BD%AE%E6%A8%A1%E5%9E%8B">Plutchik情绪轮模型</a></li>
@@ -2812,7 +2814,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
 </ul>
 <hr>
 <h2 id="2-Plutchik情绪轮模型"><a href="#2-Plutchik情绪轮模型" class="headerlink" title="2. Plutchik情绪轮模型"></a>2. Plutchik情绪轮模型</h2><p><strong>Robert Plutchik</strong>（1980, 2001）提出了著名的”情绪轮”（Emotion Wheel），定义了8种原始情绪，并将它们排列为4对对立的极性。</p>
-<h3 id="2-1-八种原始情绪及其对立对"><a href="#2-1-八种原始情绪及其对立对" class="headerlink" title="2.1 八种原始情绪及其对立对"></a>2.1 八种原始情绪及其对立对</h3><pre><code>        喜悦 (Joy) ←————————→ 悲伤 (Sadness)
+<h3 id="2-1-八种原始情绪及其对立对"><a href="#2-1-八种原始情绪及其对立对" class="headerlink" title="2.1 八种原始情绪及其对立对"></a>2.1 八种原始情绪及其对立对</h3><div class="markdown-codeblock" data-lang="Code"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Code</span></div><pre><code>        喜悦 (Joy) ←————————→ 悲伤 (Sadness)
             ↑                    ↓
             ↑                    ↓
     信任 (Trust) ←———→ 厌恶 (Disgust)
@@ -2823,7 +2825,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
             ↑
         惊讶 (Surprise)
                               （与期待有关，居于中心）
-</code></pre>
+</code></pre></div>
 <h3 id="2-2-Plutchik的层级强度模型"><a href="#2-2-Plutchik的层级强度模型" class="headerlink" title="2.2 Plutchik的层级强度模型"></a>2.2 Plutchik的层级强度模型</h3><p>Plutchik提出每种原始情绪存在从轻微到强烈的<strong>强度梯度</strong>：</p>
 <div class="markdown-table"><table>
 <thead>
@@ -2905,7 +2907,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
 <li>反映神经系统的激活程度</li>
 </ul>
 <p><strong>环状模型中的主要情绪位置：</strong></p>
-<pre><code>              高唤醒度
+<div class="markdown-codeblock" data-lang="Code"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Code</span></div><pre><code>              高唤醒度
                  ↑
         兴奋 ←——┼——→ 紧张
         (Excited)   (Tense)
@@ -2924,7 +2926,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
                  ↓
               厌倦
               (Bored)
-</code></pre>
+</code></pre></div>
 <h3 id="3-2-PAD情绪模型"><a href="#3-2-PAD情绪模型" class="headerlink" title="3.2 PAD情绪模型"></a>3.2 PAD情绪模型</h3><p><strong>Albert Mehrabian</strong>（1996）提出的PAD三维模型：</p>
 <ul>
 <li><strong>P - Pleasure（愉悦度）</strong>：正向vs负向情感体验</li>
@@ -3258,8 +3260,8 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
 </tbody></table></div>
 <h3 id="5-3-情绪配方计算框架"><a href="#5-3-情绪配方计算框架" class="headerlink" title="5.3 情绪配方计算框架"></a>5.3 情绪配方计算框架</h3><p>基于上述分析，可构建如下量化计算框架：</p>
 <p><strong>公式1：复合情绪评分</strong></p>
-<pre><code>E_composite = Σ(w_i × E_basic_i) + Interaction_Terms + Context_Factor
-</code></pre>
+<div class="markdown-codeblock" data-lang="Code"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Code</span></div><pre><code>E_composite = Σ(w_i × E_basic_i) + Interaction_Terms + Context_Factor
+</code></pre></div>
 <p>其中：</p>
 <ul>
 <li><code>w_i</code> = 各基本情绪的权重（0 ≤ w_i ≤ 1，Σw_i ≈ 1）</li>
@@ -3267,16 +3269,16 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
 <li><code>Context_Factor</code> = 情境调节因素</li>
 </ul>
 <p><strong>公式2：基于Russell维度的情绪重建</strong></p>
-<pre><code>V_composite = Σ(w_i × V_i)
+<div class="markdown-codeblock" data-lang="Code"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Code</span></div><pre><code>V_composite = Σ(w_i × V_i)
 A_composite = Σ(w_i × A_i)
-</code></pre>
+</code></pre></div>
 <ul>
 <li><code>V_i</code> = 各成分的基本情绪在效价维度上的值（-1到+1）</li>
 <li><code>A_i</code> = 各成分的基本情绪在唤醒度维度上的值（-1到+1）</li>
 </ul>
 <p><strong>公式3：带效价-唤醒度的基础权重</strong></p>
-<pre><code>w_i = α_i × β(Context) × γ(个体差异)
-</code></pre>
+<div class="markdown-codeblock" data-lang="Code"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Code</span></div><pre><code>w_i = α_i × β(Context) × γ(个体差异)
+</code></pre></div>
 <ul>
 <li><code>α_i</code> = 该情绪的理论基础权重</li>
 <li><code>β(Context)</code> = 情境调节系数</li>
@@ -3419,14 +3421,14 @@ A_composite = Σ(w_i × A_i)
 </tr>
 </tbody></table></div>
 <h4 id="6-2-2-自陈式评分范式"><a href="#6-2-2-自陈式评分范式" class="headerlink" title="6.2.2 自陈式评分范式"></a>6.2.2 自陈式评分范式</h4><p>通常采用Likert 5点或7点评分：</p>
-<pre><code>1 — 完全不感受到该情绪
+<div class="markdown-codeblock" data-lang="Code"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Code</span></div><pre><code>1 — 完全不感受到该情绪
 2 — 轻微感受到该情绪
 3 — 中等程度感受到该情绪
 4 — 较强感受到该情绪
 5 — 强烈感受到该情绪
-</code></pre>
+</code></pre></div>
 <h3 id="6-3-复合情绪的计算方式"><a href="#6-3-复合情绪的计算方式" class="headerlink" title="6.3 复合情绪的计算方式"></a>6.3 复合情绪的计算方式</h3><h4 id="6-3-1-维度加权法"><a href="#6-3-1-维度加权法" class="headerlink" title="6.3.1 维度加权法"></a>6.3.1 维度加权法</h4><p>基于复合情绪的成分构成，可以采用如下加权计算：</p>
-<pre><code class="language-python"># 伪代码示例：害羞分数计算
+<div class="markdown-codeblock" data-lang="Python"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Python</span></div><pre><code class="language-python"># 伪代码示例：害羞分数计算
 def calculate_shyness(fear, joy, disgust, surprise):
     """
     害羞 = 恐惧 + 喜悦 + 厌恶 + 惊讶
@@ -3439,8 +3441,8 @@ def calculate_shyness(fear, joy, disgust, surprise):
         0.10 * surprise
     )
     return shyness_score
-</code></pre>
-<h4 id="6-3-2-效价-唤醒度-支配度重建法"><a href="#6-3-2-效价-唤醒度-支配度重建法" class="headerlink" title="6.3.2 效价-唤醒度-支配度重建法"></a>6.3.2 效价-唤醒度-支配度重建法</h4><pre><code class="language-python">def composite_PAD(components):
+</code></pre></div>
+<h4 id="6-3-2-效价-唤醒度-支配度重建法"><a href="#6-3-2-效价-唤醒度-支配度重建法" class="headerlink" title="6.3.2 效价-唤醒度-支配度重建法"></a>6.3.2 效价-唤醒度-支配度重建法</h4><div class="markdown-codeblock" data-lang="Python"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Python</span></div><pre><code class="language-python">def composite_PAD(components):
     """
     基于PAD三维度的复合情绪重建
 
@@ -3452,7 +3454,7 @@ def calculate_shyness(fear, joy, disgust, surprise):
     composite_D = Σ(w_i × D_i)
     """
     pass
-</code></pre>
+</code></pre></div>
 <h4 id="6-3-3-模糊逻辑方法"><a href="#6-3-3-模糊逻辑方法" class="headerlink" title="6.3.3 模糊逻辑方法"></a>6.3.3 模糊逻辑方法</h4><p>由于情绪边界具有模糊性，可采用模糊逻辑（Fuzzy Logic）方法：</p>
 <ul>
 <li>每种基本情绪不是0/1的二元值，而是0-1之间的连续隶属度</li>
@@ -3621,22 +3623,22 @@ def calculate_shyness(fear, joy, disgust, surprise):
 </li>
 </ol>
 <h3 id="8-2-情绪量化建议算法"><a href="#8-2-情绪量化建议算法" class="headerlink" title="8.2 情绪量化建议算法"></a>8.2 情绪量化建议算法</h3><p><strong>基础算法：</strong></p>
-<pre><code>输入: 各基本情绪评分 E_i ∈ [0, 1]
+<div class="markdown-codeblock" data-lang="Code"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Code</span></div><pre><code>输入: 各基本情绪评分 E_i ∈ [0, 1]
 复合情绪 C 的评分:
 
 C_score = Σ_i(w_i × E_i)
 
 其中 w_i 来自该情绪的成分权重向量（归一化）
-</code></pre>
+</code></pre></div>
 <p><strong>维度约束：</strong></p>
-<pre><code>C_V = Σ_i(w_i × V_i)   # 复合效价
+<div class="markdown-codeblock" data-lang="Code"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Code</span></div><pre><code>C_V = Σ_i(w_i × V_i)   # 复合效价
 C_A = Σ_i(w_i × A_i)   # 复合唤醒度
 C_D = Σ_i(w_i × D_i)   # 复合支配度
 
 V_i: [-1, +1]  (负效价到正效价)
 A_i: [-1, +1]  (低唤醒到高唤醒)
 D_i: [-1, +1]  (被控制到有控制感)
-</code></pre>
+</code></pre></div>
 <hr>
 <h2 id="参考文献"><a href="#参考文献" class="headerlink" title="参考文献"></a>参考文献</h2><ul>
 <li>Barlow, D. H. (2000). <em>Unraveling the mysteries of anxiety and its disorders from the perspective of emotion theory.</em> American Psychologist.</li>
@@ -3689,7 +3691,7 @@ D_i: [-1, +1]  (被控制到有控制感)
     <div class='new-meta-box'>
       
         
-          <div class="new-meta-item date" itemprop="dateModified" datetime="2026-12-18T14:29:16+08:00">
+          <div class="new-meta-item date" itemprop="dateModified" datetime="2026-12-18T15:34:37+08:00">
   <a class='notlink'>
     <i class="fa-solid fa-edit fa-fw" aria-hidden="true"></i>
     <p>更新于：2026年12月18日</p>
@@ -4895,7 +4897,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
   <script>
-  let imgs = ["https://s2.loli.net/2025/11/09/CpoNiYmAb4vFz62.jpg","https://s2.loli.net/2025/11/09/nyKS8rqLFWDcBiu.jpg","https://s2.loli.net/2025/11/09/PYz43MRaA9jrpK7.jpg","https://s2.loli.net/2025/11/08/wX74cxskYAZfoq2.jpg","https://s2.loli.net/2025/11/09/F27WeJyEDSovKUh.png","https://s2.loli.net/2025/11/09/5wRVWvihsxN7UXP.png","https://s2.loli.net/2025/11/09/jxUSm7vIFrkiQcN.jpg","https://s2.loli.net/2025/11/09/cWVthouLlwg7NS3.jpg","https://s2.loli.net/2025/11/09/w6VnIOq3Bu4e8yr.png"];
+  let imgs = ["https://s2.loli.net/2025/11/09/PYz43MRaA9jrpK7.jpg","https://s2.loli.net/2025/11/09/jxUSm7vIFrkiQcN.jpg","https://s2.loli.net/2025/11/08/wX74cxskYAZfoq2.jpg","https://s2.loli.net/2025/11/09/CpoNiYmAb4vFz62.jpg","https://s2.loli.net/2025/11/09/w6VnIOq3Bu4e8yr.png","https://s2.loli.net/2025/11/09/5wRVWvihsxN7UXP.png","https://s2.loli.net/2025/11/09/nyKS8rqLFWDcBiu.jpg","https://s2.loli.net/2025/11/09/cWVthouLlwg7NS3.jpg","https://s2.loli.net/2025/11/09/F27WeJyEDSovKUh.png"];
   let index = 0;
   let IntervalParallax = null;
 

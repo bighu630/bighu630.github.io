@@ -63,7 +63,7 @@ style-src 'self' https: 'unsafe-inline' *;
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://unpkg.com/volantis-static@0.0.1654736714924/media/org.volantis/blog/favicon/android-chrome-192x192.png">
 <meta property="article:published_time" content="2026-02-27T03:30:00.000Z">
-<meta property="article:modified_time" content="2026-12-18T06:29:16.870Z">
+<meta property="article:modified_time" content="2026-12-18T07:34:37.062Z">
 <meta property="article:author" content="[object Object]">
 <meta property="article:tag" content="Chainlink">
 <meta property="article:tag" content="去中心化">
@@ -78,25 +78,25 @@ style-src 'self' https: 'unsafe-inline' *;
   display: none;
 }
 :root {
-  --color-site-body: #f4f4f4;
-  --color-site-bg: #f4f4f4;
+  --color-site-body: #f5f6f8;
+  --color-site-bg: #f5f6f8;
   --color-site-inner: #fff;
   --color-site-footer: #666;
   --color-card: #fff;
-  --color-text: #444;
-  --color-block: #181818;
-  --color-inlinecode: #d56d28;
-  --color-codeblock: #343a3c;
-  --color-h1: #444;
-  --color-h2: #444;
-  --color-h3: #444;
-  --color-h4: #444;
-  --color-h5: #444;
-  --color-h6: #444;
-  --color-p: #444;
-  --color-list: #666;
-  --color-list-hl: #333;
-  --color-meta: #888;
+  --color-text: #2c343d;
+  --color-block: #f3f5f8;
+  --color-inlinecode: #b94726;
+  --color-codeblock: #1e222a;
+  --color-h1: #1b232c;
+  --color-h2: #1b232c;
+  --color-h3: #222b35;
+  --color-h4: #2b3540;
+  --color-h5: #2b3540;
+  --color-h6: #4a5562;
+  --color-p: #333c47;
+  --color-list: #596573;
+  --color-list-hl: #1f2730;
+  --color-meta: #7d8895;
   --color-read-bkg: #e0d8c8;
   --color-read-post: #f8f1e2;
   --color-copyright-bkg: #f5f5f5;
@@ -152,7 +152,7 @@ body {
   background-color: var(--color-site-body);
   text-rendering: optimizelegibility;
   -webkit-tap-highlight-color: rgba(0,0,0,0);
-  line-height: 1.75;
+  line-height: 1.8;
   -webkit-text-size-adjust: 100%;
   -ms-text-size-adjust: 100%;
 }
@@ -216,7 +216,7 @@ hr {
   border: 0;
   border-radius: 1px;
   -webkit-border-radius: 1px;
-  border-bottom: 1px solid rgba(68,68,68,0.1);
+  border-bottom: 1px solid rgba(44,52,61,0.1);
 }
 button,
 input {
@@ -497,7 +497,7 @@ button {
   width: 32px;
   top: 0;
   left: 5px;
-  color: rgba(68,68,68,0.75);
+  color: rgba(51,60,71,0.75);
 }
 .cover-wrapper .cover-body .m_search .input {
   display: -webkit-box /* OLD - iOS 6-, Safari 3.1-6 */;
@@ -552,8 +552,8 @@ button {
   -o-flex-wrap: wrap;
   -ms-flex-wrap: wrap;
   align-items: stretch;
-  border-radius: 4px;
-  -webkit-border-radius: 4px;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
   user-select: none;
   -webkit-user-select: none;
   -moz-user-select: none;
@@ -644,8 +644,8 @@ button {
 .cover-wrapper.dock .menu,
 .cover-wrapper.featured .menu,
 .cover-wrapper.focus .menu {
-  border-radius: 6px;
-  -webkit-border-radius: 6px;
+  border-radius: 8px;
+  -webkit-border-radius: 8px;
 }
 .cover-wrapper.dock .menu .list-h a,
 .cover-wrapper.featured .menu .list-h a,
@@ -660,12 +660,12 @@ button {
   align-items: center;
   padding: 12px;
   line-height: 24px;
-  border-radius: 4px;
-  -webkit-border-radius: 4px;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
   border-bottom: none;
   text-align: center;
   align-content: flex-end;
-  color: rgba(68,68,68,0.7);
+  color: rgba(44,52,61,0.7);
   font-size: 1.5rem;
 }
 @media screen and (max-width: 500px) {
@@ -809,37 +809,37 @@ button {
   }
   :root:not([color-scheme]) {
     --color-site-body: #121212;
-    --color-read-bkg: #222;
-    --color-read-post: #444;
-    --color-site-bg: #222;
-    --color-site-inner: #eee;
-    --color-site-footer: #aaa;
-    --color-card: #444;
-    --color-text: #eee;
-    --color-block: #3a3a3a;
-    --color-codeblock: #343a3c;
-    --color-inlinecode: #d56d28;
-    --color-h1: #eee;
-    --color-h2: #eee;
-    --color-h3: #ddd;
-    --color-h4: #ddd;
-    --color-h5: #ddd;
-    --color-h6: #ddd;
-    --color-p: #bbb;
-    --color-list: #aaa;
-    --color-list-hl: #ccc;
-    --color-meta: #888;
-    --color-link: #888;
+    --color-read-bkg: #15181e;
+    --color-read-post: #1e222a;
+    --color-site-bg: #15181e;
+    --color-site-inner: #e8edf4;
+    --color-site-footer: #9aa5b4;
+    --color-card: #1e222a;
+    --color-text: #e2e8f0;
+    --color-block: #262c36;
+    --color-codeblock: #181b22;
+    --color-inlinecode: #f5a97f;
+    --color-h1: #f0f4f8;
+    --color-h2: #f0f4f8;
+    --color-h3: #e2e8f0;
+    --color-h4: #d5dde7;
+    --color-h5: #d5dde7;
+    --color-h6: #a6b3c2;
+    --color-p: #cbd4e0;
+    --color-list: #9aa6b5;
+    --color-list-hl: #e2e8f0;
+    --color-meta: #8b97a7;
+    --color-link: #8b97a7;
     --color-copyright-bkg: #21252b;
   }
   :root:not([color-scheme]) img {
-    filter: brightness(70%) !important;
+    filter: brightness(88%) !important;
   }
   :root:not([color-scheme]) .blur {
-    background: rgba(34,34,34,0.9) !important;
+    background: rgba(21,24,30,0.9) !important;
   }
   :root:not([color-scheme]) .white-box.blur {
-    background: rgba(68,68,68,0.9) !important;
+    background: rgba(30,34,42,0.9) !important;
   }
   :root:not([color-scheme]) .nav-main .u-search-input {
     background: var(--color-card) !important;
@@ -881,37 +881,37 @@ button {
 }
 [color-scheme='dark'] {
   --color-site-body: #121212;
-  --color-read-bkg: #222;
-  --color-read-post: #444;
-  --color-site-bg: #222;
-  --color-site-inner: #eee;
-  --color-site-footer: #aaa;
-  --color-card: #444;
-  --color-text: #eee;
-  --color-block: #3a3a3a;
-  --color-codeblock: #343a3c;
-  --color-inlinecode: #d56d28;
-  --color-h1: #eee;
-  --color-h2: #eee;
-  --color-h3: #ddd;
-  --color-h4: #ddd;
-  --color-h5: #ddd;
-  --color-h6: #ddd;
-  --color-p: #bbb;
-  --color-list: #aaa;
-  --color-list-hl: #ccc;
-  --color-meta: #888;
-  --color-link: #888;
+  --color-read-bkg: #15181e;
+  --color-read-post: #1e222a;
+  --color-site-bg: #15181e;
+  --color-site-inner: #e8edf4;
+  --color-site-footer: #9aa5b4;
+  --color-card: #1e222a;
+  --color-text: #e2e8f0;
+  --color-block: #262c36;
+  --color-codeblock: #181b22;
+  --color-inlinecode: #f5a97f;
+  --color-h1: #f0f4f8;
+  --color-h2: #f0f4f8;
+  --color-h3: #e2e8f0;
+  --color-h4: #d5dde7;
+  --color-h5: #d5dde7;
+  --color-h6: #a6b3c2;
+  --color-p: #cbd4e0;
+  --color-list: #9aa6b5;
+  --color-list-hl: #e2e8f0;
+  --color-meta: #8b97a7;
+  --color-link: #8b97a7;
   --color-copyright-bkg: #21252b;
 }
 [color-scheme='dark'] img {
-  filter: brightness(70%) !important;
+  filter: brightness(88%) !important;
 }
 [color-scheme='dark'] .blur {
-  background: rgba(34,34,34,0.9) !important;
+  background: rgba(21,24,30,0.9) !important;
 }
 [color-scheme='dark'] .white-box.blur {
-  background: rgba(68,68,68,0.9) !important;
+  background: rgba(30,34,42,0.9) !important;
 }
 [color-scheme='dark'] .nav-main .u-search-input {
   background: var(--color-card) !important;
@@ -1093,7 +1093,7 @@ button {
   height: 64px;
 }
 .l_header .nav-sub {
-  max-width: 1400px;
+  max-width: 1240px;
   margin: auto;
 }
 .l_header .nav-sub .title {
@@ -1375,8 +1375,8 @@ ul.nav-list-h>li {
   -ms-justify-content: center;
   height: 100%;
   line-height: 2.4;
-  border-radius: 4px;
-  -webkit-border-radius: 4px;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
 }
 ul.nav-list-h>li >a {
   -webkit-font-smoothing: antialiased;
@@ -1392,9 +1392,9 @@ ul.list-v {
   background: var(--color-card);
   box-shadow: 0 2px 4px 0px rgba(0,0,0,0.08), 0 4px 8px 0px rgba(0,0,0,0.08), 0 8px 16px 0px rgba(0,0,0,0.08);
   -webkit-box-shadow: 0 2px 4px 0px rgba(0,0,0,0.08), 0 4px 8px 0px rgba(0,0,0,0.08), 0 8px 16px 0px rgba(0,0,0,0.08);
-  margin-top: -6px;
-  border-radius: 4px;
-  -webkit-border-radius: 4px;
+  margin-top: -8px;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
   padding: 8px 0;
 }
 ul.list-v.show {
@@ -1675,7 +1675,7 @@ ul.list-v >li>a:hover {
   right: calc(100% - 0.5 * 16px);
 }
 #wrapper {
-  max-width: 1400px;
+  max-width: 1240px;
   margin: auto;
 }
 @media screen and (min-width: 2048px) {
@@ -1720,16 +1720,16 @@ ul.list-v >li>a:hover {
 .l_header {
   max-width: 65vw;
   left: calc((100% - 65vw) * 0.5);
-  border-bottom-left-radius: 8px;
-  border-bottom-right-radius: 8px;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
 }
 @media screen and (max-width: 2048px) {
   .l_header {
-    max-width: 1432px;
-    left: calc((100% - 1432px) * 0.5);
+    max-width: 1272px;
+    left: calc((100% - 1272px) * 0.5);
   }
 }
-@media screen and (max-width: 1432px) {
+@media screen and (max-width: 1272px) {
   .l_header {
     left: 0;
     border-radius: 0;
@@ -1879,7 +1879,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
     debug: false,
     cdn: {"js":{"app":"/js/app.js","parallax":"/js/plugins/parallax.js","rightMenu":"/js/plugins/rightMenu.js","rightMenus":"/js/plugins/rightMenus.js","sites":"/js/plugins/tags/sites.js","friends":"/js/plugins/tags/friends.js","contributors":"/js/plugins/tags/contributors.js","search":"/js/search/hexo.js"},"css":{"style":"/css/style.css"}},
     default: {"avatar":"https://unpkg.com/volantis-static@0.0.1654736714924/media/placeholder/avatar/round/3442075.svg","link":"https://unpkg.com/volantis-static@0.0.1654736714924/media/placeholder/link/8f277b4ee0ecd.svg","cover":"https://unpkg.com/volantis-static@0.0.1654736714924/media/placeholder/cover/76b86c0226ffd.svg","image":"https://unpkg.com/volantis-static@0.0.1654736714924/media/placeholder/image/2659360.svg"},
-    lastupdate: new Date(1797577852178),
+    lastupdate: new Date(1797580158672),
     sidebar: {
       for_page: ["blogger","category","tagcloud","donate"],
       for_post: ["toc","post","blogger"],
@@ -2710,7 +2710,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
   <div class="new-meta-item wordcount">
     <a class='notlink'>
       <i class="fa-solid fa-keyboard fa-fw" aria-hidden="true"></i>
-      <p>2.1k words</p>
+      <p>2.2k words</p>
     </a>
   </div>
   <div class="new-meta-item readtime">
@@ -2748,34 +2748,29 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
 <p>链下计算（Off-chain Computation）就是为了解决这些问题而提出的方案。它的核心思想是：<strong>将不适合在链上执行的计算和数据获取移到链外处理，然后将结果以可验证的方式提交到链上</strong>。</p>
 <p>Chainlink的链下计算不是简单的”外包计算”，而是一个完整的去中心化计算框架。</p>
 <h2 id="Chainlink架构解析"><a href="#Chainlink架构解析" class="headerlink" title="Chainlink架构解析"></a>Chainlink架构解析</h2><h3 id="整体架构"><a href="#整体架构" class="headerlink" title="整体架构"></a>整体架构</h3><p>让我们先看一下Chainlink的基本架构：</p>
-<pre><code>┌─────────────────────────────────────────────┐
-│              区块链（链上）                  │
-│  ┌─────────────────────────────────────┐    │
-│  │          Chainlink合约              │    │
-│  │  • Oracle合约                       │    │
-│  │  • 服务协议合约                     │    │
-│  │  • 聚合合约                         │    │
-│  └─────────────────────────────────────┘    │
-└───────────────────┬─────────────────────────┘
-                    │ 请求/响应
-                    ▼
-┌─────────────────────────────────────────────┐
-│              Chainlink网络（链下）           │
-│  ┌─────────┐  ┌─────────┐  ┌─────────┐     │
-│  │ 节点1   │  │ 节点2   │  │ 节点3   │     │
-│  │ • 数据  │  │ • 数据  │  │ • 数据  │     │
-│  │ • 计算  │  │ • 计算  │  │ • 计算  │     │
-│  └─────────┘  └─────────┘  └─────────┘     │
-│         │           │           │           │
-│         └───────────┼───────────┘           │
-│                     ▼                       │
-│            ┌─────────────────┐              │
-│            │   外部API/数据源 │              │
-│            └─────────────────┘              │
-└─────────────────────────────────────────────┘
-</code></pre>
+<figure class="markdown-diagram" data-diagram-title="Chainlink 链上与链下整体架构"><div class="markdown-diagram-bar"><span class="markdown-diagram-title">Chainlink 链上与链下整体架构</span><div class="markdown-diagram-actions"><button class="markdown-diagram-btn" type="button" data-diagram-action="zoom" aria-label="放大查看图表">放大</button><button class="markdown-diagram-btn" type="button" data-diagram-action="source" aria-expanded="false">源码</button></div></div><details class="markdown-diagram-fallback"><summary>查看图表源码</summary><pre class="markdown-diagram-source">flowchart TB
+    accTitle: Chainlink 链上与链下整体架构
+    subgraph onchain["区块链（链上）"]
+        contracts["Chainlink 合约层&lt;br/&gt;• Oracle 合约&lt;br/&gt;• 服务协议合约&lt;br/&gt;• 聚合合约"]
+    end
+
+    subgraph offchain["Chainlink 去中心化网络（链下）"]
+        n1["节点 1&lt;br/&gt;数据获取 / 链下计算"]
+        n2["节点 2&lt;br/&gt;数据获取 / 链下计算"]
+        n3["节点 3&lt;br/&gt;数据获取 / 链下计算"]
+    end
+
+    ext[("外部 API / 现实数据源")]
+
+    contracts &lt;--&gt;|"事件请求 / 聚合结果回写"| n1
+    contracts &lt;--&gt;|"事件请求 / 聚合结果回写"| n2
+    contracts &lt;--&gt;|"事件请求 / 聚合结果回写"| n3
+    n1 --&gt; ext
+    n2 --&gt; ext
+    n3 --&gt; ext
+</pre></details></figure>
 <h3 id="核心组件"><a href="#核心组件" class="headerlink" title="核心组件"></a>核心组件</h3><h4 id="1-Chainlink节点（Chainlink-Node）"><a href="#1-Chainlink节点（Chainlink-Node）" class="headerlink" title="1. Chainlink节点（Chainlink Node）"></a>1. Chainlink节点（Chainlink Node）</h4><p>这是Chainlink网络的执行单元。每个节点包含：</p>
-<pre><code class="language-go">// 简化的节点结构
+<div class="markdown-codeblock" data-lang="Go"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Go</span></div><pre><code class="language-go">// 简化的节点结构
 type ChainlinkNode struct {
     // 身份和配置
     address    common.Address
@@ -2793,10 +2788,10 @@ type ChainlinkNode struct {
     // 数据源连接
     adapters   map[string]Adapter
 }
-</code></pre>
+</code></pre></div>
 <p>节点通过<strong>适配器（Adapter）</strong> 与外部数据源交互，每个适配器负责特定的数据获取或计算任务。</p>
 <h4 id="2-任务（Job）"><a href="#2-任务（Job）" class="headerlink" title="2. 任务（Job）"></a>2. 任务（Job）</h4><p>任务是Chainlink执行的基本单位，定义了完整的工作流程：</p>
-<pre><code class="language-json">{
+<div class="markdown-codeblock" data-lang="JSON"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">JSON</span></div><pre><code class="language-json">{
   "name": "ETH-USD价格聚合",
   "initiators": [
     {
@@ -2836,9 +2831,9 @@ type ChainlinkNode struct {
     }
   ]
 }
-</code></pre>
+</code></pre></div>
 <h4 id="3-外部适配器（External-Adapter）"><a href="#3-外部适配器（External-Adapter）" class="headerlink" title="3. 外部适配器（External Adapter）"></a>3. 外部适配器（External Adapter）</h4><p>对于复杂的计算或专有数据源，Chainlink支持外部适配器：</p>
-<pre><code class="language-javascript">// 一个简单的外部适配器示例
+<div class="markdown-codeblock" data-lang="JavaScript"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">JavaScript</span></div><pre><code class="language-javascript">// 一个简单的外部适配器示例
 const express = require('express');
 const app = express();
 
@@ -2878,9 +2873,9 @@ async function performComplexCalculation(input) {
     }
   };
 }
-</code></pre>
+</code></pre></div>
 <h2 id="链下计算的工作流程"><a href="#链下计算的工作流程" class="headerlink" title="链下计算的工作流程"></a>链下计算的工作流程</h2><h3 id="1-请求阶段"><a href="#1-请求阶段" class="headerlink" title="1. 请求阶段"></a>1. 请求阶段</h3><p>智能合约发出数据请求：</p>
-<pre><code class="language-solidity">// 智能合约中的请求示例
+<div class="markdown-codeblock" data-lang="Solidity"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Solidity</span></div><pre><code class="language-solidity">// 智能合约中的请求示例
 pragma solidity ^0.8.0;
 
 import "@chainlink/contracts/src/v0.8/interfaces/AggregatorV3Interface.sol";
@@ -2903,9 +2898,9 @@ contract PriceConsumer {
         return price;
     }
 }
-</code></pre>
+</code></pre></div>
 <h3 id="2-事件监听"><a href="#2-事件监听" class="headerlink" title="2. 事件监听"></a>2. 事件监听</h3><p>Chainlink节点监听区块链事件：</p>
-<pre><code class="language-go">// 节点监听事件
+<div class="markdown-codeblock" data-lang="Go"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Go</span></div><pre><code class="language-go">// 节点监听事件
 func (n *ChainlinkNode) listenForEvents() {
     query := ethereum.FilterQuery{
         Addresses: []common.Address{n.oracleContract},
@@ -2931,9 +2926,9 @@ func (n *ChainlinkNode) listenForEvents() {
         }
     }
 }
-</code></pre>
+</code></pre></div>
 <h3 id="3-任务执行"><a href="#3-任务执行" class="headerlink" title="3. 任务执行"></a>3. 任务执行</h3><p>节点执行定义的任务流水线：</p>
-<pre><code class="language-go">// 任务执行引擎
+<div class="markdown-codeblock" data-lang="Go"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Go</span></div><pre><code class="language-go">// 任务执行引擎
 func (r *JobRunner) runJob(job JobSpec, input interface{}) (interface{}, error) {
     var result interface{} = input
     
@@ -2953,9 +2948,9 @@ func (r *JobRunner) runJob(job JobSpec, input interface{}) (interface{}, error) 
     
     return result, nil
 }
-</code></pre>
+</code></pre></div>
 <h3 id="4-结果聚合与提交"><a href="#4-结果聚合与提交" class="headerlink" title="4. 结果聚合与提交"></a>4. 结果聚合与提交</h3><p>多个节点的结果通过聚合合约处理：</p>
-<pre><code class="language-solidity">// 简化的聚合合约
+<div class="markdown-codeblock" data-lang="Solidity"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Solidity</span></div><pre><code class="language-solidity">// 简化的聚合合约
 contract Aggregator {
     struct Submission {
         int256 answer;
@@ -2995,9 +2990,9 @@ contract Aggregator {
         revert("Invalid aggregation strategy");
     }
 }
-</code></pre>
+</code></pre></div>
 <h2 id="安全机制"><a href="#安全机制" class="headerlink" title="安全机制"></a>安全机制</h2><h3 id="1-去中心化与冗余"><a href="#1-去中心化与冗余" class="headerlink" title="1. 去中心化与冗余"></a>1. 去中心化与冗余</h3><p>Chainlink通过多个独立节点提供相同服务来实现安全：</p>
-<pre><code class="language-go">// 节点选择算法
+<div class="markdown-codeblock" data-lang="Go"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Go</span></div><pre><code class="language-go">// 节点选择算法
 func selectNodes(request Request, availableNodes []Node) []Node {
     // 基于声誉评分选择
     sortedNodes := sortByReputation(availableNodes)
@@ -3008,8 +3003,8 @@ func selectNodes(request Request, availableNodes []Node) []Node {
     // 返回所需数量的节点
     return diverseNodes[:request.RequiredNodes]
 }
-</code></pre>
-<h3 id="2-数据验证"><a href="#2-数据验证" class="headerlink" title="2. 数据验证"></a>2. 数据验证</h3><pre><code class="language-go">// 数据验证流程
+</code></pre></div>
+<h3 id="2-数据验证"><a href="#2-数据验证" class="headerlink" title="2. 数据验证"></a>2. 数据验证</h3><div class="markdown-codeblock" data-lang="Go"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Go</span></div><pre><code class="language-go">// 数据验证流程
 func validateResponses(responses []Response) (bool, error) {
     // 1. 格式验证
     for _, resp := range responses {
@@ -3030,9 +3025,9 @@ func validateResponses(responses []Response) (bool, error) {
     
     return true, nil
 }
-</code></pre>
+</code></pre></div>
 <h3 id="3-声誉系统"><a href="#3-声誉系统" class="headerlink" title="3. 声誉系统"></a>3. 声誉系统</h3><p>每个节点都有声誉评分：</p>
-<pre><code class="language-solidity">struct NodeReputation {
+<div class="markdown-codeblock" data-lang="Solidity"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Solidity</span></div><pre><code class="language-solidity">struct NodeReputation {
     uint256 totalRequests;
     uint256 successfulResponses;
     uint256 failedResponses;
@@ -3040,9 +3035,9 @@ func validateResponses(responses []Response) (bool, error) {
     uint256 lastActive;
     uint256 stakeAmount;
 }
-</code></pre>
+</code></pre></div>
 <h2 id="实际应用场景"><a href="#实际应用场景" class="headerlink" title="实际应用场景"></a>实际应用场景</h2><h3 id="1-复杂计算卸载"><a href="#1-复杂计算卸载" class="headerlink" title="1. 复杂计算卸载"></a>1. 复杂计算卸载</h3><p><strong>场景</strong>：机器学习模型推理</p>
-<pre><code class="language-python"># 链下机器学习推理适配器
+<div class="markdown-codeblock" data-lang="Python"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Python</span></div><pre><code class="language-python"># 链下机器学习推理适配器
 def ml_inference_adapter(input_data):
     # 加载预训练模型（链下）
     model = load_model('price_prediction_v2.h5')
@@ -3061,9 +3056,9 @@ def ml_inference_adapter(input_data):
         'confidence': float(prediction[1]),
         'proof': proof  # 用于链上验证
     }
-</code></pre>
+</code></pre></div>
 <h3 id="2-大数据聚合"><a href="#2-大数据聚合" class="headerlink" title="2. 大数据聚合"></a>2. 大数据聚合</h3><p><strong>场景</strong>：多数据源价格聚合</p>
-<pre><code class="language-go">func aggregatePriceData(sources []PriceSource) (float64, error) {
+<div class="markdown-codeblock" data-lang="Go"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Go</span></div><pre><code class="language-go">func aggregatePriceData(sources []PriceSource) (float64, error) {
     var prices []float64
     var weights []float64
     
@@ -3086,9 +3081,9 @@ def ml_inference_adapter(input_data):
     
     return weightedMedian, nil
 }
-</code></pre>
+</code></pre></div>
 <h3 id="3-隐私保护计算"><a href="#3-隐私保护计算" class="headerlink" title="3. 隐私保护计算"></a>3. 隐私保护计算</h3><p><strong>场景</strong>：隐私数据验证</p>
-<pre><code class="language-javascript">// 使用TEE（可信执行环境）的隐私计算
+<div class="markdown-codeblock" data-lang="JavaScript"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">JavaScript</span></div><pre><code class="language-javascript">// 使用TEE（可信执行环境）的隐私计算
 async function privacyPreservingVerification(userData) {
     // 1. 在TEE中解密数据
     const decryptedData = await teeDecrypt(userData.encryptedData);
@@ -3105,7 +3100,7 @@ async function privacyPreservingVerification(userData) {
         timestamp: Date.now()
     };
 }
-</code></pre>
+</code></pre></div>
 <h2 id="技术挑战与解决方案"><a href="#技术挑战与解决方案" class="headerlink" title="技术挑战与解决方案"></a>技术挑战与解决方案</h2><h3 id="挑战1：数据源可靠性"><a href="#挑战1：数据源可靠性" class="headerlink" title="挑战1：数据源可靠性"></a>挑战1：数据源可靠性</h3><p><strong>问题</strong>：单个数据源可能失效或被篡改</p>
 <p><strong>解决方案</strong>：</p>
 <ul>
@@ -3122,7 +3117,7 @@ async function privacyPreservingVerification(userData) {
 </ul>
 <h3 id="挑战3：延迟与成本平衡"><a href="#挑战3：延迟与成本平衡" class="headerlink" title="挑战3：延迟与成本平衡"></a>挑战3：延迟与成本平衡</h3><p><strong>问题</strong>：链下计算需要时间，但区块链需要及时响应</p>
 <p><strong>解决方案</strong>：</p>
-<pre><code class="language-go">type ComputationStrategy struct {
+<div class="markdown-codeblock" data-lang="Go"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Go</span></div><pre><code class="language-go">type ComputationStrategy struct {
     // 计算模式选择
     Mode string  // "realtime", "batch", "optimistic"
     
@@ -3134,7 +3129,7 @@ async function privacyPreservingVerification(userData) {
     MaxCost      *big.Int
     GasPriceCap  *big.Int
 }
-</code></pre>
+</code></pre></div>
 <h2 id="与同类方案的对比"><a href="#与同类方案的对比" class="headerlink" title="与同类方案的对比"></a>与同类方案的对比</h2><div class="markdown-table"><table>
 <thead>
 <tr>
@@ -3182,7 +3177,7 @@ async function privacyPreservingVerification(userData) {
 </tr>
 </tbody></table></div>
 <h2 id="未来发展方向"><a href="#未来发展方向" class="headerlink" title="未来发展方向"></a>未来发展方向</h2><h3 id="1-CCIP（跨链互操作协议）"><a href="#1-CCIP（跨链互操作协议）" class="headerlink" title="1. CCIP（跨链互操作协议）"></a>1. CCIP（跨链互操作协议）</h3><p>Chainlink正在扩展其能力到跨链通信领域：</p>
-<pre><code class="language-solidity">// CCIP简化示例
+<div class="markdown-codeblock" data-lang="Solidity"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Solidity</span></div><pre><code class="language-solidity">// CCIP简化示例
 interface ICCIP {
     function sendMessage(
         uint64 destinationChainSelector,
@@ -3196,9 +3191,9 @@ interface ICCIP {
         bytes calldata data
     ) external;
 }
-</code></pre>
+</code></pre></div>
 <h3 id="2-FSS（公平排序服务）"><a href="#2-FSS（公平排序服务）" class="headerlink" title="2. FSS（公平排序服务）"></a>2. FSS（公平排序服务）</h3><p>解决MEV（矿工可提取价值）问题：</p>
-<pre><code class="language-solidity">// FSS合约接口
+<div class="markdown-codeblock" data-lang="Solidity"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Solidity</span></div><pre><code class="language-solidity">// FSS合约接口
 interface IFairSequencer {
     function submitTransaction(
         bytes calldata txData,
@@ -3208,9 +3203,9 @@ interface IFairSequencer {
     function getTransactionOrder()
         external view returns (bytes32[] memory orderedTxs);
 }
-</code></pre>
+</code></pre></div>
 <h3 id="3-链下计算标准化"><a href="#3-链下计算标准化" class="headerlink" title="3. 链下计算标准化"></a>3. 链下计算标准化</h3><p>推动行业标准：</p>
-<pre><code class="language-yaml"># 链下计算任务描述标准（提案）
+<div class="markdown-codeblock" data-lang="YAML"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">YAML</span></div><pre><code class="language-yaml"># 链下计算任务描述标准（提案）
 version: "1.0"
 task:
   type: "computation"
@@ -3230,7 +3225,7 @@ task:
   verification:
     method: "multi_node"
     required_nodes:
-</code></pre>
+</code></pre></div>
 
   </div>
   
@@ -3255,7 +3250,7 @@ task:
     <div class='new-meta-box'>
       
         
-          <div class="new-meta-item date" itemprop="dateModified" datetime="2026-12-18T14:29:16+08:00">
+          <div class="new-meta-item date" itemprop="dateModified" datetime="2026-12-18T15:34:37+08:00">
   <a class='notlink'>
     <i class="fa-solid fa-edit fa-fw" aria-hidden="true"></i>
     <p>更新于：2026年12月18日</p>
@@ -4462,7 +4457,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
   <script>
-  let imgs = ["https://s2.loli.net/2025/11/09/CpoNiYmAb4vFz62.jpg","https://s2.loli.net/2025/11/09/nyKS8rqLFWDcBiu.jpg","https://s2.loli.net/2025/11/09/PYz43MRaA9jrpK7.jpg","https://s2.loli.net/2025/11/08/wX74cxskYAZfoq2.jpg","https://s2.loli.net/2025/11/09/F27WeJyEDSovKUh.png","https://s2.loli.net/2025/11/09/5wRVWvihsxN7UXP.png","https://s2.loli.net/2025/11/09/jxUSm7vIFrkiQcN.jpg","https://s2.loli.net/2025/11/09/cWVthouLlwg7NS3.jpg","https://s2.loli.net/2025/11/09/w6VnIOq3Bu4e8yr.png"];
+  let imgs = ["https://s2.loli.net/2025/11/09/PYz43MRaA9jrpK7.jpg","https://s2.loli.net/2025/11/09/jxUSm7vIFrkiQcN.jpg","https://s2.loli.net/2025/11/08/wX74cxskYAZfoq2.jpg","https://s2.loli.net/2025/11/09/CpoNiYmAb4vFz62.jpg","https://s2.loli.net/2025/11/09/w6VnIOq3Bu4e8yr.png","https://s2.loli.net/2025/11/09/5wRVWvihsxN7UXP.png","https://s2.loli.net/2025/11/09/nyKS8rqLFWDcBiu.jpg","https://s2.loli.net/2025/11/09/cWVthouLlwg7NS3.jpg","https://s2.loli.net/2025/11/09/F27WeJyEDSovKUh.png"];
   let index = 0;
   let IntervalParallax = null;
 

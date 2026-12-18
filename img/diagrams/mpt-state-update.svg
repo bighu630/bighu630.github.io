@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" width="820" height="430" role="img" aria-labelledby="mpt-title mpt-desc">
+  <title id="mpt-title">以太坊 MPT 状态更新与历史回滚结构</title>
+  <desc id="mpt-desc">当叶子节点 node3 更新时，MPT 不会覆盖旧节点，而是沿着路径新建 node3'、node2'、node1' 和新 State Root，同时复用未改变的子树；旧 State Root 依然可追溯历史状态。</desc>
+  <defs>
+    <style>
+      .bg { fill: #fbfcfd; }
+      .panel-old { fill: #f4f7fa; stroke: #cbd6e2; stroke-width: 1.4; stroke-dasharray: 5 4; }
+      .panel-new { fill: #eef8f5; stroke: #63b5a6; stroke-width: 1.4; }
+      .title { font: 700 16px "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif; fill: #1b2832; }
+      .subtitle { font: 500 12.5px "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif; fill: #5e7184; }
+      .badge-old { font: 600 12px "Noto Sans SC", "PingFang SC", system-ui, sans-serif; fill: #4f6478; }
+      .badge-new { font: 600 12px "Noto Sans SC", "PingFang SC", system-ui, sans-serif; fill: #0f766e; }
+      .node-old { fill: #ffffff; stroke: #94a8bc; stroke-width: 1.6; }
+      .node-shared { fill: #f6f8fa; stroke: #8aa0b5; stroke-width: 1.5; stroke-dasharray: 4 3; }
+      .node-new { fill: #ffffff; stroke: #0f766e; stroke-width: 2; }
+      .node-leaf-new { fill: #e3f5f0; stroke: #0f766e; stroke-width: 2; }
+      .label { font: 600 13.5px "Noto Sans SC", "PingFang SC", system-ui, sans-serif; fill: #1e2a35; text-anchor: middle; }
+      .label-new { font: 700 13.5px "Noto Sans SC", "PingFang SC", system-ui, sans-serif; fill: #0d5c55; text-anchor: middle; }
+      .sub { font: 500 11px "Fira Code", "Menlo", monospace; fill: #627588; text-anchor: middle; }
+      .sub-new { font: 500 11px "Fira Code", "Menlo", monospace; fill: #1d756c; text-anchor: middle; }
+      .edge-old { fill: none; stroke: #94a8bc; stroke-width: 1.7; }
+      .edge-new { fill: none; stroke: #0f766e; stroke-width: 2.1; }
+      .edge-reuse { fill: none; stroke: #4b89a8; stroke-width: 1.7; stroke-dasharray: 5 4; }
+      .legend-text { font: 500 12px "Noto Sans SC", "PingFang SC", system-ui, sans-serif; fill: #4a5d6e; }
+    </style>
+    <marker id="arrow-old" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#94a8bc"/>
+    </marker>
+    <marker id="arrow-new" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrow-reuse" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#4b89a8"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="820" height="430" rx="12"/>
+
+  <!-- Header -->
+  <text class="title" x="32" y="36">以太坊 MPT 状态更新与历史回滚机制</text>
+  <text class="subtitle" x="32" y="56">修改叶子节点 node3 时只沿路径新建哈希节点，旧节点保留不动，凭历史 State Root 即可完整回溯</text>
+
+  <!-- Background Panels -->
+  <rect class="panel-old" x="28" y="76" width="356" height="296" rx="10"/>
+  <text class="badge-old" x="46" y="100">历史世界状态（旧区块保留）</text>
+
+  <rect class="panel-new" x="406" y="76" width="386" height="296" rx="10"/>
+  <text class="badge-new" x="424" y="100">最新世界状态（写入新 KV，复用未变分支）</text>
+
+  <!-- Edges: Old Tree -->
+  <path class="edge-old" d="M 206 160 L 206 188" marker-end="url(#arrow-old)"/>
+  <path class="edge-old" d="M 176 238 L 122 284" marker-end="url(#arrow-old)"/>
+  <path class="edge-old" d="M 236 238 L 288 284" marker-end="url(#arrow-old)"/>
+
+  <!-- Edges: New Tree -->
+  <path class="edge-new" d="M 600 160 L 600 188" marker-end="url(#arrow-new)"/>
+  <path class="edge-new" d="M 632 238 L 690 284" marker-end="url(#arrow-new)"/>
+  <!-- Reused unchanged subtree edge -->
+  <path class="edge-reuse" d="M 556 238 C 460 264, 380 266, 356 296" marker-end="url(#arrow-reuse)"/>
+  <rect x="405" y="251" width="102" height="22" rx="11" fill="#ffffff" stroke="#4b89a8" stroke-width="1"/>
+  <text x="456" y="266" style="font: 600 11px 'Noto Sans SC', sans-serif; fill: #2b6787; text-anchor: middle;">复用未变节点</text>
+
+  <!-- Old Tree Nodes -->
+  <g transform="translate(122, 114)">
+    <rect class="node-old" width="168" height="46" rx="8"/>
+    <text class="label" x="84" y="21">Old Root / node1</text>
+    <text class="sub" x="84" y="37">hash(node2, ...)</text>
+  </g>
+
+  <g transform="translate(122, 192)">
+    <rect class="node-old" width="168" height="46" rx="8"/>
+    <text class="label" x="84" y="21">Old node2（分支）</text>
+    <text class="sub" x="84" y="37">hash(node3, node4)</text>
+  </g>
+
+  <g transform="translate(46, 288)">
+    <rect class="node-old" width="144" height="58" rx="8"/>
+    <text class="label" x="72" y="23">Old node3</text>
+    <text class="sub" x="72" y="40">val = 100 ETH</text>
+    <text class="sub" x="72" y="53">保留在 DB 中</text>
+  </g>
+
+  <g transform="translate(216, 288)">
+    <rect class="node-shared" width="146" height="58" rx="8"/>
+    <text class="label" x="73" y="23">node4（未修改）</text>
+    <text class="sub" x="73" y="40">val = 50 ETH</text>
+    <text class="sub" x="73" y="53">新旧树共享引用</text>
+  </g>
+
+  <!-- New Tree Nodes -->
+  <g transform="translate(516, 114)">
+    <rect class="node-new" width="168" height="46" rx="8"/>
+    <text class="label-new" x="84" y="21">New Root / node1'</text>
+    <text class="sub-new" x="84" y="37">hash(node2', ...)</text>
+  </g>
+
+  <g transform="translate(516, 192)">
+    <rect class="node-new" width="168" height="46" rx="8"/>
+    <text class="label-new" x="84" y="21">New node2'（分支）</text>
+    <text class="sub-new" x="84" y="37">hash(node3', node4)</text>
+  </g>
+
+  <g transform="translate(612, 288)">
+    <rect class="node-leaf-new" width="156" height="58" rx="8"/>
+    <text class="label-new" x="78" y="23">New node3'</text>
+    <text class="sub-new" x="78" y="40">val = 120 ETH</text>
+    <text class="sub-new" x="78" y="53">新写入 Key-Value</text>
+  </g>
+
+  <!-- Bottom Legend -->
+  <g transform="translate(32, 396)">
+    <rect class="node-old" x="0" y="-10" width="14" height="14" rx="3"/>
+    <text class="legend-text" x="22" y="2">历史节点（可通过旧 Root Hash 恢复）</text>
+
+    <rect class="node-leaf-new" x="268" y="-10" width="14" height="14" rx="3"/>
+    <text class="legend-text" x="290" y="2">本次更新新建的路径节点</text>
+
+    <rect class="node-shared" x="478" y="-10" width="14" height="14" rx="3"/>
+    <text class="legend-text" x="500" y="2">未变动节点（直接按哈希复用）</text>
+  </g>
+</svg>

@@ -75,25 +75,25 @@ style-src 'self' https: 'unsafe-inline' *;
   display: none;
 }
 :root {
-  --color-site-body: #f4f4f4;
-  --color-site-bg: #f4f4f4;
+  --color-site-body: #f5f6f8;
+  --color-site-bg: #f5f6f8;
   --color-site-inner: #fff;
   --color-site-footer: #666;
   --color-card: #fff;
-  --color-text: #444;
-  --color-block: #181818;
-  --color-inlinecode: #d56d28;
-  --color-codeblock: #343a3c;
-  --color-h1: #444;
-  --color-h2: #444;
-  --color-h3: #444;
-  --color-h4: #444;
-  --color-h5: #444;
-  --color-h6: #444;
-  --color-p: #444;
-  --color-list: #666;
-  --color-list-hl: #333;
-  --color-meta: #888;
+  --color-text: #2c343d;
+  --color-block: #f3f5f8;
+  --color-inlinecode: #b94726;
+  --color-codeblock: #1e222a;
+  --color-h1: #1b232c;
+  --color-h2: #1b232c;
+  --color-h3: #222b35;
+  --color-h4: #2b3540;
+  --color-h5: #2b3540;
+  --color-h6: #4a5562;
+  --color-p: #333c47;
+  --color-list: #596573;
+  --color-list-hl: #1f2730;
+  --color-meta: #7d8895;
   --color-read-bkg: #e0d8c8;
   --color-read-post: #f8f1e2;
   --color-copyright-bkg: #f5f5f5;
@@ -149,7 +149,7 @@ body {
   background-color: var(--color-site-body);
   text-rendering: optimizelegibility;
   -webkit-tap-highlight-color: rgba(0,0,0,0);
-  line-height: 1.75;
+  line-height: 1.8;
   -webkit-text-size-adjust: 100%;
   -ms-text-size-adjust: 100%;
 }
@@ -213,7 +213,7 @@ hr {
   border: 0;
   border-radius: 1px;
   -webkit-border-radius: 1px;
-  border-bottom: 1px solid rgba(68,68,68,0.1);
+  border-bottom: 1px solid rgba(44,52,61,0.1);
 }
 button,
 input {
@@ -494,7 +494,7 @@ button {
   width: 32px;
   top: 0;
   left: 5px;
-  color: rgba(68,68,68,0.75);
+  color: rgba(51,60,71,0.75);
 }
 .cover-wrapper .cover-body .m_search .input {
   display: -webkit-box /* OLD - iOS 6-, Safari 3.1-6 */;
@@ -549,8 +549,8 @@ button {
   -o-flex-wrap: wrap;
   -ms-flex-wrap: wrap;
   align-items: stretch;
-  border-radius: 4px;
-  -webkit-border-radius: 4px;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
   user-select: none;
   -webkit-user-select: none;
   -moz-user-select: none;
@@ -641,8 +641,8 @@ button {
 .cover-wrapper.dock .menu,
 .cover-wrapper.featured .menu,
 .cover-wrapper.focus .menu {
-  border-radius: 6px;
-  -webkit-border-radius: 6px;
+  border-radius: 8px;
+  -webkit-border-radius: 8px;
 }
 .cover-wrapper.dock .menu .list-h a,
 .cover-wrapper.featured .menu .list-h a,
@@ -657,12 +657,12 @@ button {
   align-items: center;
   padding: 12px;
   line-height: 24px;
-  border-radius: 4px;
-  -webkit-border-radius: 4px;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
   border-bottom: none;
   text-align: center;
   align-content: flex-end;
-  color: rgba(68,68,68,0.7);
+  color: rgba(44,52,61,0.7);
   font-size: 1.5rem;
 }
 @media screen and (max-width: 500px) {
@@ -806,37 +806,37 @@ button {
   }
   :root:not([color-scheme]) {
     --color-site-body: #121212;
-    --color-read-bkg: #222;
-    --color-read-post: #444;
-    --color-site-bg: #222;
-    --color-site-inner: #eee;
-    --color-site-footer: #aaa;
-    --color-card: #444;
-    --color-text: #eee;
-    --color-block: #3a3a3a;
-    --color-codeblock: #343a3c;
-    --color-inlinecode: #d56d28;
-    --color-h1: #eee;
-    --color-h2: #eee;
-    --color-h3: #ddd;
-    --color-h4: #ddd;
-    --color-h5: #ddd;
-    --color-h6: #ddd;
-    --color-p: #bbb;
-    --color-list: #aaa;
-    --color-list-hl: #ccc;
-    --color-meta: #888;
-    --color-link: #888;
+    --color-read-bkg: #15181e;
+    --color-read-post: #1e222a;
+    --color-site-bg: #15181e;
+    --color-site-inner: #e8edf4;
+    --color-site-footer: #9aa5b4;
+    --color-card: #1e222a;
+    --color-text: #e2e8f0;
+    --color-block: #262c36;
+    --color-codeblock: #181b22;
+    --color-inlinecode: #f5a97f;
+    --color-h1: #f0f4f8;
+    --color-h2: #f0f4f8;
+    --color-h3: #e2e8f0;
+    --color-h4: #d5dde7;
+    --color-h5: #d5dde7;
+    --color-h6: #a6b3c2;
+    --color-p: #cbd4e0;
+    --color-list: #9aa6b5;
+    --color-list-hl: #e2e8f0;
+    --color-meta: #8b97a7;
+    --color-link: #8b97a7;
     --color-copyright-bkg: #21252b;
   }
   :root:not([color-scheme]) img {
-    filter: brightness(70%) !important;
+    filter: brightness(88%) !important;
   }
   :root:not([color-scheme]) .blur {
-    background: rgba(34,34,34,0.9) !important;
+    background: rgba(21,24,30,0.9) !important;
   }
   :root:not([color-scheme]) .white-box.blur {
-    background: rgba(68,68,68,0.9) !important;
+    background: rgba(30,34,42,0.9) !important;
   }
   :root:not([color-scheme]) .nav-main .u-search-input {
     background: var(--color-card) !important;
@@ -878,37 +878,37 @@ button {
 }
 [color-scheme='dark'] {
   --color-site-body: #121212;
-  --color-read-bkg: #222;
-  --color-read-post: #444;
-  --color-site-bg: #222;
-  --color-site-inner: #eee;
-  --color-site-footer: #aaa;
-  --color-card: #444;
-  --color-text: #eee;
-  --color-block: #3a3a3a;
-  --color-codeblock: #343a3c;
-  --color-inlinecode: #d56d28;
-  --color-h1: #eee;
-  --color-h2: #eee;
-  --color-h3: #ddd;
-  --color-h4: #ddd;
-  --color-h5: #ddd;
-  --color-h6: #ddd;
-  --color-p: #bbb;
-  --color-list: #aaa;
-  --color-list-hl: #ccc;
-  --color-meta: #888;
-  --color-link: #888;
+  --color-read-bkg: #15181e;
+  --color-read-post: #1e222a;
+  --color-site-bg: #15181e;
+  --color-site-inner: #e8edf4;
+  --color-site-footer: #9aa5b4;
+  --color-card: #1e222a;
+  --color-text: #e2e8f0;
+  --color-block: #262c36;
+  --color-codeblock: #181b22;
+  --color-inlinecode: #f5a97f;
+  --color-h1: #f0f4f8;
+  --color-h2: #f0f4f8;
+  --color-h3: #e2e8f0;
+  --color-h4: #d5dde7;
+  --color-h5: #d5dde7;
+  --color-h6: #a6b3c2;
+  --color-p: #cbd4e0;
+  --color-list: #9aa6b5;
+  --color-list-hl: #e2e8f0;
+  --color-meta: #8b97a7;
+  --color-link: #8b97a7;
   --color-copyright-bkg: #21252b;
 }
 [color-scheme='dark'] img {
-  filter: brightness(70%) !important;
+  filter: brightness(88%) !important;
 }
 [color-scheme='dark'] .blur {
-  background: rgba(34,34,34,0.9) !important;
+  background: rgba(21,24,30,0.9) !important;
 }
 [color-scheme='dark'] .white-box.blur {
-  background: rgba(68,68,68,0.9) !important;
+  background: rgba(30,34,42,0.9) !important;
 }
 [color-scheme='dark'] .nav-main .u-search-input {
   background: var(--color-card) !important;
@@ -1090,7 +1090,7 @@ button {
   height: 64px;
 }
 .l_header .nav-sub {
-  max-width: 1400px;
+  max-width: 1240px;
   margin: auto;
 }
 .l_header .nav-sub .title {
@@ -1372,8 +1372,8 @@ ul.nav-list-h>li {
   -ms-justify-content: center;
   height: 100%;
   line-height: 2.4;
-  border-radius: 4px;
-  -webkit-border-radius: 4px;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
 }
 ul.nav-list-h>li >a {
   -webkit-font-smoothing: antialiased;
@@ -1389,9 +1389,9 @@ ul.list-v {
   background: var(--color-card);
   box-shadow: 0 2px 4px 0px rgba(0,0,0,0.08), 0 4px 8px 0px rgba(0,0,0,0.08), 0 8px 16px 0px rgba(0,0,0,0.08);
   -webkit-box-shadow: 0 2px 4px 0px rgba(0,0,0,0.08), 0 4px 8px 0px rgba(0,0,0,0.08), 0 8px 16px 0px rgba(0,0,0,0.08);
-  margin-top: -6px;
-  border-radius: 4px;
-  -webkit-border-radius: 4px;
+  margin-top: -8px;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
   padding: 8px 0;
 }
 ul.list-v.show {
@@ -1672,7 +1672,7 @@ ul.list-v >li>a:hover {
   right: calc(100% - 0.5 * 16px);
 }
 #wrapper {
-  max-width: 1400px;
+  max-width: 1240px;
   margin: auto;
 }
 @media screen and (min-width: 2048px) {
@@ -1717,16 +1717,16 @@ ul.list-v >li>a:hover {
 .l_header {
   max-width: 65vw;
   left: calc((100% - 65vw) * 0.5);
-  border-bottom-left-radius: 8px;
-  border-bottom-right-radius: 8px;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
 }
 @media screen and (max-width: 2048px) {
   .l_header {
-    max-width: 1432px;
-    left: calc((100% - 1432px) * 0.5);
+    max-width: 1272px;
+    left: calc((100% - 1272px) * 0.5);
   }
 }
-@media screen and (max-width: 1432px) {
+@media screen and (max-width: 1272px) {
   .l_header {
     left: 0;
     border-radius: 0;
@@ -1876,7 +1876,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
     debug: false,
     cdn: {"js":{"app":"/js/app.js","parallax":"/js/plugins/parallax.js","rightMenu":"/js/plugins/rightMenu.js","rightMenus":"/js/plugins/rightMenus.js","sites":"/js/plugins/tags/sites.js","friends":"/js/plugins/tags/friends.js","contributors":"/js/plugins/tags/contributors.js","search":"/js/search/hexo.js"},"css":{"style":"/css/style.css"}},
     default: {"avatar":"https://unpkg.com/volantis-static@0.0.1654736714924/media/placeholder/avatar/round/3442075.svg","link":"https://unpkg.com/volantis-static@0.0.1654736714924/media/placeholder/link/8f277b4ee0ecd.svg","cover":"https://unpkg.com/volantis-static@0.0.1654736714924/media/placeholder/cover/76b86c0226ffd.svg","image":"https://unpkg.com/volantis-static@0.0.1654736714924/media/placeholder/image/2659360.svg"},
-    lastupdate: new Date(1797577852178),
+    lastupdate: new Date(1797580158672),
     sidebar: {
       for_page: ["blogger","category","tagcloud","donate"],
       for_post: ["toc","post","blogger"],
@@ -2744,19 +2744,19 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
 <li>生成cloudflare的DNS权限token（推荐，够acme用的了）</li>
 </ul>
 <h3 id="生成cloudflare的DNS权限token"><a href="#生成cloudflare的DNS权限token" class="headerlink" title="生成cloudflare的DNS权限token"></a>生成cloudflare的DNS权限token</h3><p>先来cloudflare的Api<a target="_blank" rel="noopener" href="https://dash.cloudflare.com/profile/api-tokens">申请页面</a></p>
-<p><img src="https://s2.loli.net/2024/09/23/XknlUhgI4GubSZ3.png" class="lazyload" data-srcset="https://s2.loli.net/2024/09/23/XknlUhgI4GubSZ3.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="image-20240923085901516"></p>
+<figure class="markdown-figure gallery" data-group="post-gallery"><a class="fancybox markdown-image-link" target="_blank" rel="noopener" href="https://s2.loli.net/2024/09/23/XknlUhgI4GubSZ3.png" data-fancybox="post-gallery" pjax-fancybox=""><img src="https://s2.loli.net/2024/09/23/XknlUhgI4GubSZ3.png" class="lazyload" data-srcset="https://s2.loli.net/2024/09/23/XknlUhgI4GubSZ3.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="image-20240923085901516"></a></figure>
 <p>点击这里的创建令牌</p>
 <p>选择编辑区域DNS 这个模板（一般来说是第一个）</p>
-<p><img src="https://s2.loli.net/2024/09/23/ktzyeIHSbfJd9mF.png" class="lazyload" data-srcset="https://s2.loli.net/2024/09/23/ktzyeIHSbfJd9mF.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="image-20240923085941855"></p>
+<figure class="markdown-figure gallery" data-group="post-gallery"><a class="fancybox markdown-image-link" target="_blank" rel="noopener" href="https://s2.loli.net/2024/09/23/ktzyeIHSbfJd9mF.png" data-fancybox="post-gallery" pjax-fancybox=""><img src="https://s2.loli.net/2024/09/23/ktzyeIHSbfJd9mF.png" class="lazyload" data-srcset="https://s2.loli.net/2024/09/23/ktzyeIHSbfJd9mF.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="image-20240923085941855"></a></figure>
 <p>按照下面的内容填写:</p>
-<p><img src="https://s2.loli.net/2024/09/23/NcAqGh94ifVkIaT.png" class="lazyload" data-srcset="https://s2.loli.net/2024/09/23/NcAqGh94ifVkIaT.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="image-20240923090119372"></p>
+<figure class="markdown-figure gallery" data-group="post-gallery"><a class="fancybox markdown-image-link" target="_blank" rel="noopener" href="https://s2.loli.net/2024/09/23/NcAqGh94ifVkIaT.png" data-fancybox="post-gallery" pjax-fancybox=""><img src="https://s2.loli.net/2024/09/23/NcAqGh94ifVkIaT.png" class="lazyload" data-srcset="https://s2.loli.net/2024/09/23/NcAqGh94ifVkIaT.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="image-20240923090119372"></a></figure>
 <p>权限选 <code>区域</code> -&gt; <code>DNS</code> -&gt; <code>编辑</code></p>
 <p>区域资源 <code>包括</code> -&gt; <code>特定区域</code> -&gt; 在下拉列表里选你的域名（你也可以在第二个框里面选择<code>所有区域</code>）</p>
 <p>剩下都不变，点继续，跳转到这个页面:</p>
-<p><img src="https://s2.loli.net/2024/09/23/HnLjAY7sqb95zar.png" class="lazyload" data-srcset="https://s2.loli.net/2024/09/23/HnLjAY7sqb95zar.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="image-20240923090358443"></p>
+<figure class="markdown-figure gallery" data-group="post-gallery"><a class="fancybox markdown-image-link" target="_blank" rel="noopener" href="https://s2.loli.net/2024/09/23/HnLjAY7sqb95zar.png" data-fancybox="post-gallery" pjax-fancybox=""><img src="https://s2.loli.net/2024/09/23/HnLjAY7sqb95zar.png" class="lazyload" data-srcset="https://s2.loli.net/2024/09/23/HnLjAY7sqb95zar.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="image-20240923090358443"></a></figure>
 <p>点击生成令牌，就会产生一个令牌，令牌生成后第一时间记录下来，这个令牌只显示一次，刷新页面后就看不到了。</p>
 <h3 id="获取cloudflare的用户信息"><a href="#获取cloudflare的用户信息" class="headerlink" title="获取cloudflare的用户信息"></a>获取cloudflare的用户信息</h3><p>点到cloudflare中对应的网页管理页面，在api的地方可以看到两个ID:</p>
-<p><img src="https://s2.loli.net/2024/09/23/vRAkuQhniUmLYg5.png" class="lazyload" data-srcset="https://s2.loli.net/2024/09/23/vRAkuQhniUmLYg5.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="image-20240923090719587"></p>
+<figure class="markdown-figure gallery" data-group="post-gallery"><a class="fancybox markdown-image-link" target="_blank" rel="noopener" href="https://s2.loli.net/2024/09/23/vRAkuQhniUmLYg5.png" data-fancybox="post-gallery" pjax-fancybox=""><img src="https://s2.loli.net/2024/09/23/vRAkuQhniUmLYg5.png" class="lazyload" data-srcset="https://s2.loli.net/2024/09/23/vRAkuQhniUmLYg5.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="image-20240923090719587"></a></figure>
 <p>现在我们有三个信息</p>
 <ul>
 <li>上面生成的一个管理DNS的TOKEN</li>
@@ -2764,27 +2764,27 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
 <li>这里的账户ID</li>
 </ul>
 <h3 id="在对应服务器上生成证书"><a href="#在对应服务器上生成证书" class="headerlink" title="在对应服务器上生成证书"></a>在对应服务器上生成证书</h3><p><strong>设置环境变量</strong></p>
-<pre><code class="language-sh">export CF_Token=&quot;填DNS token&quot;
-export CF_Zone_ID=&quot;填区域ID&quot;
-export CF_Account_ID=&quot;填账户ID&quot;
-</code></pre>
+<div class="markdown-codeblock" data-lang="Shell"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Shell</span></div><pre><code class="language-sh">export CF_Token="填DNS token"
+export CF_Zone_ID="填区域ID"
+export CF_Account_ID="填账户ID"
+</code></pre></div>
 <p><strong>安装acme</strong></p>
-<pre><code class="language-sh"> apt update -y          #更新系统
+<div class="markdown-codeblock" data-lang="Shell"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Shell</span></div><pre><code class="language-sh"> apt update -y          #更新系统
 
  apt install -y curl    #安装curl
 
  apt install -y socat    #安装socat
 
  curl https://get.acme.sh | sh
-</code></pre>
+</code></pre></div>
 <p><strong>生成证书</strong></p>
-<pre><code class="language-sh">acme.sh --issue --dns dns_cf -d test.fun -d &quot;*.test.fun&quot;
-</code></pre>
+<div class="markdown-codeblock" data-lang="Shell"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Shell</span></div><pre><code class="language-sh">acme.sh --issue --dns dns_cf -d test.fun -d "*.test.fun"
+</code></pre></div>
 <p>如果说找不到acme.sh，可以使用下面的命令</p>
-<pre><code class="language-sh">~/.acme.sh/acme.sh --issue --dns dns_cf -d test.fun -d &quot;*.test.fun&quot;
-</code></pre>
+<div class="markdown-codeblock" data-lang="Shell"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Shell</span></div><pre><code class="language-sh">~/.acme.sh/acme.sh --issue --dns dns_cf -d test.fun -d "*.test.fun"
+</code></pre></div>
 <p>等他跑码,会告诉你证书的位置</p>
-<p><img src="https://s2.loli.net/2024/09/23/grt8H5Txn6kC9NG.png" class="lazyload" data-srcset="https://s2.loli.net/2024/09/23/grt8H5Txn6kC9NG.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="image-20240923092443069"></p>
+<figure class="markdown-figure gallery" data-group="post-gallery"><a class="fancybox markdown-image-link" target="_blank" rel="noopener" href="https://s2.loli.net/2024/09/23/grt8H5Txn6kC9NG.png" data-fancybox="post-gallery" pjax-fancybox=""><img src="https://s2.loli.net/2024/09/23/grt8H5Txn6kC9NG.png" class="lazyload" data-srcset="https://s2.loli.net/2024/09/23/grt8H5Txn6kC9NG.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="image-20240923092443069"></a></figure>
 <p>关键是上面两行<code>your cert</code>, <code>your cert key</code></p>
 <p>上面生成的证书是 <code>*.test.fun</code> 的证书，所有的以<code>test.fun</code>结尾的域名都可以用这个证书</p>
 <blockquote>
@@ -2793,22 +2793,22 @@ export CF_Account_ID=&quot;填账户ID&quot;
 <li><p>直接使用这个路径</p>
 </li>
 <li><p>通过软连接把证书链接过去</p>
-<p>比如我要把证书放在&#x2F;etc&#x2F;nginx&#x2F;ssl 里面 分别命名为<code>cert.crt</code> <code>priv.key</code>我可以这样做</p>
-<pre><code class="language-sh">cd /etc/naginx/ssl
+<p>比如我要把证书放在/etc/nginx/ssl 里面 分别命名为<code>cert.crt</code> <code>priv.key</code>我可以这样做</p>
+<div class="markdown-codeblock" data-lang="Shell"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Shell</span></div><pre><code class="language-sh">cd /etc/naginx/ssl
 ln -s /home/ivhu/.acme.sh/证书路径.cer  cert.crt
 ln -s /home/ivhu/acme.sh/证书私钥.key priv.key
-</code></pre>
+</code></pre></div>
 </li>
 </ul>
 </blockquote>
 <p>证书生成后一般会新建一个cron 的定时认为用来维护证书保证期</p>
 <p>可以通过 <code>crontab -e</code>命令查看，我的结果是这样的：</p>
-<p><img src="https://s2.loli.net/2024/09/23/Cq8gBjoKfVGNUAx.png" class="lazyload" data-srcset="https://s2.loli.net/2024/09/23/Cq8gBjoKfVGNUAx.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="image-20240923091717497"></p>
+<figure class="markdown-figure gallery" data-group="post-gallery"><a class="fancybox markdown-image-link" target="_blank" rel="noopener" href="https://s2.loli.net/2024/09/23/Cq8gBjoKfVGNUAx.png" data-fancybox="post-gallery" pjax-fancybox=""><img src="https://s2.loli.net/2024/09/23/Cq8gBjoKfVGNUAx.png" class="lazyload" data-srcset="https://s2.loli.net/2024/09/23/Cq8gBjoKfVGNUAx.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="image-20240923091717497"></a></figure>
 <p>意思是每天凌晨3：28会检查一下证书</p>
 <p>如果你的证书是给<code>nginx</code>用的可以在<code>root</code>用户下运行<code>crontab -e</code> 编辑root用户的cron自动化命令</p>
 <p>添加如下：</p>
-<pre><code class="language-sh">0 4 * * * systemctl reload nginx
-</code></pre>
+<div class="markdown-codeblock" data-lang="Shell"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Shell</span></div><pre><code class="language-sh">0 4 * * * systemctl reload nginx
+</code></pre></div>
 <p>表示每天4：00 重启nginx ，因为nginx的证书需要重启之后才能重载。</p>
 
   </div>
@@ -4044,7 +4044,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
   <script>
-  let imgs = ["https://s2.loli.net/2025/11/09/CpoNiYmAb4vFz62.jpg","https://s2.loli.net/2025/11/09/nyKS8rqLFWDcBiu.jpg","https://s2.loli.net/2025/11/09/PYz43MRaA9jrpK7.jpg","https://s2.loli.net/2025/11/08/wX74cxskYAZfoq2.jpg","https://s2.loli.net/2025/11/09/F27WeJyEDSovKUh.png","https://s2.loli.net/2025/11/09/5wRVWvihsxN7UXP.png","https://s2.loli.net/2025/11/09/jxUSm7vIFrkiQcN.jpg","https://s2.loli.net/2025/11/09/cWVthouLlwg7NS3.jpg","https://s2.loli.net/2025/11/09/w6VnIOq3Bu4e8yr.png"];
+  let imgs = ["https://s2.loli.net/2025/11/09/PYz43MRaA9jrpK7.jpg","https://s2.loli.net/2025/11/09/jxUSm7vIFrkiQcN.jpg","https://s2.loli.net/2025/11/08/wX74cxskYAZfoq2.jpg","https://s2.loli.net/2025/11/09/CpoNiYmAb4vFz62.jpg","https://s2.loli.net/2025/11/09/w6VnIOq3Bu4e8yr.png","https://s2.loli.net/2025/11/09/5wRVWvihsxN7UXP.png","https://s2.loli.net/2025/11/09/nyKS8rqLFWDcBiu.jpg","https://s2.loli.net/2025/11/09/cWVthouLlwg7NS3.jpg","https://s2.loli.net/2025/11/09/F27WeJyEDSovKUh.png"];
   let index = 0;
   let IntervalParallax = null;
 

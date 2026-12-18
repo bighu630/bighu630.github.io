@@ -59,7 +59,7 @@ style-src 'self' https: 'unsafe-inline' *;
 <meta property="og:title" content="gpg小记">
 <meta property="og:url" content="https://bighu630.github.io/2024/10/24/gpg%E5%B0%8F%E8%AE%B0/index.html">
 <meta property="og:site_name" content="thisHu&#39;s log">
-<meta property="og:description" content="什么是GPG&#x2F;openpgpPGP（英语：Pretty Good Privacy，直译：优良保密协议）是一套用于讯息加密、验证的应用程式。 GPG：GUN组织的openpgp实现，GnuPG 密钥生成gpg安装# debian系 apt install gpg # redhat系 yum install gpg  生成主密钥GPG提供了简易的密钥生成方法（–generate-key），这">
+<meta property="og:description" content="什么是GPG&#x2F;openpgpPGP（英语：Pretty Good Privacy，直译：优良保密协议）是一套用于讯息加密、验证的应用程式。 GPG：GUN组织的openpgp实现，GnuPG 密钥生成gpg安装Shell# debian系 apt install gpg # redhat系 yum install gpg  生成主密钥GPG提供了简易的密钥生成方法（–generate-key），这">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://unpkg.com/volantis-static@0.0.1654736714924/media/org.volantis/blog/favicon/android-chrome-192x192.png">
 <meta property="article:published_time" content="2024-10-24T09:22:21.000Z">
@@ -74,25 +74,25 @@ style-src 'self' https: 'unsafe-inline' *;
   display: none;
 }
 :root {
-  --color-site-body: #f4f4f4;
-  --color-site-bg: #f4f4f4;
+  --color-site-body: #f5f6f8;
+  --color-site-bg: #f5f6f8;
   --color-site-inner: #fff;
   --color-site-footer: #666;
   --color-card: #fff;
-  --color-text: #444;
-  --color-block: #181818;
-  --color-inlinecode: #d56d28;
-  --color-codeblock: #343a3c;
-  --color-h1: #444;
-  --color-h2: #444;
-  --color-h3: #444;
-  --color-h4: #444;
-  --color-h5: #444;
-  --color-h6: #444;
-  --color-p: #444;
-  --color-list: #666;
-  --color-list-hl: #333;
-  --color-meta: #888;
+  --color-text: #2c343d;
+  --color-block: #f3f5f8;
+  --color-inlinecode: #b94726;
+  --color-codeblock: #1e222a;
+  --color-h1: #1b232c;
+  --color-h2: #1b232c;
+  --color-h3: #222b35;
+  --color-h4: #2b3540;
+  --color-h5: #2b3540;
+  --color-h6: #4a5562;
+  --color-p: #333c47;
+  --color-list: #596573;
+  --color-list-hl: #1f2730;
+  --color-meta: #7d8895;
   --color-read-bkg: #e0d8c8;
   --color-read-post: #f8f1e2;
   --color-copyright-bkg: #f5f5f5;
@@ -148,7 +148,7 @@ body {
   background-color: var(--color-site-body);
   text-rendering: optimizelegibility;
   -webkit-tap-highlight-color: rgba(0,0,0,0);
-  line-height: 1.75;
+  line-height: 1.8;
   -webkit-text-size-adjust: 100%;
   -ms-text-size-adjust: 100%;
 }
@@ -212,7 +212,7 @@ hr {
   border: 0;
   border-radius: 1px;
   -webkit-border-radius: 1px;
-  border-bottom: 1px solid rgba(68,68,68,0.1);
+  border-bottom: 1px solid rgba(44,52,61,0.1);
 }
 button,
 input {
@@ -493,7 +493,7 @@ button {
   width: 32px;
   top: 0;
   left: 5px;
-  color: rgba(68,68,68,0.75);
+  color: rgba(51,60,71,0.75);
 }
 .cover-wrapper .cover-body .m_search .input {
   display: -webkit-box /* OLD - iOS 6-, Safari 3.1-6 */;
@@ -548,8 +548,8 @@ button {
   -o-flex-wrap: wrap;
   -ms-flex-wrap: wrap;
   align-items: stretch;
-  border-radius: 4px;
-  -webkit-border-radius: 4px;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
   user-select: none;
   -webkit-user-select: none;
   -moz-user-select: none;
@@ -640,8 +640,8 @@ button {
 .cover-wrapper.dock .menu,
 .cover-wrapper.featured .menu,
 .cover-wrapper.focus .menu {
-  border-radius: 6px;
-  -webkit-border-radius: 6px;
+  border-radius: 8px;
+  -webkit-border-radius: 8px;
 }
 .cover-wrapper.dock .menu .list-h a,
 .cover-wrapper.featured .menu .list-h a,
@@ -656,12 +656,12 @@ button {
   align-items: center;
   padding: 12px;
   line-height: 24px;
-  border-radius: 4px;
-  -webkit-border-radius: 4px;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
   border-bottom: none;
   text-align: center;
   align-content: flex-end;
-  color: rgba(68,68,68,0.7);
+  color: rgba(44,52,61,0.7);
   font-size: 1.5rem;
 }
 @media screen and (max-width: 500px) {
@@ -805,37 +805,37 @@ button {
   }
   :root:not([color-scheme]) {
     --color-site-body: #121212;
-    --color-read-bkg: #222;
-    --color-read-post: #444;
-    --color-site-bg: #222;
-    --color-site-inner: #eee;
-    --color-site-footer: #aaa;
-    --color-card: #444;
-    --color-text: #eee;
-    --color-block: #3a3a3a;
-    --color-codeblock: #343a3c;
-    --color-inlinecode: #d56d28;
-    --color-h1: #eee;
-    --color-h2: #eee;
-    --color-h3: #ddd;
-    --color-h4: #ddd;
-    --color-h5: #ddd;
-    --color-h6: #ddd;
-    --color-p: #bbb;
-    --color-list: #aaa;
-    --color-list-hl: #ccc;
-    --color-meta: #888;
-    --color-link: #888;
+    --color-read-bkg: #15181e;
+    --color-read-post: #1e222a;
+    --color-site-bg: #15181e;
+    --color-site-inner: #e8edf4;
+    --color-site-footer: #9aa5b4;
+    --color-card: #1e222a;
+    --color-text: #e2e8f0;
+    --color-block: #262c36;
+    --color-codeblock: #181b22;
+    --color-inlinecode: #f5a97f;
+    --color-h1: #f0f4f8;
+    --color-h2: #f0f4f8;
+    --color-h3: #e2e8f0;
+    --color-h4: #d5dde7;
+    --color-h5: #d5dde7;
+    --color-h6: #a6b3c2;
+    --color-p: #cbd4e0;
+    --color-list: #9aa6b5;
+    --color-list-hl: #e2e8f0;
+    --color-meta: #8b97a7;
+    --color-link: #8b97a7;
     --color-copyright-bkg: #21252b;
   }
   :root:not([color-scheme]) img {
-    filter: brightness(70%) !important;
+    filter: brightness(88%) !important;
   }
   :root:not([color-scheme]) .blur {
-    background: rgba(34,34,34,0.9) !important;
+    background: rgba(21,24,30,0.9) !important;
   }
   :root:not([color-scheme]) .white-box.blur {
-    background: rgba(68,68,68,0.9) !important;
+    background: rgba(30,34,42,0.9) !important;
   }
   :root:not([color-scheme]) .nav-main .u-search-input {
     background: var(--color-card) !important;
@@ -877,37 +877,37 @@ button {
 }
 [color-scheme='dark'] {
   --color-site-body: #121212;
-  --color-read-bkg: #222;
-  --color-read-post: #444;
-  --color-site-bg: #222;
-  --color-site-inner: #eee;
-  --color-site-footer: #aaa;
-  --color-card: #444;
-  --color-text: #eee;
-  --color-block: #3a3a3a;
-  --color-codeblock: #343a3c;
-  --color-inlinecode: #d56d28;
-  --color-h1: #eee;
-  --color-h2: #eee;
-  --color-h3: #ddd;
-  --color-h4: #ddd;
-  --color-h5: #ddd;
-  --color-h6: #ddd;
-  --color-p: #bbb;
-  --color-list: #aaa;
-  --color-list-hl: #ccc;
-  --color-meta: #888;
-  --color-link: #888;
+  --color-read-bkg: #15181e;
+  --color-read-post: #1e222a;
+  --color-site-bg: #15181e;
+  --color-site-inner: #e8edf4;
+  --color-site-footer: #9aa5b4;
+  --color-card: #1e222a;
+  --color-text: #e2e8f0;
+  --color-block: #262c36;
+  --color-codeblock: #181b22;
+  --color-inlinecode: #f5a97f;
+  --color-h1: #f0f4f8;
+  --color-h2: #f0f4f8;
+  --color-h3: #e2e8f0;
+  --color-h4: #d5dde7;
+  --color-h5: #d5dde7;
+  --color-h6: #a6b3c2;
+  --color-p: #cbd4e0;
+  --color-list: #9aa6b5;
+  --color-list-hl: #e2e8f0;
+  --color-meta: #8b97a7;
+  --color-link: #8b97a7;
   --color-copyright-bkg: #21252b;
 }
 [color-scheme='dark'] img {
-  filter: brightness(70%) !important;
+  filter: brightness(88%) !important;
 }
 [color-scheme='dark'] .blur {
-  background: rgba(34,34,34,0.9) !important;
+  background: rgba(21,24,30,0.9) !important;
 }
 [color-scheme='dark'] .white-box.blur {
-  background: rgba(68,68,68,0.9) !important;
+  background: rgba(30,34,42,0.9) !important;
 }
 [color-scheme='dark'] .nav-main .u-search-input {
   background: var(--color-card) !important;
@@ -1089,7 +1089,7 @@ button {
   height: 64px;
 }
 .l_header .nav-sub {
-  max-width: 1400px;
+  max-width: 1240px;
   margin: auto;
 }
 .l_header .nav-sub .title {
@@ -1371,8 +1371,8 @@ ul.nav-list-h>li {
   -ms-justify-content: center;
   height: 100%;
   line-height: 2.4;
-  border-radius: 4px;
-  -webkit-border-radius: 4px;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
 }
 ul.nav-list-h>li >a {
   -webkit-font-smoothing: antialiased;
@@ -1388,9 +1388,9 @@ ul.list-v {
   background: var(--color-card);
   box-shadow: 0 2px 4px 0px rgba(0,0,0,0.08), 0 4px 8px 0px rgba(0,0,0,0.08), 0 8px 16px 0px rgba(0,0,0,0.08);
   -webkit-box-shadow: 0 2px 4px 0px rgba(0,0,0,0.08), 0 4px 8px 0px rgba(0,0,0,0.08), 0 8px 16px 0px rgba(0,0,0,0.08);
-  margin-top: -6px;
-  border-radius: 4px;
-  -webkit-border-radius: 4px;
+  margin-top: -8px;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
   padding: 8px 0;
 }
 ul.list-v.show {
@@ -1671,7 +1671,7 @@ ul.list-v >li>a:hover {
   right: calc(100% - 0.5 * 16px);
 }
 #wrapper {
-  max-width: 1400px;
+  max-width: 1240px;
   margin: auto;
 }
 @media screen and (min-width: 2048px) {
@@ -1716,16 +1716,16 @@ ul.list-v >li>a:hover {
 .l_header {
   max-width: 65vw;
   left: calc((100% - 65vw) * 0.5);
-  border-bottom-left-radius: 8px;
-  border-bottom-right-radius: 8px;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
 }
 @media screen and (max-width: 2048px) {
   .l_header {
-    max-width: 1432px;
-    left: calc((100% - 1432px) * 0.5);
+    max-width: 1272px;
+    left: calc((100% - 1272px) * 0.5);
   }
 }
-@media screen and (max-width: 1432px) {
+@media screen and (max-width: 1272px) {
   .l_header {
     left: 0;
     border-radius: 0;
@@ -1875,7 +1875,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
     debug: false,
     cdn: {"js":{"app":"/js/app.js","parallax":"/js/plugins/parallax.js","rightMenu":"/js/plugins/rightMenu.js","rightMenus":"/js/plugins/rightMenus.js","sites":"/js/plugins/tags/sites.js","friends":"/js/plugins/tags/friends.js","contributors":"/js/plugins/tags/contributors.js","search":"/js/search/hexo.js"},"css":{"style":"/css/style.css"}},
     default: {"avatar":"https://unpkg.com/volantis-static@0.0.1654736714924/media/placeholder/avatar/round/3442075.svg","link":"https://unpkg.com/volantis-static@0.0.1654736714924/media/placeholder/link/8f277b4ee0ecd.svg","cover":"https://unpkg.com/volantis-static@0.0.1654736714924/media/placeholder/cover/76b86c0226ffd.svg","image":"https://unpkg.com/volantis-static@0.0.1654736714924/media/placeholder/image/2659360.svg"},
-    lastupdate: new Date(1797577852178),
+    lastupdate: new Date(1797580158672),
     sidebar: {
       for_page: ["blogger","category","tagcloud","donate"],
       for_post: ["toc","post","blogger"],
@@ -2729,18 +2729,18 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
 
   <div id="layoutHelper-page-plugins"></div>
   <div id="post-body" itemprop="articleBody">
-    <h2 id="什么是GPG-openpgp"><a href="#什么是GPG-openpgp" class="headerlink" title="什么是GPG&#x2F;openpgp"></a>什么是GPG&#x2F;openpgp</h2><p><strong>PGP</strong>（英语：Pretty Good Privacy，直译：<strong>优良保密协议</strong>）是一套用于<a target="_blank" rel="noopener" href="https://zh.wikipedia.org/wiki/%E8%AE%AF%E6%81%AF">讯息</a>加密、验证的应用程式。</p>
+    <h2 id="什么是GPG-openpgp"><a href="#什么是GPG-openpgp" class="headerlink" title="什么是GPG/openpgp"></a>什么是GPG/openpgp</h2><p><strong>PGP</strong>（英语：Pretty Good Privacy，直译：<strong>优良保密协议</strong>）是一套用于<a target="_blank" rel="noopener" href="https://zh.wikipedia.org/wiki/%E8%AE%AF%E6%81%AF">讯息</a>加密、验证的应用程式。</p>
 <p>GPG：GUN组织的openpgp实现，GnuPG</p>
-<h2 id="密钥生成"><a href="#密钥生成" class="headerlink" title="密钥生成"></a>密钥生成</h2><h3 id="gpg安装"><a href="#gpg安装" class="headerlink" title="gpg安装"></a>gpg安装</h3><pre><code class="language-shell"># debian系
+<h2 id="密钥生成"><a href="#密钥生成" class="headerlink" title="密钥生成"></a>密钥生成</h2><h3 id="gpg安装"><a href="#gpg安装" class="headerlink" title="gpg安装"></a>gpg安装</h3><div class="markdown-codeblock" data-lang="Shell"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Shell</span></div><pre><code class="language-shell"># debian系
 apt install gpg
 # redhat系
 yum install gpg
-</code></pre>
+</code></pre></div>
 <h3 id="生成主密钥"><a href="#生成主密钥" class="headerlink" title="生成主密钥"></a>生成主密钥</h3><p>GPG提供了简易的密钥生成方法（–generate-key），这里使用复杂的方法看生成私钥是可以配置那些选项</p>
-<pre><code class="language-bash">gpg --full-gen-key --expert
-</code></pre>
+<div class="markdown-codeblock" data-lang="Bash"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Bash</span></div><pre><code class="language-bash">gpg --full-gen-key --expert
+</code></pre></div>
 <p>结果是这样的：</p>
-<pre><code>gpg (GnuPG) 2.4.5; Copyright (C) 2024 g10 Code GmbH
+<div class="markdown-codeblock" data-lang="Code"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Code</span></div><pre><code>gpg (GnuPG) 2.4.5; Copyright (C) 2024 g10 Code GmbH
 This is free software: you are free to change and redistribute it.
 There is NO WARRANTY, to the extent permitted by law.
 
@@ -2757,9 +2757,9 @@ There is NO WARRANTY, to the extent permitted by law.
   (13) 现有密钥
  （14）卡中现有密钥
 您的选择是？
-</code></pre>
-<p>这里可以选择密钥类型，密钥类型只是处于安全考虑，不会影响gpg的使用（也就是不管你用什么类型的签名方案，不影响签名&#x2F;验签时的参数），这里选择RSA， 自定义用途（也就是这里的8,自定义用途是因为我们想要限制这个密钥的功能）</p>
-<pre><code>RSA 密钥的可实现的功能： 签名（Sign） 认证（Certify） 加密（Encrypt） 身份验证（Authenticate）
+</code></pre></div>
+<p>这里可以选择密钥类型，密钥类型只是处于安全考虑，不会影响gpg的使用（也就是不管你用什么类型的签名方案，不影响签名/验签时的参数），这里选择RSA， 自定义用途（也就是这里的8,自定义用途是因为我们想要限制这个密钥的功能）</p>
+<div class="markdown-codeblock" data-lang="Code"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Code</span></div><pre><code>RSA 密钥的可实现的功能： 签名（Sign） 认证（Certify） 加密（Encrypt） 身份验证（Authenticate）
 目前启用的功能： 签名（Sign） 认证（Certify） 加密（Encrypt）
 
    (S) 签名功能开关
@@ -2768,24 +2768,24 @@ There is NO WARRANTY, to the extent permitted by law.
    (Q) 已完成
 
 您的选择是？
-</code></pre>
+</code></pre></div>
 <p>到这里我们可以选择主密钥的功能。</p>
 <p>主密钥不需要签名与加密的功能，保留认证功能来生成子密钥就可以，所以分别输入S 回车 E 回车 Q 回车</p>
-<pre><code class="language-shell">RSA 密钥的长度应在 1024 位与 4096 位之间。
+<div class="markdown-codeblock" data-lang="Shell"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Shell</span></div><pre><code class="language-shell">RSA 密钥的长度应在 1024 位与 4096 位之间。
 您想要使用的密钥长度？(3072)
-</code></pre>
+</code></pre></div>
 <p>这里密钥长度可以用默认，但是建议用4096，主密钥一般不用，所以长一点更安全。</p>
-<pre><code class="language-shell">请设定这个密钥的有效期限。
+<div class="markdown-codeblock" data-lang="Shell"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Shell</span></div><pre><code class="language-shell">请设定这个密钥的有效期限。
          0 = 密钥永不过期
       &lt;n&gt;  = 密钥在 n 天后过期
       &lt;n&gt;w = 密钥在 n 周后过期
       &lt;n&gt;m = 密钥在 n 月后过期
       &lt;n&gt;y = 密钥在 n 年后过期
 密钥的有效期限是？(0)
-</code></pre>
+</code></pre></div>
 <p>有效期，主密钥可以设置为0，方便管理</p>
 <p>输入完成后会提醒你输入主密钥的密码</p>
-<pre><code class="language-shell">更改姓名（N）、注释（C）、电子邮件地址（E）或确定（O）/退出（Q）？ o
+<div class="markdown-codeblock" data-lang="Shell"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Shell</span></div><pre><code class="language-shell">更改姓名（N）、注释（C）、电子邮件地址（E）或确定（O）/退出（Q）？ o
 我们需要生成大量的随机字节。在质数生成期间做些其他操作（敲打键盘
 、移动鼠标、读写硬盘之类的）将会是一个不错的主意；这会让随机数
 发生器有更好的机会获得足够的熵。
@@ -2795,16 +2795,16 @@ gpg: 吊销证书已被存储为‘/home/home/.gnupg/openpgp-revocs.d/006F375FE8
 pub   rsa4096 2024-10-24 [C]
       006F375FE8D4C1F404A63B2F44B8540AB57DFB0C
 uid                      uid
-</code></pre>
+</code></pre></div>
 <blockquote>
 <p>注意主密钥的密码可以为空，为空的话后续操作主密钥就不需要密码，只需要提供私钥就可以</p>
 </blockquote>
 <h3 id="生成子密钥"><a href="#生成子密钥" class="headerlink" title="生成子密钥"></a>生成子密钥</h3><p>进入密钥管理</p>
-<pre><code class="language-shell">gpg --edit-key --expert 006F375FE8D4C1F404A63B2F44B8540AB57DFB0C
-</code></pre>
+<div class="markdown-codeblock" data-lang="Shell"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Shell</span></div><pre><code class="language-shell">gpg --edit-key --expert 006F375FE8D4C1F404A63B2F44B8540AB57DFB0C
+</code></pre></div>
 <p>注意后面这一段是上面生成的密钥id</p>
 <p>在命令行输入<code>addkey</code> 添加密钥</p>
-<pre><code>gpg&gt; addkey
+<div class="markdown-codeblock" data-lang="Code"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Code</span></div><pre><code>gpg&gt; addkey
 请选择您要使用的密钥类型：
    (3) DSA（仅用于签名）
    (4) RSA（仅用于签名）
@@ -2818,19 +2818,19 @@ uid                      uid
   (13) 现有密钥
  （14）卡中现有密钥
 您的选择是？
-</code></pre>
+</code></pre></div>
 <p>这里选择10,然后选择曲线（这里选什么都不影响操作，只是不同算法的安全属性不一样）</p>
 <p>后面的设置与主密钥相同这里略过。</p>
 <p>最后的结果：</p>
-<pre><code class="language-shell">sec  rsa4096/44B8540AB57DFB0C
+<div class="markdown-codeblock" data-lang="Shell"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Shell</span></div><pre><code class="language-shell">sec  rsa4096/44B8540AB57DFB0C
      创建于：2024-10-24  有效至：永不       可用于：C
      信任度：绝对        有效性：绝对
 ssb  ed25519/5D132C295B0C40F4
      创建于：2024-10-24  有效至：永不       可用于：S
-</code></pre>
+</code></pre></div>
 <p>ssb表示我们的子密钥，密钥ID是5D132C295B0C40F4</p>
-<h3 id="子密钥导出"><a href="#子密钥导出" class="headerlink" title="子密钥导出"></a>子密钥导出</h3><h4 id="导出公钥"><a href="#导出公钥" class="headerlink" title="导出公钥"></a>导出公钥</h4><pre><code class="language-shell">gpg -a -o public-file.key --export keyId
-</code></pre>
+<h3 id="子密钥导出"><a href="#子密钥导出" class="headerlink" title="子密钥导出"></a>子密钥导出</h3><h4 id="导出公钥"><a href="#导出公钥" class="headerlink" title="导出公钥"></a>导出公钥</h4><div class="markdown-codeblock" data-lang="Shell"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Shell</span></div><pre><code class="language-shell">gpg -a -o public-file.key --export keyId
+</code></pre></div>
 <blockquote>
 <p>-a 为 –armor 的简写，表示密钥以 ASCII 的形式输出，默认以二进制的形式输出；</p>
 </blockquote>
@@ -2840,19 +2840,19 @@ ssb  ed25519/5D132C295B0C40F4
 <blockquote>
 <p>keyId 可以是key绑定的邮箱</p>
 </blockquote>
-<h4 id="导出私钥"><a href="#导出私钥" class="headerlink" title="导出私钥"></a>导出私钥</h4><pre><code class="language-shell">gpg -a -o private-file.key --export-secret-keys keyId
-</code></pre>
-<h4 id="导入密钥"><a href="#导入密钥" class="headerlink" title="导入密钥"></a>导入密钥</h4><pre><code class="language-shell">gpg --import xxxx.key
-</code></pre>
+<h4 id="导出私钥"><a href="#导出私钥" class="headerlink" title="导出私钥"></a>导出私钥</h4><div class="markdown-codeblock" data-lang="Shell"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Shell</span></div><pre><code class="language-shell">gpg -a -o private-file.key --export-secret-keys keyId
+</code></pre></div>
+<h4 id="导入密钥"><a href="#导入密钥" class="headerlink" title="导入密钥"></a>导入密钥</h4><div class="markdown-codeblock" data-lang="Shell"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Shell</span></div><pre><code class="language-shell">gpg --import xxxx.key
+</code></pre></div>
 <blockquote>
-<p>私钥和公钥导入的方法相同，导入私钥相当于私钥&#x2F;公钥一起导入</p>
+<p>私钥和公钥导入的方法相同，导入私钥相当于私钥/公钥一起导入</p>
 </blockquote>
-<h3 id="公钥分发"><a href="#公钥分发" class="headerlink" title="公钥分发"></a>公钥分发</h3><pre><code class="language-shell">gpg --send-keys keyId --keyserver hkps://hkps.pool.sks-keyservers.net
-</code></pre>
+<h3 id="公钥分发"><a href="#公钥分发" class="headerlink" title="公钥分发"></a>公钥分发</h3><div class="markdown-codeblock" data-lang="Shell"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Shell</span></div><pre><code class="language-shell">gpg --send-keys keyId --keyserver hkps://hkps.pool.sks-keyservers.net
+</code></pre></div>
 <h3 id="使用硬件保存私钥"><a href="#使用硬件保存私钥" class="headerlink" title="使用硬件保存私钥"></a>使用硬件保存私钥</h3><p>推荐阅读：<a target="_blank" rel="noopener" href="https://linux.cn/article-10415-1.html">https://linux.cn/article-10415-1.html</a></p>
 <h3 id="密钥删除"><a href="#密钥删除" class="headerlink" title="密钥删除"></a>密钥删除</h3><p>一般建议子密钥只保存一份，所以推荐删除主密钥服务器上的子密钥，只保留硬件卡里面的就可以</p>
-<pre><code class="language-shell">gpg --delete-secret-keys keyId
-</code></pre>
+<div class="markdown-codeblock" data-lang="Shell"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Shell</span></div><pre><code class="language-shell">gpg --delete-secret-keys keyId
+</code></pre></div>
 
   </div>
   
@@ -4081,7 +4081,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
   <script>
-  let imgs = ["https://s2.loli.net/2025/11/09/CpoNiYmAb4vFz62.jpg","https://s2.loli.net/2025/11/09/nyKS8rqLFWDcBiu.jpg","https://s2.loli.net/2025/11/09/PYz43MRaA9jrpK7.jpg","https://s2.loli.net/2025/11/08/wX74cxskYAZfoq2.jpg","https://s2.loli.net/2025/11/09/F27WeJyEDSovKUh.png","https://s2.loli.net/2025/11/09/5wRVWvihsxN7UXP.png","https://s2.loli.net/2025/11/09/jxUSm7vIFrkiQcN.jpg","https://s2.loli.net/2025/11/09/cWVthouLlwg7NS3.jpg","https://s2.loli.net/2025/11/09/w6VnIOq3Bu4e8yr.png"];
+  let imgs = ["https://s2.loli.net/2025/11/09/PYz43MRaA9jrpK7.jpg","https://s2.loli.net/2025/11/09/jxUSm7vIFrkiQcN.jpg","https://s2.loli.net/2025/11/08/wX74cxskYAZfoq2.jpg","https://s2.loli.net/2025/11/09/CpoNiYmAb4vFz62.jpg","https://s2.loli.net/2025/11/09/w6VnIOq3Bu4e8yr.png","https://s2.loli.net/2025/11/09/5wRVWvihsxN7UXP.png","https://s2.loli.net/2025/11/09/nyKS8rqLFWDcBiu.jpg","https://s2.loli.net/2025/11/09/cWVthouLlwg7NS3.jpg","https://s2.loli.net/2025/11/09/F27WeJyEDSovKUh.png"];
   let index = 0;
   let IntervalParallax = null;
 

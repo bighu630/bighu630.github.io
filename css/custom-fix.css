@@ -1,18 +1,14 @@
-#u-search .modal .modal-header {
-  background: var(--color-card) !important;
-}
+#u-search .modal .modal-header,
 .l_header.nav-sub .wrapper {
-  background: var(--color-card) !important;
+  background: rgba(255,255,255,0.94) !important;
 }
-#u-search .modal .modal-header {
-  background: rgba(255,255,255,0.95) !important;
+[color-scheme="dark"] #u-search .modal .modal-header,
+[color-scheme="dark"] .l_header.nav-sub .wrapper {
+  background: rgba(30,34,42,0.94) !important;
 }
-.l_header.nav-sub .wrapper {
-  background: rgba(255,255,255,0.95) !important;
-}
-[data-theme="dark"] #u-search .modal .modal-header {
-  background: rgba(68,68,68,0.95) !important;
-}
-[data-theme="dark"] .l_header.nav-sub .wrapper {
-  background: rgba(68,68,68,0.95) !important;
+@media (prefers-color-scheme: dark) {
+  :root:not([color-scheme="light"]) #u-search .modal .modal-header,
+  :root:not([color-scheme="light"]) .l_header.nav-sub .wrapper {
+    background: rgba(30,34,42,0.94) !important;
+  }
 }

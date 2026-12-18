@@ -75,25 +75,25 @@ style-src 'self' https: 'unsafe-inline' *;
   display: none;
 }
 :root {
-  --color-site-body: #f4f4f4;
-  --color-site-bg: #f4f4f4;
+  --color-site-body: #f5f6f8;
+  --color-site-bg: #f5f6f8;
   --color-site-inner: #fff;
   --color-site-footer: #666;
   --color-card: #fff;
-  --color-text: #444;
-  --color-block: #181818;
-  --color-inlinecode: #d56d28;
-  --color-codeblock: #343a3c;
-  --color-h1: #444;
-  --color-h2: #444;
-  --color-h3: #444;
-  --color-h4: #444;
-  --color-h5: #444;
-  --color-h6: #444;
-  --color-p: #444;
-  --color-list: #666;
-  --color-list-hl: #333;
-  --color-meta: #888;
+  --color-text: #2c343d;
+  --color-block: #f3f5f8;
+  --color-inlinecode: #b94726;
+  --color-codeblock: #1e222a;
+  --color-h1: #1b232c;
+  --color-h2: #1b232c;
+  --color-h3: #222b35;
+  --color-h4: #2b3540;
+  --color-h5: #2b3540;
+  --color-h6: #4a5562;
+  --color-p: #333c47;
+  --color-list: #596573;
+  --color-list-hl: #1f2730;
+  --color-meta: #7d8895;
   --color-read-bkg: #e0d8c8;
   --color-read-post: #f8f1e2;
   --color-copyright-bkg: #f5f5f5;
@@ -149,7 +149,7 @@ body {
   background-color: var(--color-site-body);
   text-rendering: optimizelegibility;
   -webkit-tap-highlight-color: rgba(0,0,0,0);
-  line-height: 1.75;
+  line-height: 1.8;
   -webkit-text-size-adjust: 100%;
   -ms-text-size-adjust: 100%;
 }
@@ -213,7 +213,7 @@ hr {
   border: 0;
   border-radius: 1px;
   -webkit-border-radius: 1px;
-  border-bottom: 1px solid rgba(68,68,68,0.1);
+  border-bottom: 1px solid rgba(44,52,61,0.1);
 }
 button,
 input {
@@ -494,7 +494,7 @@ button {
   width: 32px;
   top: 0;
   left: 5px;
-  color: rgba(68,68,68,0.75);
+  color: rgba(51,60,71,0.75);
 }
 .cover-wrapper .cover-body .m_search .input {
   display: -webkit-box /* OLD - iOS 6-, Safari 3.1-6 */;
@@ -549,8 +549,8 @@ button {
   -o-flex-wrap: wrap;
   -ms-flex-wrap: wrap;
   align-items: stretch;
-  border-radius: 4px;
-  -webkit-border-radius: 4px;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
   user-select: none;
   -webkit-user-select: none;
   -moz-user-select: none;
@@ -641,8 +641,8 @@ button {
 .cover-wrapper.dock .menu,
 .cover-wrapper.featured .menu,
 .cover-wrapper.focus .menu {
-  border-radius: 6px;
-  -webkit-border-radius: 6px;
+  border-radius: 8px;
+  -webkit-border-radius: 8px;
 }
 .cover-wrapper.dock .menu .list-h a,
 .cover-wrapper.featured .menu .list-h a,
@@ -657,12 +657,12 @@ button {
   align-items: center;
   padding: 12px;
   line-height: 24px;
-  border-radius: 4px;
-  -webkit-border-radius: 4px;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
   border-bottom: none;
   text-align: center;
   align-content: flex-end;
-  color: rgba(68,68,68,0.7);
+  color: rgba(44,52,61,0.7);
   font-size: 1.5rem;
 }
 @media screen and (max-width: 500px) {
@@ -806,37 +806,37 @@ button {
   }
   :root:not([color-scheme]) {
     --color-site-body: #121212;
-    --color-read-bkg: #222;
-    --color-read-post: #444;
-    --color-site-bg: #222;
-    --color-site-inner: #eee;
-    --color-site-footer: #aaa;
-    --color-card: #444;
-    --color-text: #eee;
-    --color-block: #3a3a3a;
-    --color-codeblock: #343a3c;
-    --color-inlinecode: #d56d28;
-    --color-h1: #eee;
-    --color-h2: #eee;
-    --color-h3: #ddd;
-    --color-h4: #ddd;
-    --color-h5: #ddd;
-    --color-h6: #ddd;
-    --color-p: #bbb;
-    --color-list: #aaa;
-    --color-list-hl: #ccc;
-    --color-meta: #888;
-    --color-link: #888;
+    --color-read-bkg: #15181e;
+    --color-read-post: #1e222a;
+    --color-site-bg: #15181e;
+    --color-site-inner: #e8edf4;
+    --color-site-footer: #9aa5b4;
+    --color-card: #1e222a;
+    --color-text: #e2e8f0;
+    --color-block: #262c36;
+    --color-codeblock: #181b22;
+    --color-inlinecode: #f5a97f;
+    --color-h1: #f0f4f8;
+    --color-h2: #f0f4f8;
+    --color-h3: #e2e8f0;
+    --color-h4: #d5dde7;
+    --color-h5: #d5dde7;
+    --color-h6: #a6b3c2;
+    --color-p: #cbd4e0;
+    --color-list: #9aa6b5;
+    --color-list-hl: #e2e8f0;
+    --color-meta: #8b97a7;
+    --color-link: #8b97a7;
     --color-copyright-bkg: #21252b;
   }
   :root:not([color-scheme]) img {
-    filter: brightness(70%) !important;
+    filter: brightness(88%) !important;
   }
   :root:not([color-scheme]) .blur {
-    background: rgba(34,34,34,0.9) !important;
+    background: rgba(21,24,30,0.9) !important;
   }
   :root:not([color-scheme]) .white-box.blur {
-    background: rgba(68,68,68,0.9) !important;
+    background: rgba(30,34,42,0.9) !important;
   }
   :root:not([color-scheme]) .nav-main .u-search-input {
     background: var(--color-card) !important;
@@ -878,37 +878,37 @@ button {
 }
 [color-scheme='dark'] {
   --color-site-body: #121212;
-  --color-read-bkg: #222;
-  --color-read-post: #444;
-  --color-site-bg: #222;
-  --color-site-inner: #eee;
-  --color-site-footer: #aaa;
-  --color-card: #444;
-  --color-text: #eee;
-  --color-block: #3a3a3a;
-  --color-codeblock: #343a3c;
-  --color-inlinecode: #d56d28;
-  --color-h1: #eee;
-  --color-h2: #eee;
-  --color-h3: #ddd;
-  --color-h4: #ddd;
-  --color-h5: #ddd;
-  --color-h6: #ddd;
-  --color-p: #bbb;
-  --color-list: #aaa;
-  --color-list-hl: #ccc;
-  --color-meta: #888;
-  --color-link: #888;
+  --color-read-bkg: #15181e;
+  --color-read-post: #1e222a;
+  --color-site-bg: #15181e;
+  --color-site-inner: #e8edf4;
+  --color-site-footer: #9aa5b4;
+  --color-card: #1e222a;
+  --color-text: #e2e8f0;
+  --color-block: #262c36;
+  --color-codeblock: #181b22;
+  --color-inlinecode: #f5a97f;
+  --color-h1: #f0f4f8;
+  --color-h2: #f0f4f8;
+  --color-h3: #e2e8f0;
+  --color-h4: #d5dde7;
+  --color-h5: #d5dde7;
+  --color-h6: #a6b3c2;
+  --color-p: #cbd4e0;
+  --color-list: #9aa6b5;
+  --color-list-hl: #e2e8f0;
+  --color-meta: #8b97a7;
+  --color-link: #8b97a7;
   --color-copyright-bkg: #21252b;
 }
 [color-scheme='dark'] img {
-  filter: brightness(70%) !important;
+  filter: brightness(88%) !important;
 }
 [color-scheme='dark'] .blur {
-  background: rgba(34,34,34,0.9) !important;
+  background: rgba(21,24,30,0.9) !important;
 }
 [color-scheme='dark'] .white-box.blur {
-  background: rgba(68,68,68,0.9) !important;
+  background: rgba(30,34,42,0.9) !important;
 }
 [color-scheme='dark'] .nav-main .u-search-input {
   background: var(--color-card) !important;
@@ -1090,7 +1090,7 @@ button {
   height: 64px;
 }
 .l_header .nav-sub {
-  max-width: 1400px;
+  max-width: 1240px;
   margin: auto;
 }
 .l_header .nav-sub .title {
@@ -1372,8 +1372,8 @@ ul.nav-list-h>li {
   -ms-justify-content: center;
   height: 100%;
   line-height: 2.4;
-  border-radius: 4px;
-  -webkit-border-radius: 4px;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
 }
 ul.nav-list-h>li >a {
   -webkit-font-smoothing: antialiased;
@@ -1389,9 +1389,9 @@ ul.list-v {
   background: var(--color-card);
   box-shadow: 0 2px 4px 0px rgba(0,0,0,0.08), 0 4px 8px 0px rgba(0,0,0,0.08), 0 8px 16px 0px rgba(0,0,0,0.08);
   -webkit-box-shadow: 0 2px 4px 0px rgba(0,0,0,0.08), 0 4px 8px 0px rgba(0,0,0,0.08), 0 8px 16px 0px rgba(0,0,0,0.08);
-  margin-top: -6px;
-  border-radius: 4px;
-  -webkit-border-radius: 4px;
+  margin-top: -8px;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
   padding: 8px 0;
 }
 ul.list-v.show {
@@ -1672,7 +1672,7 @@ ul.list-v >li>a:hover {
   right: calc(100% - 0.5 * 16px);
 }
 #wrapper {
-  max-width: 1400px;
+  max-width: 1240px;
   margin: auto;
 }
 @media screen and (min-width: 2048px) {
@@ -1717,16 +1717,16 @@ ul.list-v >li>a:hover {
 .l_header {
   max-width: 65vw;
   left: calc((100% - 65vw) * 0.5);
-  border-bottom-left-radius: 8px;
-  border-bottom-right-radius: 8px;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
 }
 @media screen and (max-width: 2048px) {
   .l_header {
-    max-width: 1432px;
-    left: calc((100% - 1432px) * 0.5);
+    max-width: 1272px;
+    left: calc((100% - 1272px) * 0.5);
   }
 }
-@media screen and (max-width: 1432px) {
+@media screen and (max-width: 1272px) {
   .l_header {
     left: 0;
     border-radius: 0;
@@ -1876,7 +1876,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
     debug: false,
     cdn: {"js":{"app":"/js/app.js","parallax":"/js/plugins/parallax.js","rightMenu":"/js/plugins/rightMenu.js","rightMenus":"/js/plugins/rightMenus.js","sites":"/js/plugins/tags/sites.js","friends":"/js/plugins/tags/friends.js","contributors":"/js/plugins/tags/contributors.js","search":"/js/search/hexo.js"},"css":{"style":"/css/style.css"}},
     default: {"avatar":"https://unpkg.com/volantis-static@0.0.1654736714924/media/placeholder/avatar/round/3442075.svg","link":"https://unpkg.com/volantis-static@0.0.1654736714924/media/placeholder/link/8f277b4ee0ecd.svg","cover":"https://unpkg.com/volantis-static@0.0.1654736714924/media/placeholder/cover/76b86c0226ffd.svg","image":"https://unpkg.com/volantis-static@0.0.1654736714924/media/placeholder/image/2659360.svg"},
-    lastupdate: new Date(1797577852178),
+    lastupdate: new Date(1797580158672),
     sidebar: {
       for_page: ["blogger","category","tagcloud","donate"],
       for_post: ["toc","post","blogger"],
@@ -2735,7 +2735,7 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
 </blockquote>
 <h2 id="目标"><a href="#目标" class="headerlink" title="目标"></a>目标</h2><p><strong>用vrf写一个随机红包</strong></p>
 <h2 id="数据结构"><a href="#数据结构" class="headerlink" title="数据结构"></a>数据结构</h2><p><strong>红包：</strong></p>
-<pre><code class="language-solidity">struct Envelope {
+<div class="markdown-codeblock" data-lang="Solidity"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Solidity</span></div><pre><code class="language-solidity">struct Envelope {
     Type t;    // 类型，只是erc20 和eth红包
     ERC20 token;  // erc20 ,如果是erc20红包，这里是erc2o的地址
     address sender;  // 发红包的sender
@@ -2747,10 +2747,10 @@ if (/*@cc_on!@*/false || (!!window.MSInputMethodContext && !!document.documentMo
     uint timeOutBlocks; //超时可以回收红包 ,也可以打开未领取完的红包
     address[] received;  // 已经领取过的列表
 }
-</code></pre>
+</code></pre></div>
 <p>每个红包中储存红包的信息,可以在允许过程中发送红包</p>
 <p>**存储数据: **</p>
-<pre><code class="language-solidity">mapping(bytes32 =&gt; Envelope) public envelopes;   // 红包hash  -&gt; 红包内容，领取红包时需要提供红包hash
+<div class="markdown-codeblock" data-lang="Solidity"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Solidity</span></div><pre><code class="language-solidity">mapping(bytes32 =&gt; Envelope) public envelopes;   // 红包hash  -&gt; 红包内容，领取红包时需要提供红包hash
 mapping(bytes32 =&gt; mapping(address =&gt; bool)) public addressAllowList;   // 红包对应的 allowlist 这个放在红包外面存是因为struct里面不能放map
 mapping(bytes32 =&gt; mapping(address =&gt; bool)) addressGotList;  // 已经领取的列表,与received有点重复，建议将received修改为一个int,记录有多少人领过
 mapping(uint =&gt; bytes32) openWithVRF;   // 红包对应的vrf, 当红包是随即红包时会用到这个
@@ -2766,32 +2766,32 @@ uint32 immutable callbackGasLimit = 100000;  // 官方推荐配置
 
 // The default is 3, but you can set this higher.
 uint16 immutable requestConfirmations = 3;  //官方推荐配置
-</code></pre>
+</code></pre></div>
 <p>上面的mapping 主要是红包合约的配置<br>下方的数据则是chainlink vrf的配置，这些key可以去官网查看具体的含义</p>
-<h2 id="合约的初始化"><a href="#合约的初始化" class="headerlink" title="合约的初始化"></a>合约的初始化</h2><pre><code class="language-solidity">    constructor(
+<h2 id="合约的初始化"><a href="#合约的初始化" class="headerlink" title="合约的初始化"></a>合约的初始化</h2><div class="markdown-codeblock" data-lang="Solidity"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Solidity</span></div><pre><code class="language-solidity">    constructor(
         uint256 _subscriptionId,
         address _coordinator
     ) VRFConsumerBaseV2Plus(_coordinator){
         s_subscriptionId = _subscriptionId;
     }
-</code></pre>
+</code></pre></div>
 <p>初始化主要是赋值vrf的订阅id（后续具体操作有详细过程）</p>
-<h2 id="构建红包"><a href="#构建红包" class="headerlink" title="构建红包"></a>构建红包</h2><pre><code class="language-solidity">    function createETHredEnvelope(
+<h2 id="构建红包"><a href="#构建红包" class="headerlink" title="构建红包"></a>构建红包</h2><div class="markdown-codeblock" data-lang="Solidity"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Solidity</span></div><pre><code class="language-solidity">    function createETHredEnvelope(
         bool allowAll,
         address[] memory allowList,
         uint32 maxReceiver,
         bool avg,
         uint timeOutBlocks
     ) public payable returns (bytes32) {}
-</code></pre>
+</code></pre></div>
 <ul>
 <li>allowAll：运行所有人领取，如果是true那么任何人都可以根据红包hash调用get方法领取红包</li>
 <li>allowList：如果allowAll,那么allowList无用</li>
 <li>maxReceiver：最大领取数，最大领取数可以比allowList小，这样代表有人领不到红包</li>
-<li>avg： 是否平均，如果平均那么每个人领取到的金额 &#x3D; msg.value&#x2F;maxReceiver</li>
+<li>avg： 是否平均，如果平均那么每个人领取到的金额 = msg.value/maxReceiver</li>
 <li>timeOutBlocks：经过多少各block后超时，超时之后红包的发起人可以回收红包余额，或者打开红包</li>
 </ul>
-<pre><code class="language-solidity">    function createERC20redEnvelope(
+<div class="markdown-codeblock" data-lang="Solidity"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Solidity</span></div><pre><code class="language-solidity">    function createERC20redEnvelope(
         address token,
         uint size,  // erc20的数量
         bool allowAll,
@@ -2800,77 +2800,77 @@ uint16 immutable requestConfirmations = 3;  //官方推荐配置
         bool avg,
         uint timeOutBlocks
     ) public returns (bytes32) {}
-</code></pre>
+</code></pre></div>
 <p><code>createERC20redEnvelope</code> 与<code>createETHredEnvelope</code> 的区别只是使用的是erc20</p>
 <p>函数内的区别在与erc20要校验有没有足够的apporve</p>
-<pre><code class="language-solidity">        uint approved = ERC20(token).allowance(msg.sender,address(this));
+<div class="markdown-codeblock" data-lang="Solidity"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Solidity</span></div><pre><code class="language-solidity">        uint approved = ERC20(token).allowance(msg.sender,address(this));
         require(approved&gt;=ERC20Balance[ERC20(token)]+size);
         ERC20Balance[ERC20(token)] += size;
-</code></pre>
-<h2 id="添加AllowList"><a href="#添加AllowList" class="headerlink" title="添加AllowList"></a>添加AllowList</h2><pre><code class="language-solidity">    function allowSome(bytes32 hash, address[] memory allowList) public {
-        require(envelopes[hash].balance != 0, &quot;envelop balance is 0&quot;);
-        require(envelopes[hash].sender == msg.sender,&quot;only envelops sender can do this&quot;);
+</code></pre></div>
+<h2 id="添加AllowList"><a href="#添加AllowList" class="headerlink" title="添加AllowList"></a>添加AllowList</h2><div class="markdown-codeblock" data-lang="Solidity"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Solidity</span></div><pre><code class="language-solidity">    function allowSome(bytes32 hash, address[] memory allowList) public {
+        require(envelopes[hash].balance != 0, "envelop balance is 0");
+        require(envelopes[hash].sender == msg.sender,"only envelops sender can do this");
         for (uint i = 0; i &lt; allowList.length; i++) {
             addressAllowList[hash][allowList[i]] = true;
         }
     }
-</code></pre>
+</code></pre></div>
 <p>这就不多解释了</p>
-<h2 id="领取红包"><a href="#领取红包" class="headerlink" title="领取红包"></a>领取红包</h2><pre><code class="language-solidity">    function get(bytes32 hash) public {}
-</code></pre>
+<h2 id="领取红包"><a href="#领取红包" class="headerlink" title="领取红包"></a>领取红包</h2><div class="markdown-codeblock" data-lang="Solidity"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Solidity</span></div><pre><code class="language-solidity">    function get(bytes32 hash) public {}
+</code></pre></div>
 <p>领红包的方法签名很简单，只需要传一个红包hash就可以，但内部逻辑很复杂，重点看一下它里面的判断</p>
-<pre><code class="language-solidity">        require(envelopes[hash].balance != 0, &quot;envelop balance is 0&quot;); // 判读红包余额不为0
-        require(!addressGotList[hash][msg.sender], &quot;has got&quot;); // 判断发起人是否已经领取过
+<div class="markdown-codeblock" data-lang="Solidity"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Solidity</span></div><pre><code class="language-solidity">        require(envelopes[hash].balance != 0, "envelop balance is 0"); // 判读红包余额不为0
+        require(!addressGotList[hash][msg.sender], "has got"); // 判断发起人是否已经领取过
         require(   // 判断红包是否已经超时
             envelopes[hash].timeOutBlocks &gt; block.number,
-            &quot;envelop timeOutBlocks is not enough&quot;
+            "envelop timeOutBlocks is not enough"
         );
         require(
             addressAllowList[hash][msg.sender] || envelopes[hash].allowAll,// 判断发起人是否被允许
-            &quot;not allow&quot;
+            "not allow"
         );
-        require(envelopes[hash].received.length &lt; envelopes[hash].maxReceiver, &quot;no more&quot;); // 还是判断是否已经领取完
-</code></pre>
+        require(envelopes[hash].received.length &lt; envelopes[hash].maxReceiver, "no more"); // 还是判断是否已经领取完
+</code></pre></div>
 <p>在领取上有两种逻辑，一种是平均红包，平均红包get后会马上到账。一种是随机数红包，随机数红包不会立马到账需要等领红包的人数达到maxReceiver 或者红包超时，后面会详细讲怎么领随机数红包。</p>
-<h3 id="打开随机数红包"><a href="#打开随机数红包" class="headerlink" title="打开随机数红包"></a>打开随机数红包</h3><pre><code class="language-solidity">    function openEnvelopes(bytes32 hash)public{
+<h3 id="打开随机数红包"><a href="#打开随机数红包" class="headerlink" title="打开随机数红包"></a>打开随机数红包</h3><div class="markdown-codeblock" data-lang="Solidity"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Solidity</span></div><pre><code class="language-solidity">    function openEnvelopes(bytes32 hash)public{
         require(
             envelopes[hash].timeOutBlocks &lt; block.number || envelopes[hash].received.length == envelopes[hash].maxReceiver,
-            &quot;envelop timeOutBlocks is not enough&quot;
+            "envelop timeOutBlocks is not enough"
         );
-        require(envelopes[hash].maxReceiver &gt; 0,&quot;max receriver max more than 0&quot;);
-</code></pre>
+        require(envelopes[hash].maxReceiver &gt; 0,"max receriver max more than 0");
+</code></pre></div>
 <p>打开随机数红包一般是在领取时自动调用，如果领取人没有达到maxReciver,可以在红包超时后手动调用。</p>
 <p>这个方法中会向vrf请求一个随机数，正常情况chainlink会调用fulfillRandomWords方法来返回随机数。</p>
-<pre><code class="language-solidity">    function fulfillRandomWords(
+<div class="markdown-codeblock" data-lang="Solidity"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Solidity</span></div><pre><code class="language-solidity">    function fulfillRandomWords(
         uint256 requestId,
         uint256[] calldata randomWords
     ) internal override {
         require(randomWords.length == envelopes[openWithVRF[requestId]].received.length);
         VRFKey[openWithVRF[requestId]] = randomWords;
     }
-</code></pre>
+</code></pre></div>
 <p>实际上可以在这个方法里面写红包分发的内容，但是由于这一步是chainlink触发的是由他来执行手续费，所以这里面逻辑不能太复杂（实际上限制的参数就是keyHash 这个变量）</p>
 <h2 id="手动打开红包"><a href="#手动打开红包" class="headerlink" title="手动打开红包"></a>手动打开红包</h2><p>由于chainlink返回的时候不能有复杂的逻辑，所以随机数红包只能由手动触发</p>
-<pre><code class="language-solidity">    function openVRFEnvelop(bytes32 hash)public {
+<div class="markdown-codeblock" data-lang="Solidity"><div class="markdown-codeblock-header"><span class="markdown-codeblock-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="markdown-codeblock-lang">Solidity</span></div><pre><code class="language-solidity">    function openVRFEnvelop(bytes32 hash)public {
         uint[] memory randomWords = VRFKey[hash];
-        require(envelopes[hash].maxReceiver &gt; 0,&quot;max receriver max more than 0&quot;);
-        require(randomWords.length!=0,&quot;can not get vrf words&quot;);
+        require(envelopes[hash].maxReceiver &gt; 0,"max receriver max more than 0");
+        require(randomWords.length!=0,"can not get vrf words");
         uint16[] memory words = new uint16[](randomWords.length);
         // 计算每一个小分段的权重
      }
-</code></pre>
+</code></pre></div>
 <h3 id="vrf订阅id获取"><a href="#vrf订阅id获取" class="headerlink" title="vrf订阅id获取"></a>vrf订阅id获取</h3><p>首先我们需要去chainlink上领取一点测试币（link币和eth币，两个都要，如有已经有了可以跳过）</p>
 <p>网址： <a target="_blank" rel="noopener" href="https://faucets.chain.link/">https://faucets.chain.link/</a></p>
-<p><img src="https://s2.loli.net/2024/09/13/FQyncdECKbWxgOv.png" class="lazyload" data-srcset="https://s2.loli.net/2024/09/13/FQyncdECKbWxgOv.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="image-20240913182431182"></p>
+<figure class="markdown-figure gallery" data-group="post-gallery"><a class="fancybox markdown-image-link" target="_blank" rel="noopener" href="https://s2.loli.net/2024/09/13/FQyncdECKbWxgOv.png" data-fancybox="post-gallery" pjax-fancybox=""><img src="https://s2.loli.net/2024/09/13/FQyncdECKbWxgOv.png" class="lazyload" data-srcset="https://s2.loli.net/2024/09/13/FQyncdECKbWxgOv.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="image-20240913182431182"></a></figure>
 <p>然后需要去crf管理页面构建一个钱包合约，后面请求vrf随机数时会扣除Link币</p>
 <p>网址：<a target="_blank" rel="noopener" href="https://vrf.chain.link/">https://vrf.chain.link/</a></p>
-<p><img src="https://s2.loli.net/2024/09/13/QtjAy4Ik1dzbTOw.png" class="lazyload" data-srcset="https://s2.loli.net/2024/09/13/QtjAy4Ik1dzbTOw.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="image-20240913182732964"></p>
+<figure class="markdown-figure gallery" data-group="post-gallery"><a class="fancybox markdown-image-link" target="_blank" rel="noopener" href="https://s2.loli.net/2024/09/13/QtjAy4Ik1dzbTOw.png" data-fancybox="post-gallery" pjax-fancybox=""><img src="https://s2.loli.net/2024/09/13/QtjAy4Ik1dzbTOw.png" class="lazyload" data-srcset="https://s2.loli.net/2024/09/13/QtjAy4Ik1dzbTOw.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="image-20240913182732964"></a></figure>
 <p>填完信息后，还是这样网址，下面会出现你的sub</p>
-<p><img src="https://s2.loli.net/2024/09/13/WadlCnxB6PXRDMk.png" class="lazyload" data-srcset="https://s2.loli.net/2024/09/13/WadlCnxB6PXRDMk.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="image-20240913182948316"></p>
+<figure class="markdown-figure gallery" data-group="post-gallery"><a class="fancybox markdown-image-link" target="_blank" rel="noopener" href="https://s2.loli.net/2024/09/13/WadlCnxB6PXRDMk.png" data-fancybox="post-gallery" pjax-fancybox=""><img src="https://s2.loli.net/2024/09/13/WadlCnxB6PXRDMk.png" class="lazyload" data-srcset="https://s2.loli.net/2024/09/13/WadlCnxB6PXRDMk.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="image-20240913182948316"></a></figure>
 <p>点击你的sub,里面有sub的id，这个id就是合约部署时要用到的id，可以用这个id先把合约部署上去，后面要合约的地址</p>
-<p><img src="https://s2.loli.net/2024/09/13/6vs7bCXQd5f89yE.png" class="lazyload" data-srcset="https://s2.loli.net/2024/09/13/6vs7bCXQd5f89yE.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="image-20240913183148412"></p>
+<figure class="markdown-figure gallery" data-group="post-gallery"><a class="fancybox markdown-image-link" target="_blank" rel="noopener" href="https://s2.loli.net/2024/09/13/6vs7bCXQd5f89yE.png" data-fancybox="post-gallery" pjax-fancybox=""><img src="https://s2.loli.net/2024/09/13/6vs7bCXQd5f89yE.png" class="lazyload" data-srcset="https://s2.loli.net/2024/09/13/6vs7bCXQd5f89yE.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="image-20240913183148412"></a></figure>
 <p>在这个页面的右下角找到fund 给这个sub冲点link币</p>
-<p><img src="https://s2.loli.net/2024/09/13/NKPTeu9w4HQzOyG.png" class="lazyload" data-srcset="https://s2.loli.net/2024/09/13/NKPTeu9w4HQzOyG.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="image-20240913183021680"></p>
+<figure class="markdown-figure gallery" data-group="post-gallery"><a class="fancybox markdown-image-link" target="_blank" rel="noopener" href="https://s2.loli.net/2024/09/13/NKPTeu9w4HQzOyG.png" data-fancybox="post-gallery" pjax-fancybox=""><img src="https://s2.loli.net/2024/09/13/NKPTeu9w4HQzOyG.png" class="lazyload" data-srcset="https://s2.loli.net/2024/09/13/NKPTeu9w4HQzOyG.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="image-20240913183021680"></a></figure>
 <p>冲完之后点左边的add cousumer ，把你的合约地址填进来</p>
 <p>至此，这个红包合约就可以用了</p>
 <h2 id="测试"><a href="#测试" class="headerlink" title="测试"></a>测试</h2><p>这个红包我已经部署在测试网络上了，可以直接去上面试试</p>
@@ -4106,7 +4106,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
   <script>
-  let imgs = ["https://s2.loli.net/2025/11/09/CpoNiYmAb4vFz62.jpg","https://s2.loli.net/2025/11/09/nyKS8rqLFWDcBiu.jpg","https://s2.loli.net/2025/11/09/PYz43MRaA9jrpK7.jpg","https://s2.loli.net/2025/11/08/wX74cxskYAZfoq2.jpg","https://s2.loli.net/2025/11/09/F27WeJyEDSovKUh.png","https://s2.loli.net/2025/11/09/5wRVWvihsxN7UXP.png","https://s2.loli.net/2025/11/09/jxUSm7vIFrkiQcN.jpg","https://s2.loli.net/2025/11/09/cWVthouLlwg7NS3.jpg","https://s2.loli.net/2025/11/09/w6VnIOq3Bu4e8yr.png"];
+  let imgs = ["https://s2.loli.net/2025/11/09/PYz43MRaA9jrpK7.jpg","https://s2.loli.net/2025/11/09/jxUSm7vIFrkiQcN.jpg","https://s2.loli.net/2025/11/08/wX74cxskYAZfoq2.jpg","https://s2.loli.net/2025/11/09/CpoNiYmAb4vFz62.jpg","https://s2.loli.net/2025/11/09/w6VnIOq3Bu4e8yr.png","https://s2.loli.net/2025/11/09/5wRVWvihsxN7UXP.png","https://s2.loli.net/2025/11/09/nyKS8rqLFWDcBiu.jpg","https://s2.loli.net/2025/11/09/cWVthouLlwg7NS3.jpg","https://s2.loli.net/2025/11/09/F27WeJyEDSovKUh.png"];
   let index = 0;
   let IntervalParallax = null;
 
